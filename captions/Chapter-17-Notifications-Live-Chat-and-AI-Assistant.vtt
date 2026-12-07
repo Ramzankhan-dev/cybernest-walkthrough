@@ -1,0 +1,297 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:10.642
+This chapter is about communication. The bell tells Ayesha Siddiqui when something important happens.
+
+2
+00:00:10.642 --> 00:00:14.616
+The Notification Center sends messages to the employees' phones.
+
+3
+00:00:14.616 --> 00:00:19.097
+Live Chat connects her with her Department Managers and with the Super Admin.
+
+4
+00:00:19.097 --> 00:00:22.937
+And the AI Assistant answers questions about using CyberNest.
+
+5
+00:00:23.637 --> 00:00:30.735
+The bell at the top of every page collects notifications for the Organization Admin. The red badge counts what is unread.
+
+6
+00:00:30.735 --> 00:00:35.944
+Ayesha clicks it. The panel says three new: one alert, and two unread chat messages.
+
+7
+00:00:36.644 --> 00:00:43.135
+Unread chat messages come first, marked Message, with the conversation's name and the latest message.
+
+8
+00:00:43.135 --> 00:00:44.770
+Clicking one opens Live Chat.
+
+9
+00:00:45.470 --> 00:00:47.191
+Then the alerts, newest first.
+
+10
+00:00:47.191 --> 00:00:53.982
+Each has a priority, Critical, High, Medium or Low, a category, the time, a title and the details.
+
+11
+00:00:53.982 --> 00:01:02.075
+The server creates them by itself when something happens in the organization: a new device enrolled, a phone leaving its geofence,
+
+12
+00:01:02.075 --> 00:01:12.392
+a support ticket or an unenroll request from a phone, an account locked after repeated failed sign-ins, and critical actions such as a remote wipe or a removed device.
+
+13
+00:01:13.092 --> 00:01:19.536
+The top alert says that NX WHS twenty-three was enrolled in the Warehouse two hours ago.
+
+14
+00:01:19.536 --> 00:01:27.506
+The tick marks it as read, and the count drops. The bin deletes a notification; Ayesha deletes the old Device removed alert.
+
+15
+00:01:27.506 --> 00:01:30.152
+Mark all read marks everything as read at once.
+
+16
+00:01:30.852 --> 00:01:37.742
+Clicking an alert opens the page it belongs to. Ayesha clicks the geofence violation, and the Device Map opens.
+
+17
+00:01:38.442 --> 00:01:46.387
+Notifications, in the Operations group of the menu, opens the Notification Center. It sends messages to the employees' phones.
+
+18
+00:01:46.387 --> 00:01:53.405
+The cards count all notifications, those sent today, those scheduled for later, those delivered, and those that failed.
+
+19
+00:01:54.105 --> 00:02:05.477
+Below, Device requests lists the requests that employees sent from their phones: here, the unenroll request for NX WHS fifty, because the phone was being replaced.
+
+20
+00:02:05.477 --> 00:02:07.098
+Support tickets appear here too.
+
+21
+00:02:07.798 --> 00:02:13.579
+The main depot gate is closed today, so Ayesha writes a notification for the field staff.
+
+22
+00:02:13.579 --> 00:02:16.992
+She types a title, Use the north gate today, and the message.
+
+23
+00:02:17.692 --> 00:02:26.096
+The first list sets the type: Announcement, Security Alert, Policy Update, Maintenance Notice, Emergency Alert, or Custom Message.
+
+24
+00:02:26.096 --> 00:02:31.576
+She chooses Announcement. The second sets the priority, from Low to Critical; she chooses High.
+
+25
+00:02:32.276 --> 00:02:39.021
+The third list chooses who receives it: Everyone, one department, or one device, listed with its employee.
+
+26
+00:02:39.021 --> 00:02:40.770
+She chooses Field Operations.
+
+27
+00:02:41.470 --> 00:02:49.047
+She clicks Send notification. The server sends it straight away through Firebase to every enrolled phone in Field Operations.
+
+28
+00:02:49.047 --> 00:02:57.724
+On each phone it appears as a normal Android notification, and in the notifications list of the CyberNest app, as chapter twenty-two shows.
+
+29
+00:02:58.424 --> 00:03:06.239
+Notification history lists every notification: the title, type, target, priority, who sent it, when, and the status.
+
+30
+00:03:06.239 --> 00:03:10.607
+Hers is at the top: Delivered, fourteen, the number of phones it was sent to.
+
+31
+00:03:10.607 --> 00:03:13.424
+If no phone could receive it, the status is Failed.
+
+32
+00:03:13.424 --> 00:03:20.955
+The history also shows notifications from Department Managers, such as Sana Malik's vehicle checklist for Field Operations.
+
+33
+00:03:21.655 --> 00:03:24.200
+A notification can also go out later.
+
+34
+00:03:24.200 --> 00:03:33.354
+Ayesha writes a reminder for everyone about the quarterly phone check, ticks Schedule for later, and picks Thursday, the tenth of December, at nine in the morning.
+
+35
+00:03:33.354 --> 00:03:35.506
+The button now says Schedule notification.
+
+36
+00:03:36.206 --> 00:03:38.487
+The new row shows Scheduled, with the time.
+
+37
+00:03:38.487 --> 00:03:44.317
+The server checks every thirty seconds for scheduled notifications that are due, and sends them then.
+
+38
+00:03:44.317 --> 00:03:51.421
+Until that moment, a scheduled notification can be cancelled. Ayesha clicks Cancel, and its status changes to Cancelled.
+
+39
+00:03:51.421 --> 00:03:55.147
+The time must be in the future; a time in the past is refused.
+
+40
+00:03:55.847 --> 00:04:02.691
+Delivered and failed notifications have Resend, which sends the same notification to the same target again.
+
+41
+00:04:02.691 --> 00:04:08.397
+Ayesha resends the fire drill message for the Warehouse, and its sent time changes to now.
+
+42
+00:04:08.397 --> 00:04:16.097
+The list above the history filters by status, for example only Scheduled. The cards now show two sent today and one scheduled.
+
+43
+00:04:16.797 --> 00:04:22.072
+Live Chat works as in chapter six, but the Organization Admin has two tabs.
+
+44
+00:04:22.072 --> 00:04:28.905
+Department Coordination is the group chat of the organization: Ayesha and all her Department Managers.
+
+45
+00:04:28.905 --> 00:04:34.774
+Super Admin is her private conversation with the Super Admin. The green dot shows the live connection.
+
+46
+00:04:35.474 --> 00:04:38.849
+In the group, each message shows the sender's name and role.
+
+47
+00:04:38.849 --> 00:04:47.794
+Sana Malik reports two Field Operations phones that went offline last night, and Rabia Mughal says Customer Support will need two more phones.
+
+48
+00:04:47.794 --> 00:04:52.036
+Ayesha types an answer and presses Enter. Every manager sees it straight away.
+
+49
+00:04:52.736 --> 00:04:59.306
+For a private word with one manager, Message a manager lists every Department Manager with their department.
+
+50
+00:04:59.306 --> 00:05:05.210
+Ayesha picks Sana Malik. A direct conversation opens, and it appears in the list under the group.
+
+51
+00:05:05.210 --> 00:05:08.510
+The manager only sees it once Ayesha has written something.
+
+52
+00:05:09.210 --> 00:05:15.190
+She asks Sana to check NX FLD zero five, which has been offline for three days.
+
+53
+00:05:15.190 --> 00:05:20.329
+The ticks show when Sana has read it, and a typing indicator appears while she answers.
+
+54
+00:05:20.329 --> 00:05:26.227
+Her reply arrives a moment later: Jawad is on leave, and she will pick up his phone this afternoon.
+
+55
+00:05:26.927 --> 00:05:30.795
+On the Super Admin tab is the conversation from chapter six.
+
+56
+00:05:30.795 --> 00:05:38.175
+Ayesha asked about phones showing offline, the Super Admin explained the ninety-second heartbeat, and Ayesha thanked him.
+
+57
+00:05:38.875 --> 00:05:45.239
+The round button in the bottom right corner, on every page, opens the CyberNest AI Assistant.
+
+58
+00:05:45.239 --> 00:05:52.811
+It is also listed at the top of the chat list. It answers questions about using CyberNest; it is a help tool, not a person.
+
+59
+00:05:53.511 --> 00:05:54.923
+The header shows the mode.
+
+60
+00:05:54.923 --> 00:06:06.549
+Here it says Knowledge base mode: no AI service is connected to this server, so every answer is a verified entry from the CyberNest FAQ, written against the real product.
+
+61
+00:06:06.549 --> 00:06:14.598
+When an AI service is configured, it says AI configured, and the answers are written by the AI, based on the same knowledge.
+
+62
+00:06:14.598 --> 00:06:17.822
+Each answer is labelled Verified FAQ or AI.
+
+63
+00:06:18.522 --> 00:06:26.180
+The welcome text offers suggested questions for the Organization Admin. Ayesha clicks How do I install an app on devices?
+
+64
+00:06:26.180 --> 00:06:33.009
+The answer covers both ways from chapter fourteen: Install to Device for one phone, and Assign for many.
+
+65
+00:06:33.009 --> 00:06:35.134
+It also suggests related questions.
+
+66
+00:06:35.834 --> 00:06:39.225
+She types her own question: How do I set a geofence?
+
+67
+00:06:39.225 --> 00:06:47.544
+The answer lists the steps from chapter fifteen, and adds that the Organization Admin gets an alert in the bell when a phone leaves its area.
+
+68
+00:06:47.544 --> 00:06:51.981
+If the knowledge base has no answer, the assistant says so instead of guessing.
+
+69
+00:06:52.681 --> 00:07:00.068
+Enter sends a question, and Shift and Enter starts a new line. The bin at the top clears the conversation, after asking first.
+
+70
+00:07:00.068 --> 00:07:08.482
+The assistant only describes what the Organization Admin can do; a Department Manager or an employee gets answers for their own role.
+
+71
+00:07:09.182 --> 00:07:16.101
+To sum up: the bell collects alerts and unread chat messages, and each alert opens the page it belongs to.
+
+72
+00:07:16.101 --> 00:07:24.598
+The Notification Center sends or schedules messages to everyone, a department or one phone, with a history to resend or cancel.
+
+73
+00:07:24.598 --> 00:07:33.586
+Live Chat connects the Organization Admin with her managers and the Super Admin, and the AI Assistant answers questions on every page.
+
+74
+00:07:33.586 --> 00:07:37.298
+In the next chapter, we look at reports and the custom report builder.

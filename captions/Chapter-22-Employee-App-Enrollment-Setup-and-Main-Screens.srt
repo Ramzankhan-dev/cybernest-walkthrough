@@ -1,0 +1,367 @@
+1
+00:00:04,800 --> 00:00:08,990
+This chapter moves to the employee's phone and the CyberNest Agent app.
+
+2
+00:00:08,990 --> 00:00:13,749
+The phone screens shown here are recreated from the app's own layouts and texts.
+
+3
+00:00:13,749 --> 00:00:21,759
+We follow the company phone NX FLD fifteen, from the QR code of chapter nine to its first sign-in by Hamza Qureshi,
+
+4
+00:00:21,759 --> 00:00:26,800
+and then look at the four tabs of the app: Status, Sync, Alerts and More.
+
+5
+00:00:27,500 --> 00:00:33,916
+First, a step on a computer. To lock, wipe and enforce policies, the app must be the phone's Device Owner.
+
+6
+00:00:33,916 --> 00:00:40,121
+This is set once, on a phone with no accounts added, for example a new or factory-reset phone.
+
+7
+00:00:40,121 --> 00:00:46,273
+Install the CyberNest Agent app, connect the phone by USB with USB debugging on,
+
+8
+00:00:46,273 --> 00:00:53,412
+and run one adb command: adb shell dpm set-device-owner, followed by the app's admin receiver.
+
+9
+00:00:54,112 --> 00:00:56,793
+Android answers Success: Device owner set.
+
+10
+00:00:56,793 --> 00:01:05,877
+This matters for enrollment too: only a Device Owner can read the phone's serial number and IMEI, which the server checks against the pre-approved device.
+
+11
+00:01:06,577 --> 00:01:08,226
+Now Hamza opens the app.
+
+12
+00:01:08,226 --> 00:01:15,132
+The splash screen walks through its checks: initializing, checking enrollment, connecting to the server, and so on.
+
+13
+00:01:15,132 --> 00:01:19,828
+This phone is not enrolled yet, so the app continues to the enrollment screen.
+
+14
+00:01:19,828 --> 00:01:28,959
+On an enrolled phone, the splash opens the home screen, or the login screen if the profile requires employee login and nobody has signed in yet.
+
+15
+00:01:29,659 --> 00:01:37,611
+Step one of three: Join the Nest. Hamza can tap the scan area to open the camera, or type the enrollment code in the box below.
+
+16
+00:01:37,611 --> 00:01:40,065
+Enroll this device sends the code to the server.
+
+17
+00:01:40,765 --> 00:01:42,272
+He taps the scan area.
+
+18
+00:01:42,272 --> 00:01:49,992
+The camera asks for permission the first time, then opens with the prompt: Scan the enrollment QR code from the dashboard.
+
+19
+00:01:49,992 --> 00:01:56,044
+He points it at the QR code Ayesha generated for NX FLD fifteen in chapter nine.
+
+20
+00:01:56,744 --> 00:02:02,724
+The code is filled in, and the app says: QR scanned, tap Enroll this device to continue.
+
+21
+00:02:02,724 --> 00:02:07,351
+Without a code, the button only answers: Please enter the enrollment code first.
+
+22
+00:02:08,051 --> 00:02:15,129
+He taps Enroll this device. While the app shows Validating, it sends the code with the phone's serial number and IMEI.
+
+23
+00:02:15,129 --> 00:02:16,781
+Nothing is registered yet.
+
+24
+00:02:16,781 --> 00:02:23,267
+The server answers with a summary to check: the organization, Nexora Logistics; the enrollment method,
+
+25
+00:02:23,267 --> 00:02:28,557
+QR Code; the enrollment profile, Field Phones; and its policy, Field Staff Standard.
+
+26
+00:02:29,257 --> 00:02:36,945
+Below, the app confirms: Company device verified, NX FLD fifteen. The serial number matched the pre-approved phone.
+
+27
+00:02:36,945 --> 00:02:46,074
+On any other phone, the same code is refused: Device hardware verification failed, Serial Number or IMEI does not match the assigned device.
+
+28
+00:02:46,774 --> 00:02:50,311
+Back returns to the code. Hamza taps Confirm and Enroll.
+
+29
+00:02:50,311 --> 00:02:57,474
+The app shows Enrolling, registers the phone with its model, Android version and push token, and moves on to step two.
+
+30
+00:02:58,174 --> 00:03:04,932
+Step two: Set Up Protection. It checks three things. Device Owner Access, to lock, wipe and enforce policies.
+
+31
+00:03:04,932 --> 00:03:12,143
+Device Permissions, the phone state access used to identify the phone. And Notification Access, to show admin alerts.
+
+32
+00:03:12,143 --> 00:03:18,067
+Each row says Granted or Pending, and Continue stays disabled until all three are granted.
+
+33
+00:03:18,767 --> 00:03:26,593
+If the adb command was skipped, Device Owner Access stays Pending, and the screen repeats the command to run on a computer.
+
+34
+00:03:26,593 --> 00:03:28,461
+After running it, Recheck checks again.
+
+35
+00:03:29,161 --> 00:03:38,405
+On Hamza's phone, Device Owner and phone access are already granted, and Android asks: Allow CyberNest Agent to send you notifications?
+
+36
+00:03:38,405 --> 00:03:43,060
+He taps Allow. All three rows are now Granted, and Continue is enabled.
+
+37
+00:03:43,760 --> 00:03:49,676
+Continue shows Verifying with server, then Setup complete, device is ready for management.
+
+38
+00:03:49,676 --> 00:03:56,019
+Because the Field Phones profile requires employee login, the app now opens the login screen.
+
+39
+00:03:56,019 --> 00:03:58,823
+Without that setting, it would go straight to the home screen.
+
+40
+00:03:59,523 --> 00:04:02,947
+Step three: Employee Login. There is no way to skip it.
+
+41
+00:04:02,947 --> 00:04:09,478
+Hamza types his Employee ID, NX one zero five three; his email address would work too.
+
+42
+00:04:09,478 --> 00:04:12,695
+Then the password that was set for him on the Employees page.
+
+43
+00:04:13,395 --> 00:04:18,348
+With a wrong password, the answer is: Invalid Employee ID or Password.
+
+44
+00:04:18,348 --> 00:04:22,430
+After five failed attempts, the account is locked for fifteen minutes.
+
+45
+00:04:22,430 --> 00:04:28,954
+A suspended employee is refused too: Your account has been disabled. Show reveals the password while typing.
+
+46
+00:04:29,654 --> 00:04:33,555
+With the right password, the app shows Authenticating and signs him in.
+
+47
+00:04:33,555 --> 00:04:42,173
+The phone he signs in on becomes his phone: on the dashboard, NX FLD fifteen now shows Hamza Qureshi as its employee.
+
+48
+00:04:42,173 --> 00:04:46,459
+A phone he held before is released, because each employee has one phone.
+
+49
+00:04:47,159 --> 00:04:52,687
+The home screen opens. The first time, Android asks: Let app always run in background?
+
+50
+00:04:52,687 --> 00:05:00,143
+With Allow, the heartbeat and location updates keep working when the app is closed, and Android's battery saver does not stop them.
+
+51
+00:05:00,843 --> 00:05:07,527
+The Status tab shows Device Registered and the compliance state, here green: Protected and in compliance.
+
+52
+00:05:07,527 --> 00:05:12,284
+When the phone is not compliant, the ring turns orange with: Not in compliance.
+
+53
+00:05:12,984 --> 00:05:14,335
+Below are four rows.
+
+54
+00:05:14,335 --> 00:05:23,682
+The policy, with its version and its active restrictions: Field Staff Standard, version one, with mobile data kept on and USB transfer blocked.
+
+55
+00:05:23,682 --> 00:05:30,449
+Then the department, Field Operations; the last sync, just now; and the organization, Nexora Logistics.
+
+56
+00:05:30,449 --> 00:05:33,179
+The bar at the bottom switches between the four tabs.
+
+57
+00:05:33,879 --> 00:05:40,639
+In Android's notification shade, a permanent notification says: CyberNest is protecting this device.
+
+58
+00:05:40,639 --> 00:05:42,282
+This is the heartbeat service.
+
+59
+00:05:42,282 --> 00:05:51,512
+It reports to the server about every thirty seconds, with the battery, storage, RAM, network and root status, and it keeps the phone online on the dashboard.
+
+60
+00:05:52,212 --> 00:05:56,093
+The Sync tab shows five checks, and the ring shows how many are done.
+
+61
+00:05:56,093 --> 00:06:03,373
+Right after enrollment it is at sixty percent: the policy has not been synced yet, and the first location is still pending.
+
+62
+00:06:04,073 --> 00:06:10,645
+Hamza taps Sync now. The button says Syncing while the phone fetches its policy again and reports its apps.
+
+63
+00:06:10,645 --> 00:06:18,836
+Now four checks are done: Policy rules refreshed, Installed apps checked, forty-one, Blocked apps, none, and Device health reported.
+
+64
+00:06:18,836 --> 00:06:20,606
+Last full sync: just now.
+
+65
+00:06:20,606 --> 00:06:28,030
+The location stays pending until the phone reports its position, for example when an admin uses Locate on the dashboard.
+
+66
+00:06:28,730 --> 00:06:30,571
+Each row opens its details.
+
+67
+00:06:30,571 --> 00:06:39,069
+Policy rules opens the Policy History, with every policy applied to the phone; the active one is tagged Active, with its restrictions.
+
+68
+00:06:39,069 --> 00:06:49,505
+Installed apps lists the apps the phone reported, each Allowed or Blocked, including the four Policy Template apps installed at enrollment, such as FleetTalk Messenger.
+
+69
+00:06:49,505 --> 00:06:52,096
+Blocked apps lists only the blocked ones, none here.
+
+70
+00:06:52,796 --> 00:07:01,176
+Device health shows what the phone last reported: battery, storage, RAM, the network, root status, and the manufacturer and model.
+
+71
+00:07:01,176 --> 00:07:06,625
+Once a location has been reported, its row opens the phone's map app at that position.
+
+72
+00:07:07,325 --> 00:07:12,404
+A little later, Sana sends her reminder from chapter twenty-one to Field Operations.
+
+73
+00:07:12,404 --> 00:07:16,756
+It appears as an Android notification, and the Alerts tab gets a badge.
+
+74
+00:07:17,456 --> 00:07:25,842
+The Alerts tab lists the notifications for this phone, for its department, or for everyone, newest first, with the number of unread ones.
+
+75
+00:07:25,842 --> 00:07:33,052
+A phone only sees notifications sent after it enrolled, so Hamza does not get the department's older messages.
+
+76
+00:07:33,752 --> 00:07:40,599
+Tapping a notification opens it, with the full message, its category, Announcement, and its priority, Medium.
+
+77
+00:07:40,599 --> 00:07:47,535
+It is now marked as read, and the list says: All caught up. Mark all read does the same for every notification at once.
+
+78
+00:07:48,235 --> 00:07:54,186
+The More tab has three entries: Support, About, and Unenroll device. Below them are debug tools.
+
+79
+00:07:54,886 --> 00:08:00,613
+Support shows Contact Admin, the phone's model, its IMEI shortened, and the organization.
+
+80
+00:08:00,613 --> 00:08:06,544
+Contact Admin shows the name and email of the Organization Admin, here Ayesha Siddiqui.
+
+81
+00:08:07,244 --> 00:08:15,143
+To report a problem, Hamza describes it and taps Submit report. The app answers with a ticket number, here C N two one four.
+
+82
+00:08:15,143 --> 00:08:22,579
+The ticket reaches the admins' alerts, and the Device requests list of the Notification Center, as chapter seventeen showed.
+
+83
+00:08:23,279 --> 00:08:32,149
+About shows the app version, the device ID, which is the enrollment code, the organization, the enrollment date, and the agent status: Active.
+
+84
+00:08:32,849 --> 00:08:38,447
+Unenroll device does not remove anything by itself. The app asks: Request Unenrollment?
+
+85
+00:08:38,447 --> 00:08:42,063
+The phone stays managed until an administrator approves it.
+
+86
+00:08:42,063 --> 00:08:47,759
+Send Request informs the admins, and the app confirms: Request sent to your administrator.
+
+87
+00:08:48,459 --> 00:08:50,663
+The debug tools are meant for testing.
+
+88
+00:08:50,663 --> 00:08:58,065
+Remove Device Owner clears all CyberNest restrictions and removes Device Owner, so the app can then be uninstalled.
+
+89
+00:08:58,765 --> 00:09:03,837
+To sum up: make the app Device Owner with adb, scan the QR code bound to the phone,
+
+90
+00:09:03,837 --> 00:09:09,431
+confirm the summary, grant the three permissions, and sign in if the profile requires it.
+
+91
+00:09:09,431 --> 00:09:15,046
+Then Status, Sync, Alerts and More show the employee what CyberNest manages on the phone.
+
+92
+00:09:15,046 --> 00:09:18,758
+The last chapter shows how the app enforces policies and commands.

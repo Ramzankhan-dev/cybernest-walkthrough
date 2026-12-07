@@ -1,0 +1,18 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Never publish secrets
+.env
+.env.*
+*.pem
+*.key
+google-services.json
+firebase-service-account.json
+
+# Local tooling
+node_modules/

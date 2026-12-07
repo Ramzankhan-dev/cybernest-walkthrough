@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.895
+The next three chapters are for the Department Manager.
+
+2
+00:00:07.895 --> 00:00:13.826
+A Department Manager runs one department of an organization, and sees only that department.
+
+3
+00:00:13.826 --> 00:00:18.057
+In Nexora Logistics, Sana Malik manages Field Operations.
+
+4
+00:00:18.057 --> 00:00:25.999
+As chapter eight showed, the Organization Admin makes an employee the manager of a department and gives them a dashboard password.
+
+5
+00:00:25.999 --> 00:00:30.863
+This chapter covers signing in, her dashboard, and her team on the Employees page.
+
+6
+00:00:31.563 --> 00:00:38.162
+Sana opens the same CyberNest sign-in page as everyone else. In the Role list, she chooses Department Manager.
+
+7
+00:00:38.862 --> 00:00:42.309
+She types her work email and her password, and clicks Sign in.
+
+8
+00:00:42.309 --> 00:00:49.889
+The role must match her account: an Organization Admin or Super Admin choice would be refused, as chapter one showed.
+
+9
+00:00:50.589 --> 00:00:52.004
+Her dashboard opens.
+
+10
+00:00:52.004 --> 00:01:02.415
+The greeting says Good morning, Sana Malik, and below it are her role, Department Manager, her department, Field Operations, and the organization, Nexora Logistics.
+
+11
+00:01:02.415 --> 00:01:04.314
+The top right shows her name and role.
+
+12
+00:01:05.014 --> 00:01:11.777
+The menu is shorter than the Organization Admin's. Under Management she has Employees, Devices and Device Map.
+
+13
+00:01:11.777 --> 00:01:19.323
+Under Security, Compliance and Alerts. Under Operations, Commands and Notifications. Then Live Chat, Reports and Profile.
+
+14
+00:01:19.323 --> 00:01:27.684
+There is no Organization, Departments, Policies, Applications, Audit Logs or Settings: those belong to the Organization Admin.
+
+15
+00:01:28.384 --> 00:01:35.488
+The cards count only Field Operations. Thirteen devices: six online and seven offline. Fourteen employees.
+
+16
+00:01:35.488 --> 00:01:44.830
+Sana's own phone and her own employee record are not included: a manager's phone is managed by the Organization Admin, not by the manager.
+
+17
+00:01:45.530 --> 00:01:50.357
+Policy Violations counts phones with root access detected; there are none.
+
+18
+00:01:50.357 --> 00:01:56.884
+Pending Commands shows two commands waiting for a phone. Today's Alerts shows seven, one for each offline phone.
+
+19
+00:01:56.884 --> 00:02:03.271
+Device Requests counts the requests from her team's phones in the last seven days. Each card opens its page.
+
+20
+00:02:03.971 --> 00:02:09.332
+The green panel is the department overview: Field Operations, devices at a glance.
+
+21
+00:02:09.332 --> 00:02:14.950
+Six of thirteen online, ninety-two percent policy compliant, and two pending commands.
+
+22
+00:02:14.950 --> 00:02:19.511
+The ring shows the average battery across the department, fifty-seven percent.
+
+23
+00:02:20.211 --> 00:02:27.122
+Her Quick Actions are Assign Device, View Commands, Send Notification, Compliance, and Generate Report.
+
+24
+00:02:27.122 --> 00:02:33.527
+On the right, Security Alerts lists her department's offline phones, and Recent Device Requests is empty.
+
+25
+00:02:34.227 --> 00:02:38.970
+Three charts follow: device status, policy compliance, and Android versions.
+
+26
+00:02:38.970 --> 00:02:44.480
+The chart of devices per department is not shown, because she has only one department.
+
+27
+00:02:44.480 --> 00:02:48.299
+Recent Activities lists the latest commands sent to her team's phones.
+
+28
+00:02:48.999 --> 00:02:55.690
+She clicks Offline Devices. The Devices page opens on the seven offline phones of Field Operations.
+
+29
+00:02:55.690 --> 00:02:58.009
+Chapter twenty covers the Devices page.
+
+30
+00:02:58.709 --> 00:03:03.302
+Employees shows her team: the fourteen employees of Field Operations.
+
+31
+00:03:03.302 --> 00:03:07.810
+There is no form to add employees, and no Department or Role columns.
+
+32
+00:03:07.810 --> 00:03:12.752
+Adding, editing, moving and deleting employees is for the Organization Admin.
+
+33
+00:03:12.752 --> 00:03:16.052
+The filters are a search box, the status, and the sort order.
+
+34
+00:03:16.752 --> 00:03:25.624
+What she can do is in the Actions column: assign or unassign a phone, suspend or reinstate an employee, and set an employee's password.
+
+35
+00:03:26.324 --> 00:03:32.353
+Danish Khan joined Field Operations but has no phone yet. In his row, Sana opens the device list.
+
+36
+00:03:32.353 --> 00:03:42.895
+It offers the phones that nobody uses yet: first the organization's unassigned pool, then her own department's unassigned phones, of which there are none right now.
+
+37
+00:03:42.895 --> 00:03:46.009
+A manager never sees another department's spare phones.
+
+38
+00:03:46.709 --> 00:03:50.436
+She chooses NX NEW forty-eight and clicks Assign.
+
+39
+00:03:50.436 --> 00:03:58.136
+The Device column now shows the phone, and the button changes to Unassign Device. A suspended employee cannot be given a phone.
+
+40
+00:03:58.836 --> 00:04:01.831
+Unassign Device takes a phone back from an employee.
+
+41
+00:04:01.831 --> 00:04:07.880
+The browser asks first, for example: Unassign NX NEW forty-eight from Danish Khan?
+
+42
+00:04:08.580 --> 00:04:12.903
+Suspend disables an employee's account. Sana suspends Jawad Rehman.
+
+43
+00:04:12.903 --> 00:04:17.234
+His status changes to suspended, and the button changes to Reinstate.
+
+44
+00:04:17.234 --> 00:04:23.845
+While suspended, he cannot sign in to the CyberNest app on a phone: the app says the account has been disabled.
+
+45
+00:04:24.545 --> 00:04:29.057
+Reinstate makes the account active again. Sana reinstates Jawad straight away.
+
+46
+00:04:29.757 --> 00:04:38.513
+Set Password sets the password an employee uses to sign in to the CyberNest app on the phone, with their Employee ID or email.
+
+47
+00:04:38.513 --> 00:04:44.692
+The password needs at least eight characters, with an uppercase letter, a lowercase letter, a number and a symbol.
+
+48
+00:04:45.392 --> 00:04:51.499
+A short password is refused with a message. Sana types a stronger one twice and clicks Set Password.
+
+49
+00:04:51.499 --> 00:04:59.974
+A manager can set the passwords of the employees in her department, but not another manager's password; that is for the Organization Admin.
+
+50
+00:05:00.674 --> 00:05:08.332
+To find someone, she types in the search box, which matches the name, employee code, email or phone number, and clicks Search.
+
+51
+00:05:08.332 --> 00:05:16.972
+The status list shows only active or only suspended employees: Rida Tahir is the one suspended employee in Field Operations.
+
+52
+00:05:17.672 --> 00:05:21.092
+Profile works as for the admins, shown in chapter six.
+
+53
+00:05:21.092 --> 00:05:26.237
+Sana can upload a profile picture, which appears in the header, the sidebar and Live Chat,
+
+54
+00:05:26.237 --> 00:05:31.439
+choose the light or dark theme, and change her dashboard password with her current password.
+
+55
+00:05:32.139 --> 00:05:37.393
+One section is missing: Notification alerts, the desktop and sound alert settings.
+
+56
+00:05:37.393 --> 00:05:41.339
+Those are only for the Super Admin and the Organization Admin.
+
+57
+00:05:41.339 --> 00:05:47.713
+Her phone-app password is separate; it is the one set on the Employees page by the Organization Admin.
+
+58
+00:05:48.413 --> 00:05:56.375
+To sum up: a Department Manager signs in with the Department Manager role and sees only her own department, without her own phone.
+
+59
+00:05:56.375 --> 00:05:59.325
+Her dashboard counts her team's devices and alerts.
+
+60
+00:05:59.325 --> 00:06:06.685
+On Employees she assigns and unassigns phones, suspends and reinstates employees, and sets their app passwords.
+
+61
+00:06:06.685 --> 00:06:11.912
+In the next chapter, Sana works with her department's devices, the Device Map and commands.

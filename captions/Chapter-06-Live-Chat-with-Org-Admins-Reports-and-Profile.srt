@@ -1,0 +1,375 @@
+1
+00:00:04,800 --> 00:00:08,747
+This is the last chapter for the Super Admin. It covers three pages.
+
+2
+00:00:08,747 --> 00:00:12,989
+Live Chat is a private conversation with each Organization Admin.
+
+3
+00:00:12,989 --> 00:00:21,200
+Reports gives platform-wide reports that you can download as PDF or Excel files, plus a builder for your own reports.
+
+4
+00:00:21,200 --> 00:00:27,584
+And Profile holds your own account settings: your photo, the theme, notification alerts and your password.
+
+5
+00:00:28,284 --> 00:00:34,092
+Open Live Chat from the sidebar. The page has two parts. On the left is the list of conversations.
+
+6
+00:00:34,092 --> 00:00:42,827
+The Super Admin has one private conversation with the Organization Admin of each organization, so there is one row per organization.
+
+7
+00:00:43,527 --> 00:00:50,251
+Each row shows the admin's name, the organization underneath, the start of the last message and when it was sent.
+
+8
+00:00:50,251 --> 00:00:58,125
+The list is sorted so the most recent conversation is on top. Here Ayesha Siddiqui of Nexora Logistics wrote to us this morning.
+
+9
+00:00:58,825 --> 00:01:02,447
+The small dot next to the Live Chat title shows the connection.
+
+10
+00:01:02,447 --> 00:01:10,141
+Green means messages arrive instantly; if the connection drops, the dot changes and the page reconnects by itself.
+
+11
+00:01:10,141 --> 00:01:15,065
+The bell button next to it mutes or unmutes the sound that plays when a message arrives.
+
+12
+00:01:15,765 --> 00:01:19,090
+At the top of the list is the CyberNest AI Assistant.
+
+13
+00:01:19,090 --> 00:01:24,801
+It is a separate help assistant, not a person, and it answers questions about using CyberNest.
+
+14
+00:01:25,501 --> 00:01:27,653
+On the right is the open conversation.
+
+15
+00:01:27,653 --> 00:01:35,713
+The header shows Ayesha's name, her role, Organization Admin, the organization on the right, and whether she is online right now.
+
+16
+00:01:35,713 --> 00:01:37,130
+Her status reads Online.
+
+17
+00:01:37,830 --> 00:01:42,402
+Messages are grouped by day, with a separator such as Yesterday or Today.
+
+18
+00:01:42,402 --> 00:01:50,366
+The newest messages are at the bottom; in a long conversation, a Load older messages button at the top brings in earlier ones.
+
+19
+00:01:50,366 --> 00:01:53,733
+Her messages are on the left, ours on the right in green.
+
+20
+00:01:53,733 --> 00:01:59,319
+Under each of our messages are tick marks: one tick means sent, two ticks mean she has seen it.
+
+21
+00:02:00,019 --> 00:02:06,556
+This morning she asked why two of her field phones show Offline. Let's answer. Type in the box at the bottom.
+
+22
+00:02:06,556 --> 00:02:10,163
+Enter sends the message, and Shift plus Enter starts a new line.
+
+23
+00:02:10,863 --> 00:02:19,311
+We explain that a phone shows Offline when it has not sent its heartbeat for more than ninety seconds, which is exactly the rule the dashboard uses.
+
+24
+00:02:20,011 --> 00:02:26,421
+The message appears on the right with a single tick, and the preview in the list on the left now shows our reply.
+
+25
+00:02:27,121 --> 00:02:34,056
+When Ayesha reads it, the tick turns into two ticks. While she writes her answer, three moving dots show that she is typing.
+
+26
+00:02:34,056 --> 00:02:37,427
+A moment later her reply arrives without reloading the page.
+
+27
+00:02:38,127 --> 00:02:41,846
+Next to the message box is the paperclip button for attachments.
+
+28
+00:02:41,846 --> 00:02:52,879
+You can send up to five files at once, each up to twenty-five megabytes: pictures, audio, video, PDF and Office documents, text, CSV and ZIP files.
+
+29
+00:02:52,879 --> 00:02:58,074
+Chosen files wait above the message box, where you can remove one before sending.
+
+30
+00:02:58,774 --> 00:03:05,542
+Now a message arrives from another organization. Faraz Ahmed of Indus Health Network writes about new phones.
+
+31
+00:03:05,542 --> 00:03:11,095
+His conversation moves to the top of the list with a red badge counting the unread messages.
+
+32
+00:03:11,095 --> 00:03:19,876
+A small New message box appears in the corner, and the Live Chat item in the sidebar shows the unread count too, so you notice it from any page.
+
+33
+00:03:20,576 --> 00:03:25,378
+Click his conversation to open it. The badge clears because the messages are now read.
+
+34
+00:03:25,378 --> 00:03:29,702
+Faraz is not online at the moment, so the header shows when he was last seen.
+
+35
+00:03:30,402 --> 00:03:34,023
+With many organizations, use the search box above the list.
+
+36
+00:03:34,023 --> 00:03:42,034
+It matches the admin's name, the organization name and the last message. Typing Margalla finds Hina Rauf of Margalla Telecom.
+
+37
+00:03:42,734 --> 00:03:47,950
+Now open Reports. There are two tabs: Platform Reports and Custom Report Builder.
+
+38
+00:03:47,950 --> 00:03:54,139
+Platform Reports offers nine ready-made reports as cards. Click a card to show its report below.
+
+39
+00:03:54,139 --> 00:03:57,339
+Organizations Overview is open when the page loads.
+
+40
+00:03:58,039 --> 00:04:05,113
+Every report has a PDF button and an Excel button. PDF downloads a landscape table with the report's title.
+
+41
+00:04:05,113 --> 00:04:12,199
+Excel downloads the same rows as a CSV file, which opens in Excel. The Refresh button loads the report again.
+
+42
+00:04:12,899 --> 00:04:22,761
+Organizations Overview has one row per organization: its code, status, devices, employees, Department Managers and compliance percentage.
+
+43
+00:04:22,761 --> 00:04:28,047
+Nexora Logistics has forty-eight devices and is seventy-one percent compliant.
+
+44
+00:04:28,047 --> 00:04:31,683
+Karakoram Textiles is suspended and shows zero percent.
+
+45
+00:04:32,383 --> 00:04:42,778
+The Compliance Report splits each organization's devices by compliance status: Compliant, Non-Compliant, Pending Sync, Policy Failed and Unknown.
+
+46
+00:04:42,778 --> 00:04:50,635
+A device with no policy is Unknown, and a device that has not checked in since its policy was assigned is Pending Sync.
+
+47
+00:04:50,635 --> 00:04:57,236
+The last row adds up the whole platform: one hundred and eleven devices, sixty-nine percent compliant.
+
+48
+00:04:57,936 --> 00:05:08,414
+Device Inventory counts each organization's devices: total, online, offline, still waiting for enrollment, rooted and locked, again with a platform total.
+
+49
+00:05:08,414 --> 00:05:14,439
+Right now eighty devices are online, twenty-nine are offline and two are waiting for enrollment.
+
+50
+00:05:15,139 --> 00:05:24,191
+The Security Report lists every risky device across the platform: rooted phones, phones whose policy failed, and non-compliant phones.
+
+51
+00:05:24,191 --> 00:05:30,892
+Each row shows the organization, the device, its user, the issue, the battery level and when it was last seen.
+
+52
+00:05:30,892 --> 00:05:38,252
+Today twenty-four devices are on this list, so it is a good place to start when you want to check on an organization's phones.
+
+53
+00:05:38,952 --> 00:05:45,508
+The Application Report shows, per organization, how many apps it has, how many are allowed and blocked,
+
+54
+00:05:45,508 --> 00:05:51,087
+how many APK packages it uploaded, and how many app installs were sent to its phones.
+
+55
+00:05:51,087 --> 00:05:55,183
+Across the platform there are twenty-four apps, and six of them are blocked.
+
+56
+00:05:55,883 --> 00:06:01,935
+Some reports have controls. Cross-Org Security Events has a From and To date and an Apply button.
+
+57
+00:06:01,935 --> 00:06:08,814
+It lists failed sign-ins, remote wipes and locks, suspensions and the other critical events from every organization.
+
+58
+00:06:09,514 --> 00:06:16,364
+Below it, a second table lists the organizations that are suspended right now. Today that is Karakoram Textiles.
+
+59
+00:06:16,364 --> 00:06:19,328
+Each table has its own PDF and Excel buttons.
+
+60
+00:06:20,028 --> 00:06:22,934
+The Activity Report is based on the audit logs.
+
+61
+00:06:22,934 --> 00:06:29,270
+It shows who did what across the platform, with the organization, the user's role, the action and its result.
+
+62
+00:06:29,970 --> 00:06:34,837
+Platform Growth counts new organizations and device enrollments over time.
+
+63
+00:06:34,837 --> 00:06:41,150
+Besides the dates, you choose the step: per day, per week or per month. Without dates it covers the last twelve months.
+
+64
+00:06:41,850 --> 00:06:49,195
+Inactive Devices and Organizations finds phones and organizations that have sent no heartbeat for a number of days.
+
+65
+00:06:49,195 --> 00:06:56,121
+The default is seven days. Four Karakoram phones have been silent that long, and no whole organization has.
+
+66
+00:06:56,121 --> 00:07:02,705
+Change the number to one and click Apply, and the list grows to every phone that has been silent for at least a day.
+
+67
+00:07:03,405 --> 00:07:06,846
+When none of these fits, use the Custom Report Builder tab.
+
+68
+00:07:06,846 --> 00:07:14,455
+First choose the data source: Organizations, Devices, Security Events, Activity or Audit Logs, or Applications.
+
+69
+00:07:15,155 --> 00:07:16,598
+We choose Devices.
+
+70
+00:07:16,598 --> 00:07:24,427
+The form adjusts to the source: the list of columns, the filters, and the date range, which for devices is the enrollment date.
+
+71
+00:07:24,427 --> 00:07:27,424
+Some columns are already ticked as a sensible default.
+
+72
+00:07:28,124 --> 00:07:34,219
+Under Scope, keep All organizations, or pick Selected organizations and tick the ones you want.
+
+73
+00:07:34,219 --> 00:07:44,218
+We tick Nexora Logistics and Indus Health Network, add the Battery column, remove Device UID, and set the Online or Offline filter to offline.
+
+74
+00:07:44,218 --> 00:07:45,538
+Then click Run report.
+
+75
+00:07:46,238 --> 00:07:54,408
+The preview shows the fourteen offline devices of the two organizations, with exactly the chosen columns in the chosen order.
+
+76
+00:07:54,408 --> 00:08:02,372
+If a report is larger than one thousand rows, it shows the first thousand and asks you to narrow the scope, filters or dates.
+
+77
+00:08:02,372 --> 00:08:04,646
+PDF and Excel download what you see.
+
+78
+00:08:05,346 --> 00:08:14,036
+Finally, Profile. The page starts with your name and email. Profile picture lets you upload a JPG, PNG or WebP image.
+
+79
+00:08:14,036 --> 00:08:19,325
+It is cropped to a square automatically and appears in the header, the sidebar and Live Chat.
+
+80
+00:08:19,325 --> 00:08:21,968
+Until you upload one, your initials are shown.
+
+81
+00:08:21,968 --> 00:08:27,326
+Once a photo is set, the button changes to Change photo and a Remove button appears next to it.
+
+82
+00:08:28,026 --> 00:08:32,843
+Appearance switches the dashboard between Dark and Light. Your choice is saved on this browser.
+
+83
+00:08:33,543 --> 00:08:39,075
+Notification alerts can show a desktop notification from the browser for new alerts.
+
+84
+00:08:39,075 --> 00:08:41,896
+Click Enable and the browser asks for permission.
+
+85
+00:08:41,896 --> 00:08:46,630
+If notifications are blocked, the bell in the dashboard header still works as normal.
+
+86
+00:08:47,330 --> 00:08:50,576
+Change password needs your current password and a new one.
+
+87
+00:08:50,576 --> 00:08:57,451
+The new password must be at least eight characters and include a lowercase letter, an uppercase letter, a number and a symbol.
+
+88
+00:08:58,151 --> 00:09:04,945
+Here the new password has no uppercase letter, so clicking Update password shows exactly which rule is missing.
+
+89
+00:09:04,945 --> 00:09:06,092
+Nothing is changed.
+
+90
+00:09:06,792 --> 00:09:13,966
+With a password that meets every rule, the page confirms: Password updated successfully. The two fields are cleared.
+
+91
+00:09:13,966 --> 00:09:16,417
+Use the new password the next time you sign in.
+
+92
+00:09:17,117 --> 00:09:24,409
+That completes the Super Admin's tools. Live Chat keeps you in direct, private contact with every Organization Admin.
+
+93
+00:09:24,409 --> 00:09:32,011
+Reports give you the platform's numbers, ready to download as PDF or Excel. And Profile keeps your own account in order.
+
+94
+00:09:32,011 --> 00:09:39,157
+In the next chapter we sign in as an Organization Admin and start with their Dashboard, Organization page and Settings.

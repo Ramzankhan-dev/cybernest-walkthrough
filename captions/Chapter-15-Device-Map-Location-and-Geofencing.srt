@@ -1,0 +1,311 @@
+1
+00:00:04,800 --> 00:00:06,919
+This chapter is about where the phones are.
+
+2
+00:00:06,919 --> 00:00:11,632
+Ayesha Siddiqui uses the Device Map to see all of Nexora's phones at once,
+
+3
+00:00:11,632 --> 00:00:18,889
+asks one phone for its current position, and puts a geofence around it: an area that the phone should not leave.
+
+4
+00:00:18,889 --> 00:00:21,484
+She also looks at a phone that did leave its area.
+
+5
+00:00:22,184 --> 00:00:25,177
+Device Map is in the Management group of the menu.
+
+6
+00:00:25,177 --> 00:00:30,112
+It works like the Super Admin's map from chapter five, with one difference:
+
+7
+00:00:30,112 --> 00:00:37,344
+an Organization Admin only ever sees the phones of her own organization, so there is no organization filter.
+
+8
+00:00:37,344 --> 00:00:40,713
+The server enforces this from her login, not from the page.
+
+9
+00:00:41,413 --> 00:00:44,769
+The cards count Nexora's forty-seven enrolled phones.
+
+10
+00:00:44,769 --> 00:00:50,639
+Thirty-six are online, which means a heartbeat in the last ninety seconds, and eleven are offline.
+
+11
+00:00:50,639 --> 00:00:56,574
+Four have never reported a position. Clicking the Online or Offline card filters the map to those phones.
+
+12
+00:00:57,274 --> 00:01:02,997
+The map uses OpenStreetMap. Each phone is a pin, green for online and red for offline.
+
+13
+00:01:02,997 --> 00:01:10,353
+Where phones are close together, they are grouped into a circle with a number; the ring around it shows how many of them are online.
+
+14
+00:01:10,353 --> 00:01:13,082
+Zoom in, or click the circle, to separate them.
+
+15
+00:01:13,082 --> 00:01:19,117
+Fit all devices zooms back out to show every pin, and Full screen gives the map the whole window.
+
+16
+00:01:19,817 --> 00:01:25,778
+The filters narrow the map. The department list includes Unassigned, for phones without a department.
+
+17
+00:01:25,778 --> 00:01:34,623
+Ayesha picks Field Operations: the cards now count its fourteen phones, seven online and seven offline, and the map zooms to fit them.
+
+18
+00:01:34,623 --> 00:01:36,350
+Clear removes all filters again.
+
+19
+00:01:37,050 --> 00:01:41,170
+The status filter shows only online or only offline phones.
+
+20
+00:01:41,170 --> 00:01:47,112
+With Offline, only the red pins are left, while the cards still count all phones, for comparison.
+
+21
+00:01:47,112 --> 00:01:52,381
+The map reloads every thirty seconds while Auto-refresh is ticked, so the colours stay current.
+
+22
+00:01:53,081 --> 00:02:02,075
+The search box finds a phone by device name, employee or device ID. Ayesha types NX FLD zero two, Saad Rauf's phone.
+
+23
+00:02:02,075 --> 00:02:04,748
+Only its pin is left, and the map zooms in on it.
+
+24
+00:02:05,448 --> 00:02:06,690
+She clicks the pin.
+
+25
+00:02:06,690 --> 00:02:12,480
+The card shows the device name and status, its IDs, the employee and department, the battery,
+
+26
+00:02:12,480 --> 00:02:18,613
+the last known location as coordinates, when that location was reported, and the last heartbeat.
+
+27
+00:02:18,613 --> 00:02:23,285
+View Device Details opens the phone's full details, which chapter ten covered.
+
+28
+00:02:23,985 --> 00:02:30,164
+It is important to know what a pin means. It shows the last position the phone reported, not a live track.
+
+29
+00:02:30,164 --> 00:02:36,592
+The thirty-second heartbeat keeps the online or offline colour up to date, but it carries no position.
+
+30
+00:02:36,592 --> 00:02:42,992
+A phone only reports a new position when an admin sends Locate, or when it leaves its geofence.
+
+31
+00:02:43,692 --> 00:02:47,731
+In the details of Saad's phone, Ayesha opens the Location tab.
+
+32
+00:02:47,731 --> 00:02:54,088
+It shows the last reported position: today at nine thirty-nine, with the coordinates, and a small map.
+
+33
+00:02:54,088 --> 00:02:57,648
+Open in Google Maps opens the same point in Google Maps.
+
+34
+00:02:58,348 --> 00:03:04,680
+She clicks Locate Device. The message says: Locate command sent, location will update below shortly.
+
+35
+00:03:04,680 --> 00:03:12,717
+On the phone, the CyberNest app asks Android for a fresh, high-accuracy position, not an old cached one, and sends it to the server.
+
+36
+00:03:12,717 --> 00:03:16,329
+The page checks every three seconds, for up to thirty seconds.
+
+37
+00:03:16,329 --> 00:03:22,153
+A few seconds later the position changes: nine forty, with new coordinates, and the map moves with it.
+
+38
+00:03:22,853 --> 00:03:28,128
+Because CyberNest is the phone's Device Owner, it grants itself the location permission,
+
+39
+00:03:28,128 --> 00:03:33,505
+and on Android eleven and newer it also keeps the phone's location setting switched on.
+
+40
+00:03:33,505 --> 00:03:38,996
+So an employee cannot stop Locate or the geofence simply by turning location off.
+
+41
+00:03:38,996 --> 00:03:42,832
+If the phone is offline, the command waits, as chapter thirteen showed.
+
+42
+00:03:43,532 --> 00:03:49,344
+Below the map is the geofence. It is always a circle: a centre point and a radius in metres.
+
+43
+00:03:49,344 --> 00:03:56,582
+The note explains how to fill it in: copy the coordinates from Google Maps. If the phone leaves the circle, an alert is logged.
+
+44
+00:03:57,282 --> 00:04:04,057
+Saad's deliveries are in this part of the city, so Ayesha puts the centre close to his current position:
+
+45
+00:04:04,057 --> 00:04:10,573
+latitude thirty-three point six one zero nine, and longitude seventy-three point zero eight one five.
+
+46
+00:04:11,273 --> 00:04:13,903
+She first types a radius of forty metres.
+
+47
+00:04:13,903 --> 00:04:22,201
+A warning appears: small radii can be saved for testing, but Android's geofencing is not reliable below about a hundred metres,
+
+48
+00:04:22,201 --> 00:04:29,163
+because GPS and Wi-Fi positions can be off by twenty to fifty metres, so an alert may be late or missed.
+
+49
+00:04:29,163 --> 00:04:31,914
+She changes the radius to five hundred metres.
+
+50
+00:04:32,614 --> 00:04:34,277
+She clicks Save Geofence.
+
+51
+00:04:34,277 --> 00:04:41,538
+The message says: Geofence saved, and below the form: Active, five hundred metre radius around the centre point.
+
+52
+00:04:41,538 --> 00:04:45,329
+The server stores the circle and sends it to the phone straight away.
+
+53
+00:04:45,329 --> 00:04:50,698
+Android itself then watches the circle in the background, which uses very little battery.
+
+54
+00:04:50,698 --> 00:04:58,911
+Android forgets geofences when a phone restarts, so after a restart the app asks the server for its geofence and sets it again.
+
+55
+00:04:59,611 --> 00:05:05,137
+A phone has one geofence at a time; saving a new circle replaces the old one.
+
+56
+00:05:05,137 --> 00:05:09,482
+Remove Geofence asks first: Remove this device's geofence?
+
+57
+00:05:09,482 --> 00:05:17,095
+Confirming switches the geofence off and tells the phone to stop watching. Ayesha cancels, so Saad's geofence stays active.
+
+58
+00:05:17,795 --> 00:05:27,403
+Saad's Geofence Exit History is still empty. For an example, Ayesha searches the map for NX FLD zero five, Jawad Rehman's phone.
+
+59
+00:05:27,403 --> 00:05:33,025
+It is offline, and its position is three days old, so the card warns: Stale location.
+
+60
+00:05:33,025 --> 00:05:37,313
+This is the last position the device reported, and it may have moved since.
+
+61
+00:05:38,013 --> 00:05:44,313
+On its Location tab, the geofence is active: a circle with a radius of two thousand metres.
+
+62
+00:05:44,313 --> 00:05:52,021
+The Geofence Exit History lists one exit, on the twenty-seventh of November, with the position where the phone was when it left.
+
+63
+00:05:52,021 --> 00:05:58,222
+Refresh reloads the list; it also reloads by itself every fifteen seconds while the tab is open.
+
+64
+00:05:58,922 --> 00:06:05,883
+When a phone leaves its circle, Android tells the CyberNest app, which reports the exit and the position to the server.
+
+65
+00:06:05,883 --> 00:06:13,779
+The server records the exit, updates the phone's last known location, and writes a geofence exit entry in the audit log.
+
+66
+00:06:13,779 --> 00:06:22,511
+Every Organization Admin also gets a high-priority notification: Geofence violation, device left its assigned area.
+
+67
+00:06:22,511 --> 00:06:26,086
+The next two chapters show the audit log and the notifications.
+
+68
+00:06:26,786 --> 00:06:32,083
+Back on the map, phones that have never reported a position are not placed at a made-up point.
+
+69
+00:06:32,083 --> 00:06:41,178
+They are listed below the map under Unknown location: four Nexora phones, with the employee, department, status, battery and last heartbeat.
+
+70
+00:06:41,178 --> 00:06:46,755
+View Device Details opens the phone, where Locate Device asks it for its first position.
+
+71
+00:06:47,455 --> 00:06:52,659
+Locate Device, Save Geofence and Remove Geofence are for the Organization Admin,
+
+72
+00:06:52,659 --> 00:06:58,790
+and for a Department Manager on the phones of their own department, as chapter twenty shows.
+
+73
+00:06:58,790 --> 00:07:09,074
+The Super Admin sees the same Location tab read-only: the last position, and whether a geofence is active, but no Locate button and no geofence form.
+
+74
+00:07:09,074 --> 00:07:15,760
+A phone without any position yet shows: No location reported yet, click Locate Device to request one.
+
+75
+00:07:16,460 --> 00:07:24,161
+To sum up: the Device Map shows the organization's phones, green online and red offline, at their last reported position.
+
+76
+00:07:24,161 --> 00:07:27,103
+Locate Device asks a phone for a fresh position.
+
+77
+00:07:27,103 --> 00:07:35,252
+A geofence is a circle around a centre point; when the phone leaves it, the exit is recorded, logged, and the admins are notified.
+
+78
+00:07:35,252 --> 00:07:37,983
+In the next chapter, we look at alerts and audit logs.

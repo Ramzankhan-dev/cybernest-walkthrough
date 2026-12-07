@@ -1,0 +1,215 @@
+1
+00:00:04,800 --> 00:00:13,901
+In this last chapter, we stay on Hamza's phone, NX FLD fifteen, and see what happens there when an admin sends a command or a policy applies:
+
+2
+00:00:13,901 --> 00:00:19,569
+the lock screen, ring, kiosk mode, the Mobile Data Required screen, and blocked apps.
+
+3
+00:00:19,569 --> 00:00:25,116
+As in the previous chapter, the phone screens are recreated from the app's own layouts and texts.
+
+4
+00:00:25,816 --> 00:00:31,836
+As chapter one showed, a command goes from the dashboard to the backend, which hands it to Firebase.
+
+5
+00:00:31,836 --> 00:00:38,435
+Firebase delivers it to the phone as a push message, and the CyberNest app carries it out and reports back.
+
+6
+00:00:38,435 --> 00:00:42,916
+The command then shows executed on the dashboard, or failed with the reason.
+
+7
+00:00:43,616 --> 00:00:49,763
+Ayesha clicks Lock on NX FLD fifteen. On the phone, a full-screen page appears: Device Locked.
+
+8
+00:00:49,763 --> 00:00:54,352
+This device has been locked by your administrator. Contact them to have it unlocked.
+
+9
+00:00:54,352 --> 00:01:00,134
+At the bottom is the organization's name, Nexora Logistics, which the app saved at enrollment.
+
+10
+00:01:00,834 --> 00:01:06,791
+This is not the normal Android lock screen, which the user could open with their own PIN.
+
+11
+00:01:06,791 --> 00:01:11,382
+The page is pinned on top of everything: Back, Home and Recents do nothing.
+
+12
+00:01:11,382 --> 00:01:19,068
+Turning the screen off and on brings it back, and so does restarting the phone, because the app shows it again as soon as the phone starts.
+
+13
+00:01:19,068 --> 00:01:21,671
+Opening the CyberNest app shows the same page.
+
+14
+00:01:22,371 --> 00:01:28,193
+Only the Unlock command ends it. The page closes at once, and the phone returns to normal use.
+
+15
+00:01:28,193 --> 00:01:37,051
+The admin lock always comes first: it covers the kiosk and the Mobile Data Required screen, which come back after Unlock if they are still needed.
+
+16
+00:01:37,751 --> 00:01:39,693
+Ring helps to find a lost phone.
+
+17
+00:01:39,693 --> 00:01:45,481
+The phone plays its ringtone at full alarm volume and vibrates, and shows a notification:
+
+18
+00:01:45,481 --> 00:01:51,618
+Ring from CyberNest Admin, or Ring from CyberNest Manager when a Department Manager sent it.
+
+19
+00:01:51,618 --> 00:01:55,938
+Tap to stop ringing. Otherwise it stops by itself after fifteen seconds.
+
+20
+00:01:56,638 --> 00:02:02,994
+Enable Kiosk, on the device details or in the Command Center, pins the phone to the CyberNest app.
+
+21
+00:02:02,994 --> 00:02:10,873
+Hamza can still use its tabs, but he cannot leave it: Home and Recents do nothing, and the notification shade cannot be pulled down.
+
+22
+00:02:10,873 --> 00:02:15,203
+Android does not ask for confirmation, because the app is the Device Owner.
+
+23
+00:02:15,903 --> 00:02:20,105
+Kiosk mode survives a restart: the phone goes straight back into it.
+
+24
+00:02:20,105 --> 00:02:30,742
+A policy with Enable kiosk mode can pin another app instead, given by its package name, and with working hours, the kiosk applies only inside the time window.
+
+25
+00:02:30,742 --> 00:02:33,195
+Disable Kiosk releases the phone at once.
+
+26
+00:02:33,895 --> 00:02:39,143
+If Ayesha locks a phone that is in kiosk mode, the lock screen covers the kiosk.
+
+27
+00:02:39,143 --> 00:02:42,838
+After Unlock, the phone goes back into kiosk mode by itself.
+
+28
+00:02:43,538 --> 00:02:48,360
+Hamza's policy, Field Staff Standard, includes Mobile data, always on.
+
+29
+00:02:48,360 --> 00:02:54,239
+Its goal is to keep the phone reachable: on Wi-Fi at the office, on mobile data outside.
+
+30
+00:02:54,239 --> 00:02:59,491
+While the policy applies, the mobile network settings and airplane mode are locked by the admin.
+
+31
+00:03:00,191 --> 00:03:05,147
+On the road, without Wi-Fi, Hamza switches mobile data off in Quick Settings.
+
+32
+00:03:05,147 --> 00:03:09,794
+The app notices at once and first tries to switch data back on by itself.
+
+33
+00:03:09,794 --> 00:03:13,505
+Many Android phones do not allow that, so the next step follows.
+
+34
+00:03:14,205 --> 00:03:19,030
+If data is still off, a full-screen page appears: Mobile Data Required.
+
+35
+00:03:19,030 --> 00:03:28,532
+It explains that the organization requires mobile data whenever Wi-Fi is not connected, so commands, alerts and location tracking keep working.
+
+36
+00:03:29,232 --> 00:03:36,072
+The page cannot be closed. Back does nothing, and if Hamza presses Home, the page comes back after a few seconds.
+
+37
+00:03:36,072 --> 00:03:45,288
+It is not shown when Wi-Fi is connected, when no SIM card is ready, or while the screen is off; the check runs again when the phone is unlocked.
+
+38
+00:03:45,988 --> 00:03:53,289
+The button Turn On Mobile Data unlocks the mobile network setting for a short time and opens Android's Internet panel.
+
+39
+00:03:53,289 --> 00:03:59,211
+Hamza switches his SIM's data on. The page closes by itself, and the settings are locked again.
+
+40
+00:03:59,211 --> 00:04:02,453
+If he comes back without switching data on, the page stays.
+
+41
+00:04:03,153 --> 00:04:10,843
+Finally, blocked apps. Hamza has installed YouTube. Next to it are the four Policy Template apps, such as RouteBook Driver.
+
+42
+00:04:10,843 --> 00:04:16,501
+These are Locked: the employee cannot uninstall them. A Required app that is removed is installed again.
+
+43
+00:04:17,201 --> 00:04:21,657
+Ayesha blocks YouTube on the Apps tab of the device, as in chapter ten.
+
+44
+00:04:21,657 --> 00:04:26,527
+On the phone, the app is hidden: its icon disappears, and it cannot be opened.
+
+45
+00:04:26,527 --> 00:04:29,819
+Its data stays on the phone, and Unblock brings the app back.
+
+46
+00:04:30,519 --> 00:04:35,432
+On the Sync tab, Blocked apps now counts one, and its list shows YouTube, Blocked.
+
+47
+00:04:35,432 --> 00:04:39,250
+The app also checks this list regularly and after every sync.
+
+48
+00:04:39,250 --> 00:04:47,999
+If a blocked app becomes visible again, for example because it was reinstalled, or a command was missed while the phone was offline, it is hidden again.
+
+49
+00:04:48,699 --> 00:04:57,530
+The CyberNest app itself can never be blocked or uninstalled: such a command is refused with: CyberNest Agent is system protected.
+
+50
+00:04:57,530 --> 00:05:05,832
+The other policy rules, such as the camera, Bluetooth, USB transfer and screenshots, are applied through Android's own device policies,
+
+51
+00:05:05,832 --> 00:05:11,631
+and working hours switch the camera, Bluetooth and kiosk rules on and off every thirty seconds.
+
+52
+00:05:12,331 --> 00:05:20,152
+To sum up: Lock shows a screen that only Unlock removes. Ring makes a phone easy to find. Kiosk mode pins the phone to one app.
+
+53
+00:05:20,152 --> 00:05:25,882
+Mobile data, always on, keeps the phone reachable, and blocked apps are hidden and stay hidden.
+
+54
+00:05:25,882 --> 00:05:32,926
+This completes the CyberNest walkthrough, from the Super Admin's dashboard to the employee's phone. Thank you for watching.

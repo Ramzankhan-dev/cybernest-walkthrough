@@ -1,0 +1,355 @@
+1
+00:00:04,800 --> 00:00:13,473
+Welcome to the complete walkthrough of CyberNest. CyberNest is an Android Mobile Device Management system, or MDM for short.
+
+2
+00:00:13,473 --> 00:00:23,442
+It lets an organization enroll its company phones, apply security policies to them, send remote commands, and keep an eye on every device from one place.
+
+3
+00:00:23,442 --> 00:00:28,917
+In this first chapter we look at how the system is built, who uses it, and how to sign in.
+
+4
+00:00:28,917 --> 00:00:32,687
+The later chapters then go through every screen, role by role.
+
+5
+00:00:32,687 --> 00:00:42,671
+All the data you will see is demo data: a fictional company called Nexora Logistics in Islamabad, and three more organizations for the Super Admin chapters.
+
+6
+00:00:43,371 --> 00:00:48,155
+CyberNest has three parts that work together. The first is the CyberNest Dashboard.
+
+7
+00:00:48,155 --> 00:00:54,355
+This is the web application you will see in most of this series. It is built with React and runs in the browser.
+
+8
+00:00:54,355 --> 00:01:01,799
+Administrators use it to manage organizations, departments, employees, devices, policies, commands and reports.
+
+9
+00:01:02,499 --> 00:01:10,458
+The second part is the CyberNest Backend. It is a Node.js REST API with a PostgreSQL database behind it.
+
+10
+00:01:10,458 --> 00:01:17,704
+Everything you create in the dashboard is saved here, and the backend also checks who is allowed to see and change what.
+
+11
+00:01:17,704 --> 00:01:25,078
+When a command has to reach a phone, the backend sends it through Firebase Cloud Messaging, Google's push messaging service.
+
+12
+00:01:25,778 --> 00:01:30,482
+The third part is the CyberNest Agent, an Android app written in Kotlin.
+
+13
+00:01:30,482 --> 00:01:35,545
+It is installed on each employee's company phone and set up as the Device Owner.
+
+14
+00:01:35,545 --> 00:01:44,654
+That special Android status is what allows the app to lock the phone, block features such as the camera, and enforce the rules an administrator chooses.
+
+15
+00:01:45,354 --> 00:01:49,179
+To see how the three parts connect, let's follow a single command.
+
+16
+00:01:49,179 --> 00:01:54,657
+It starts in the dashboard, where an administrator clicks a button such as Lock on one of the devices.
+
+17
+00:01:55,357 --> 00:02:04,879
+The dashboard sends the request to the backend, together with the administrator's session token, so the backend knows who is asking and whether they are allowed to.
+
+18
+00:02:04,879 --> 00:02:10,703
+The backend saves the command for that device with the status pending, and then hands it to Firebase.
+
+19
+00:02:11,403 --> 00:02:16,183
+Firebase Cloud Messaging delivers the command to the phone as a push message.
+
+20
+00:02:16,183 --> 00:02:20,428
+As soon as Firebase accepts it, the status of the command changes to sent.
+
+21
+00:02:21,128 --> 00:02:25,982
+On the phone, the CyberNest Agent receives the message and carries out the command.
+
+22
+00:02:25,982 --> 00:02:32,851
+It then reports back to the backend, and the status becomes executed, or failed if the phone ran into an error.
+
+23
+00:02:33,551 --> 00:02:40,107
+You will meet these status words, pending, sent, executed and failed, in the command history on the dashboard.
+
+24
+00:02:40,107 --> 00:02:46,984
+A command that is no longer needed can also be cancelled. The chapter on remote commands covers all of this in detail.
+
+25
+00:02:47,684 --> 00:02:52,593
+CyberNest has four kinds of users, and each one sees a different part of the system.
+
+26
+00:02:53,293 --> 00:02:55,710
+The Super Admin owns the whole platform.
+
+27
+00:02:55,710 --> 00:03:05,235
+The Super Admin creates organizations, can suspend them, manages policy templates, and watches critical security events across every organization.
+
+28
+00:03:05,235 --> 00:03:11,812
+A Super Admin can open any organization's departments, employees and devices, but only to view them.
+
+29
+00:03:12,512 --> 00:03:15,164
+The Organization Admin runs one company.
+
+30
+00:03:15,164 --> 00:03:25,930
+Inside that organization they create departments and employees, enroll devices, write and assign policies, send commands, manage applications, and read the reports.
+
+31
+00:03:26,630 --> 00:03:30,211
+The Department Manager is limited to a single department.
+
+32
+00:03:30,211 --> 00:03:38,556
+A manager sees only the employees and devices of their own department, and can send commands, check compliance and handle alerts for them.
+
+33
+00:03:39,256 --> 00:03:44,422
+Finally, the Employee does not use the dashboard at all, and has no dashboard account.
+
+34
+00:03:44,422 --> 00:03:52,651
+Employees use the CyberNest Agent app on the phone their company enrolled, and policies and commands arrive there automatically.
+
+35
+00:03:53,351 --> 00:03:56,414
+Now let's sign in. The sign-in page has two halves.
+
+36
+00:03:56,414 --> 00:04:06,917
+On the left is a short summary of what CyberNest does: enrollment and remote device commands, policy enforcement and compliance, and real-time alerts with audit trails.
+
+37
+00:04:06,917 --> 00:04:11,118
+On the right is the sign-in form, where all three dashboard roles sign in.
+
+38
+00:04:11,818 --> 00:04:19,062
+The first field is Role. It offers three choices: Super Admin, Organization Admin and Department Manager.
+
+39
+00:04:19,062 --> 00:04:21,084
+Choose the role that belongs to your account.
+
+40
+00:04:21,784 --> 00:04:24,476
+Next, type your email address and your password.
+
+41
+00:04:24,476 --> 00:04:30,089
+In this example we sign in as Muhammad Ramzan, the Super Admin of our demo platform.
+
+42
+00:04:30,789 --> 00:04:37,835
+The eye icon at the end of the password field shows the password, so you can check what you typed. Click it again to hide it.
+
+43
+00:04:38,535 --> 00:04:40,691
+The role you pick must match your account.
+
+44
+00:04:40,691 --> 00:04:50,271
+Here the role is still set to Organization Admin, so the sign-in is refused, and a message explains that this account is not an Organization Admin.
+
+45
+00:04:50,271 --> 00:04:55,628
+A wrong email or password shows the message Invalid email or password instead.
+
+46
+00:04:55,628 --> 00:05:04,801
+After five wrong passwords in a row the account is locked for fifteen minutes, unless the organization has set different limits in its security settings.
+
+47
+00:05:05,501 --> 00:05:11,192
+We change the role to Super Admin and click Sign in. The dashboard opens and greets the user by name.
+
+48
+00:05:11,892 --> 00:05:16,395
+The session belongs to this browser tab. Reloading the page does not sign you out.
+
+49
+00:05:16,395 --> 00:05:24,694
+The session ends when you sign out, when you close the tab, or when you stay inactive for longer than the session timeout your organization has set.
+
+50
+00:05:25,394 --> 00:05:32,372
+If you forget your password, click Forgot password on the sign-in page. Enter your registered email address and click Send code.
+
+51
+00:05:33,072 --> 00:05:38,884
+CyberNest emails you a six-digit verification code. Type the code and click Verify code.
+
+52
+00:05:38,884 --> 00:05:45,837
+If the email does not arrive, you can request a new code after sixty seconds. Each code stays valid for five minutes.
+
+53
+00:05:46,537 --> 00:05:50,428
+Then choose a new password and type it a second time to confirm it.
+
+54
+00:05:50,428 --> 00:05:59,533
+The same password rule applies everywhere in CyberNest: at least eight characters, with an uppercase letter, a lowercase letter, a number and a symbol.
+
+55
+00:05:59,533 --> 00:06:06,465
+Click Reset password. The page confirms the change, and you can go back to the sign-in page and use your new password.
+
+56
+00:06:07,165 --> 00:06:14,264
+Every role lands on the same Dashboard page, but what it contains depends on the role. This is the Super Admin's view.
+
+57
+00:06:14,264 --> 00:06:25,338
+Its cards count devices, online and offline devices, organizations, active and suspended organizations, employees, and critical events from the last seven days.
+
+58
+00:06:25,338 --> 00:06:27,179
+Chapter two looks at each of them.
+
+59
+00:06:27,179 --> 00:06:33,614
+Under Management the sidebar lists Organizations, Departments, Employees, Devices and Device Map.
+
+60
+00:06:33,614 --> 00:06:39,743
+Under Security it lists Policies, Policy Templates, Audit Logs and Critical Security Events.
+
+61
+00:06:39,743 --> 00:06:42,153
+Then come Live Chat, Reports and Profile.
+
+62
+00:06:42,853 --> 00:06:50,208
+Here is the same page for Ayesha Siddiqui, the Organization Admin of Nexora Logistics, our demo company.
+
+63
+00:06:50,208 --> 00:06:53,128
+Her role and organization appear under the greeting.
+
+64
+00:06:53,128 --> 00:07:01,448
+Her sidebar adds an Operations group with Commands, Applications and Notifications, along with Compliance, Alerts and Settings.
+
+65
+00:07:01,448 --> 00:07:07,421
+Policy Templates and Critical Security Events are missing, because they belong to the Super Admin.
+
+66
+00:07:08,121 --> 00:07:16,171
+And this is Sana Malik, the manager of the Field Operations department. Her dashboard counts only Field Operations devices.
+
+67
+00:07:16,171 --> 00:07:23,913
+Her sidebar is shorter again: there is no Organization, Departments, Policies, Applications, Audit Logs or Settings.
+
+68
+00:07:23,913 --> 00:07:26,943
+Everything she sees is limited to her own department.
+
+69
+00:07:27,643 --> 00:07:34,040
+Before we finish, let's look at the parts of the screen that stay the same on every page. Along the top is the header.
+
+70
+00:07:34,740 --> 00:07:36,572
+The bell collects notifications.
+
+71
+00:07:36,572 --> 00:07:46,366
+Super Admins and Organization Admins receive alerts here, such as a failed sign-in or a security event, and unread chat messages appear here too.
+
+72
+00:07:46,366 --> 00:07:52,978
+The red badge counts what is unread. Click the bell to open the list, where you can mark items as read or delete them.
+
+73
+00:07:53,678 --> 00:07:58,972
+Next to it is the theme switch, which changes the dashboard between a light and a dark look.
+
+74
+00:07:58,972 --> 00:08:03,016
+Your choice is remembered in this browser. In this series we use the light theme.
+
+75
+00:08:03,716 --> 00:08:10,904
+Then come your name and role, and the Sign out button. Signing out also ends the session on the server, so it cannot be reused.
+
+76
+00:08:11,604 --> 00:08:17,437
+On the left is the sidebar. Its pages are arranged in groups, such as Management and Security.
+
+77
+00:08:17,437 --> 00:08:19,784
+Click the name of a group to open or close it.
+
+78
+00:08:20,484 --> 00:08:26,751
+The arrow button at the top makes the sidebar narrow, with icons only, which gives the page more room.
+
+79
+00:08:26,751 --> 00:08:28,662
+Click it again to bring the labels back.
+
+80
+00:08:29,362 --> 00:08:38,072
+Finally, the round button in the bottom-right corner opens the CyberNest AI Assistant, which answers questions about using the dashboard.
+
+81
+00:08:38,072 --> 00:08:39,843
+We look at it in chapter seventeen.
+
+82
+00:08:40,543 --> 00:08:44,358
+For employees, everything happens in the CyberNest Agent app.
+
+83
+00:08:44,358 --> 00:08:50,739
+Once the phone is enrolled, the Status screen shows whether the device is protected and in compliance,
+
+84
+00:08:50,739 --> 00:08:55,076
+together with its policy, department, last sync time and organization.
+
+85
+00:08:55,776 --> 00:09:00,262
+At the bottom are four tabs. Sync shows the last sync and has a Sync now button.
+
+86
+00:09:00,262 --> 00:09:07,375
+Alerts lists the messages sent by administrators. More holds Support, About and the request to unenroll the device.
+
+87
+00:09:07,375 --> 00:09:10,435
+Chapters twenty-two and twenty-three cover the app in full.
+
+88
+00:09:11,135 --> 00:09:19,594
+That's the overview. CyberNest is a web dashboard, a backend and an Android agent, used by four roles, each with its own scope.
+
+89
+00:09:19,594 --> 00:09:29,866
+In the next chapter we sign in as the Super Admin and explore the Dashboard and the Organizations page, where new organizations are created, edited and suspended.

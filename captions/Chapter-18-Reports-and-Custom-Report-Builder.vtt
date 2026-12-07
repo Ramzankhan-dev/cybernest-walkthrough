@@ -1,0 +1,265 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.721
+This is the last chapter for the Organization Admin.
+
+2
+00:00:07.721 --> 00:00:15.082
+Reports turns everything in Nexora Logistics into tables that Ayesha Siddiqui can read on the page and download.
+
+3
+00:00:15.082 --> 00:00:24.561
+There are two tabs: Organization Reports, ten ready-made reports, and the Custom Report Builder, where she chooses the data, the columns and the filters herself.
+
+4
+00:00:25.261 --> 00:00:30.480
+Reports is near the bottom of the menu. Each card is one report, with a short description.
+
+5
+00:00:30.480 --> 00:00:34.796
+The selected card has a green outline, and its table appears below.
+
+6
+00:00:34.796 --> 00:00:40.946
+All reports cover only Nexora Logistics; no other organization's data is ever included.
+
+7
+00:00:41.646 --> 00:00:44.021
+Device Inventory is selected first.
+
+8
+00:00:44.021 --> 00:00:49.805
+It lists every device, forty-eight rows: the device name, employee, device ID, model,
+
+9
+00:00:49.805 --> 00:00:56.464
+manufacturer, Android version, IMEI, battery, and whether the phone is online or offline right now.
+
+10
+00:00:57.164 --> 00:01:00.425
+The reports show the data as it is when the page loads.
+
+11
+00:01:00.425 --> 00:01:09.326
+A phone that has never been given to anyone shows Unassigned as the employee, like the new phone at the top, which is still waiting to be enrolled.
+
+12
+00:01:09.326 --> 00:01:13.672
+Status online means the phone sent its heartbeat in the last ninety seconds.
+
+13
+00:01:14.372 --> 00:01:16.384
+Above each table are two buttons.
+
+14
+00:01:16.384 --> 00:01:26.213
+PDF downloads the table as a landscape PDF file, with the report's title; if there are many columns, the page widens so that nothing is cut off.
+
+15
+00:01:26.213 --> 00:01:34.410
+Excel downloads the same rows as a CSV file, which opens in Excel. The buttons are disabled when a report has no rows.
+
+16
+00:01:34.410 --> 00:01:37.716
+The Refresh button above the cards loads all the data again.
+
+17
+00:01:38.416 --> 00:01:46.216
+Department Usage shows each of the six departments, with its default policy, its number of employees and its number of devices.
+
+18
+00:01:46.916 --> 00:01:53.237
+The Employee Report lists all fifty-two employees with their code, department, device, and status.
+
+19
+00:01:53.237 --> 00:02:02.474
+The Policy Report shows each policy's restrictions side by side: camera, Bluetooth, Wi-Fi, USB, kiosk mode, and working hours.
+
+20
+00:02:03.174 --> 00:02:09.404
+The Compliance Report lists every device that has a policy, with its employee, department, policy,
+
+21
+00:02:09.404 --> 00:02:15.193
+compliance status and last sync, the same statuses as the Compliance page in chapter twelve.
+
+22
+00:02:15.893 --> 00:02:21.001
+The Application Report lists the nine apps of chapter fourteen: package, category,
+
+23
+00:02:21.001 --> 00:02:26.848
+whether the app is allowed or blocked, and how many devices it is assigned to and installed on.
+
+24
+00:02:27.548 --> 00:02:36.798
+The Security Report lists the security issues: phones with root access detected, and phones that are offline, with the time each was last seen.
+
+25
+00:02:36.798 --> 00:02:39.450
+It uses the same rules as the Alerts page.
+
+26
+00:02:39.450 --> 00:02:44.491
+Battery Health lists the battery level of every phone, and its card shows the average.
+
+27
+00:02:44.491 --> 00:02:49.168
+The Storage Report shows the storage used and the total storage of each phone.
+
+28
+00:02:49.868 --> 00:02:57.128
+The Activity Report lists the commands sent to devices: the time, who sent it, the command, the device and the status.
+
+29
+00:02:57.128 --> 00:03:03.270
+It is the only ready-made report with dates. Ayesha sets From to the fifth of December and clicks Apply.
+
+30
+00:03:03.270 --> 00:03:05.017
+The list now starts from that date.
+
+31
+00:03:05.717 --> 00:03:10.630
+When a ready-made report doesn't fit, the Custom Report Builder makes one to measure.
+
+32
+00:03:10.630 --> 00:03:16.774
+It works like the Super Admin's builder in chapter six, but only ever with this organization's data.
+
+33
+00:03:17.474 --> 00:03:18.692
+It has four parts.
+
+34
+00:03:18.692 --> 00:03:27.935
+Data source picks what to report on: Devices, Employees, Commands and Activity, Departments, Policies, Applications, or Audit Logs.
+
+35
+00:03:27.935 --> 00:03:30.295
+Columns, Filters, and a date range follow.
+
+36
+00:03:30.995 --> 00:03:36.724
+Ayesha wants a list of the offline phones, to share with her managers. She keeps Devices.
+
+37
+00:03:36.724 --> 00:03:46.135
+The usual columns are already ticked: employee, department, device name, device ID, model, online or offline, battery, and last seen.
+
+38
+00:03:46.135 --> 00:03:48.543
+She unticks Device UID and ticks Locked.
+
+39
+00:03:49.243 --> 00:03:54.491
+Devices has two filters: online or offline, and rooted. She chooses offline.
+
+40
+00:03:54.491 --> 00:04:02.123
+The date range for devices is the enrollment date; she leaves it empty, so all dates are included. Then she clicks Run report.
+
+41
+00:04:02.823 --> 00:04:07.672
+The preview shows eleven offline phones, with exactly the chosen columns.
+
+42
+00:04:07.672 --> 00:04:11.939
+PDF and Excel download it, just like the ready-made reports.
+
+43
+00:04:11.939 --> 00:04:19.952
+If a custom report has more than one thousand rows, the first thousand are shown, and a note asks to narrow the filters or the dates.
+
+44
+00:04:20.652 --> 00:04:26.877
+Some filters are lists with fixed choices, and others are text boxes that match any part of a value.
+
+45
+00:04:26.877 --> 00:04:32.942
+For Employees, the filters are Status contains, a text box, and Has device, true or false.
+
+46
+00:04:32.942 --> 00:04:36.141
+The date range now means the date an employee was added.
+
+47
+00:04:36.841 --> 00:04:40.138
+Ayesha sets Has device to false and runs the report.
+
+48
+00:04:40.138 --> 00:04:45.228
+Seven employees don't have a phone yet, each listed with their department and email.
+
+49
+00:04:45.228 --> 00:04:49.201
+This is a handy list for the next round of enrollments from chapter nine.
+
+50
+00:04:49.901 --> 00:04:55.111
+Next, the failed commands of this month. She switches the data source to Commands and Activity.
+
+51
+00:04:55.111 --> 00:05:00.268
+The columns and filters change with it, and the date range now means the issued date.
+
+52
+00:05:00.268 --> 00:05:05.911
+She ticks Error, sets the status filter to failed, and the dates from the first to the seventh of December.
+
+53
+00:05:06.611 --> 00:05:13.594
+One row: the kiosk command for NX WHS nineteen, which the phone refused, with the error message.
+
+54
+00:05:13.594 --> 00:05:16.015
+This is the failed command from chapter thirteen.
+
+55
+00:05:16.715 --> 00:05:19.319
+Last, the failed sign-ins, from the audit log.
+
+56
+00:05:19.319 --> 00:05:24.936
+She chooses Audit Logs, types login in Action contains, and sets the status to failure.
+
+57
+00:05:24.936 --> 00:05:30.105
+Note that the date range is kept when the data source changes, so she clears it first.
+
+58
+00:05:30.105 --> 00:05:35.391
+The report finds two: an employee sign-in on a phone, and one of her own on the dashboard.
+
+59
+00:05:36.091 --> 00:05:45.994
+Next to Run report, Refresh reloads the builder and runs the current report again, so the preview shows the latest data, for example after a phone comes back online.
+
+60
+00:05:46.694 --> 00:05:53.696
+A report needs at least one column. If all the boxes are unticked, Run report shows: Select at least one column.
+
+61
+00:05:54.396 --> 00:05:59.516
+Department Managers have the same Reports page, limited to their own department.
+
+62
+00:05:59.516 --> 00:06:08.565
+They don't see Department Usage, the Policy Report or the Application Report, and their builder offers only Devices, Employees, and Commands.
+
+63
+00:06:08.565 --> 00:06:10.035
+Chapter twenty-one shows it.
+
+64
+00:06:10.735 --> 00:06:17.844
+To sum up: Organization Reports gives ten ready-made reports, each downloadable as PDF or Excel.
+
+65
+00:06:17.844 --> 00:06:25.061
+The Custom Report Builder combines a data source, columns, filters and a date range into a report of your own.
+
+66
+00:06:25.061 --> 00:06:32.894
+This completes the Organization Admin chapters. Next, we sign in as Sana Malik, the Department Manager of Field Operations.

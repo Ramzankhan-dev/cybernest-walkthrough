@@ -1,0 +1,203 @@
+1
+00:00:04,800 --> 00:00:07,644
+This is the last chapter for the Department Manager.
+
+2
+00:00:07,644 --> 00:00:16,796
+Sana Malik checks her department's compliance and alerts, sends a notification to her team, answers a chat message from Ayesha, and runs reports.
+
+3
+00:00:17,496 --> 00:00:25,155
+Compliance, under Security, is the page from chapter twelve, limited to Field Operations. Thirteen phones have a policy.
+
+4
+00:00:25,155 --> 00:00:29,289
+Six are Compliant, six are Non-Compliant, and one is Pending Sync.
+
+5
+00:00:29,289 --> 00:00:34,548
+None failed and none is without a policy, so the compliance rate is forty-six percent.
+
+6
+00:00:35,248 --> 00:00:41,800
+A phone is Non-Compliant here when it has not synced recently, which is the case for her offline phones.
+
+7
+00:00:41,800 --> 00:00:43,782
+She filters the list to Non-Compliant.
+
+8
+00:00:44,482 --> 00:00:52,931
+Force Sync, in the last column, asks a phone to fetch all its policies again and apply them. Sana clicks it for NX FLD eleven.
+
+9
+00:00:52,931 --> 00:00:58,941
+The message confirms the sync was requested; the phone carries it out as soon as it is back online.
+
+10
+00:00:59,641 --> 00:01:04,291
+Alerts, also under Security, lists the active alerts, fourteen right now.
+
+11
+00:01:04,291 --> 00:01:09,562
+Device alerts are her offline phones, and phones with low battery or root access.
+
+12
+00:01:09,562 --> 00:01:16,218
+Compliance alerts are her non-compliant phones. The list at the top filters by source, and Refresh loads them again.
+
+13
+00:01:16,918 --> 00:01:21,276
+At the bottom are the Audit alerts, the serious events from the audit log.
+
+14
+00:01:21,276 --> 00:01:30,389
+A Department Manager sees only her own actions and events of her department's phones, so other departments and Ayesha's own events are not shown.
+
+15
+00:01:30,389 --> 00:01:35,146
+Here there is one: Sana's own failed sign-in this morning, when she mistyped her password.
+
+16
+00:01:35,846 --> 00:01:37,623
+The bell shows two new items.
+
+17
+00:01:37,623 --> 00:01:47,606
+For a Department Manager, the bell lists unread chat messages only; the alert notifications in the bell are for the Super Admin and the Organization Admin.
+
+18
+00:01:47,606 --> 00:01:54,921
+One is a direct message from Ayesha, and one is in the Department Coordination group. Clicking one opens Live Chat.
+
+19
+00:01:55,621 --> 00:02:04,502
+Live Chat lists the Department Coordination group, which she shares with Ayesha and the other managers, and her direct conversation with Ayesha.
+
+20
+00:02:04,502 --> 00:02:13,011
+A manager has no Super Admin tab, and cannot start new direct chats: only the Organization Admin can open one with a manager.
+
+21
+00:02:13,711 --> 00:02:21,139
+She opens Ayesha's message: can you check NX FLD zero five today? It has been offline for three days.
+
+22
+00:02:21,139 --> 00:02:27,435
+Sana answers that Jawad is on leave, and that she will pick up his phone this afternoon, and presses Enter.
+
+23
+00:02:27,435 --> 00:02:33,910
+The ticks show when Ayesha has read it. This is the conversation from chapter seventeen, seen from the manager's side.
+
+24
+00:02:34,610 --> 00:02:41,463
+Notifications opens the Notification Center from chapter seventeen, with the same cards and the same form.
+
+25
+00:02:41,463 --> 00:02:46,071
+The Device requests list appears only when her team's phones have sent requests.
+
+26
+00:02:46,771 --> 00:02:55,690
+Sana sees only the notifications she sent herself, and those sent to her department or its phones; here, her vehicle checklist from yesterday.
+
+27
+00:02:55,690 --> 00:02:58,864
+Organization-wide notifications are not shown to her.
+
+28
+00:02:59,564 --> 00:03:06,482
+She writes a reminder: Phones on charge overnight. The target list offers Everyone, her department, and single phones.
+
+29
+00:03:07,182 --> 00:03:10,047
+She leaves Everyone and clicks Send notification.
+
+30
+00:03:10,047 --> 00:03:16,411
+For a manager, Everyone means her own department: the server sends it to Field Operations only.
+
+31
+00:03:16,411 --> 00:03:21,019
+The history shows the target Field Operations, and Delivered to fourteen phones.
+
+32
+00:03:21,719 --> 00:03:24,555
+A single phone must also be in her department.
+
+33
+00:03:24,555 --> 00:03:33,967
+When she picks the spare phone NX NEW forty-six and sends, the server refuses: You can only notify devices in your own department.
+
+34
+00:03:33,967 --> 00:03:38,488
+She can also cancel or resend only the notifications she sent herself.
+
+35
+00:03:39,188 --> 00:03:46,083
+Reports has the same two tabs as for the Organization Admin, but the first is called Department Reports.
+
+36
+00:03:46,083 --> 00:03:56,201
+There are seven reports: Device Inventory, Employee Report, Compliance Report, Security Report, Battery Health, Storage Report, and Command Activity Report.
+
+37
+00:03:56,201 --> 00:04:01,981
+Department Usage, the Policy Report and the Application Report are for the Organization Admin.
+
+38
+00:04:02,681 --> 00:04:07,972
+The Device Inventory lists her thirteen phones and the three spare phones she may assign.
+
+39
+00:04:07,972 --> 00:04:13,629
+The Employee Report lists her fourteen employees. Each report downloads as PDF or Excel.
+
+40
+00:04:14,329 --> 00:04:21,881
+The Command Activity Report lists the commands sent to her phones, by her and by the Organization Admin, with a date range.
+
+41
+00:04:22,581 --> 00:04:28,850
+In the Custom Report Builder, her data sources are Devices, Employees, and Commands and Activity.
+
+42
+00:04:28,850 --> 00:04:36,259
+The data is always limited to her department, without her own phone. She runs the default Devices report: thirteen rows.
+
+43
+00:04:36,959 --> 00:04:41,806
+The AI Assistant from chapter seventeen is available to managers too.
+
+44
+00:04:41,806 --> 00:04:47,569
+Its header shows her role, Department Manager, and the suggested questions are written for her:
+
+45
+00:04:47,569 --> 00:04:53,753
+managing employees in her department, sending device commands, assigning policies, and offline devices.
+
+46
+00:04:54,453 --> 00:04:56,823
+She asks why a device is showing offline.
+
+47
+00:04:56,823 --> 00:05:03,154
+The verified answer explains the ninety-second heartbeat, which the phone sends about every thirty seconds,
+
+48
+00:05:03,154 --> 00:05:10,424
+and the usual causes: the phone is switched off, has no internet, battery saver stopped the agent, or the agent was removed.
+
+49
+00:05:11,124 --> 00:05:20,019
+To sum up: the Department Manager checks compliance and forces a sync, reviews alerts, chats with the Organization Admin and the other managers,
+
+50
+00:05:20,019 --> 00:05:26,128
+notifies her own team, and runs department reports, with the AI Assistant at hand for questions.
+
+51
+00:05:26,128 --> 00:05:31,968
+This completes the dashboard chapters. The last two chapters show the CyberNest app on the employee's phone.

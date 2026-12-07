@@ -1,0 +1,367 @@
+1
+00:00:04,800 --> 00:00:12,429
+Before CyberNest can manage a phone, the phone must be enrolled. In CyberNest, only company-owned phones can be enrolled.
+
+2
+00:00:12,429 --> 00:00:17,321
+Each phone is first registered by its serial number as a pre-approved device.
+
+3
+00:00:17,321 --> 00:00:22,802
+Then the Organization Admin generates a QR code that is bound to that one phone.
+
+4
+00:00:22,802 --> 00:00:28,995
+The CyberNest app on the phone scans the code, and the server checks that the phone's hardware matches.
+
+5
+00:00:28,995 --> 00:00:36,373
+In this chapter, Ayesha Siddiqui goes through these steps for Nexora Logistics, and also creates an enrollment profile.
+
+6
+00:00:37,073 --> 00:00:40,523
+Everything starts on the Devices page, under Management.
+
+7
+00:00:40,523 --> 00:00:45,842
+It first shows one card per department, with its name, code and number of devices.
+
+8
+00:00:45,842 --> 00:00:52,012
+The amber card in front is Unassigned Devices: phones that are not in any department yet.
+
+9
+00:00:52,012 --> 00:00:55,091
+Clicking a card opens that department's devices.
+
+10
+00:00:55,091 --> 00:01:01,640
+At the top right are Refresh and the Pre-Approved Devices button, which only the Organization Admin sees.
+
+11
+00:01:02,340 --> 00:01:09,730
+Pre-Approved Devices opens a window. As the note explains, these are company-owned phones, registered before enrollment.
+
+12
+00:01:09,730 --> 00:01:18,206
+When a QR code is generated for one of them, only a phone whose serial number, and IMEI if one was entered, matches can enroll with it.
+
+13
+00:01:18,206 --> 00:01:19,766
+Personal phones are refused.
+
+14
+00:01:20,466 --> 00:01:27,562
+At the bottom is the list of registered devices, with the total and how many are still available for a QR code.
+
+15
+00:01:27,562 --> 00:01:34,274
+Each row shows the device name, serial number, IMEI and status. Available means the phone has not enrolled yet.
+
+16
+00:01:34,274 --> 00:01:39,443
+Enrolled means it has, and below the badge are the phone's model and the enrollment date.
+
+17
+00:01:39,443 --> 00:01:43,353
+The search box finds a device by name, serial number or IMEI.
+
+18
+00:01:44,053 --> 00:01:47,494
+To register one phone, Ayesha fills in Add a device.
+
+19
+00:01:47,494 --> 00:01:55,479
+The device name is required and must be unique, for example NX FLD seventeen. The serial number is required too.
+
+20
+00:01:55,479 --> 00:01:58,327
+It is found on the phone under Settings, About phone.
+
+21
+00:01:58,327 --> 00:02:03,298
+It may contain three to sixty-four letters, digits, dots, dashes or underscores.
+
+22
+00:02:03,998 --> 00:02:10,498
+The IMEI is optional. Without it, only the serial number is checked. If it is entered, it must be fifteen digits.
+
+23
+00:02:10,498 --> 00:02:16,067
+With fourteen digits, the form says: IMEI must be fifteen digits, or leave it empty.
+
+24
+00:02:16,067 --> 00:02:23,825
+The server also checks that the IMEI is a real one. A mistyped digit is caught here: IMEI must be a valid fifteen-digit IMEI.
+
+25
+00:02:24,525 --> 00:02:27,364
+With the correct IMEI, Ayesha clicks Add Device.
+
+26
+00:02:27,364 --> 00:02:33,544
+A message confirms: NX FLD seventeen added, and the form is cleared for the next phone.
+
+27
+00:02:33,544 --> 00:02:39,870
+A serial number or IMEI that is already registered is refused, with the name of the device that has it.
+
+28
+00:02:40,570 --> 00:02:43,265
+For many phones at once there is the bulk upload.
+
+29
+00:02:43,265 --> 00:02:51,099
+It accepts a CSV or Excel file of up to one megabyte, with the columns device name, serial number and IMEI.
+
+30
+00:02:51,099 --> 00:02:57,786
+The IMEI may be empty, and the device name must be unique. Download sample gives a ready-made example file.
+
+31
+00:02:57,786 --> 00:03:01,927
+Ayesha can drag the file onto the box, or click the box to choose it.
+
+32
+00:03:01,927 --> 00:03:08,584
+The first row must be the header with these column names, and one file can hold up to one thousand devices.
+
+33
+00:03:08,584 --> 00:03:16,221
+In an Excel file, an IMEI stored as a number is read as plain digits, so it is not spoiled by scientific notation.
+
+34
+00:03:16,921 --> 00:03:21,838
+Her file has four rows. The result: two devices imported, two rows rejected.
+
+35
+00:03:21,838 --> 00:03:25,038
+The table explains each row by its line in the file.
+
+36
+00:03:25,038 --> 00:03:31,167
+Line four uses a name that already exists, and line five has a serial number that is too short.
+
+37
+00:03:31,167 --> 00:03:35,022
+The good rows are saved, and only the rejected ones need fixing.
+
+38
+00:03:35,722 --> 00:03:39,393
+Delete removes a pre-approved device, after a confirmation.
+
+39
+00:03:39,393 --> 00:03:48,494
+NX NEW forty-seven already has a QR code that has not been used yet, so the question warns that this code will stop working.
+
+40
+00:03:48,494 --> 00:03:56,714
+This is also the way to cancel a QR code that is no longer wanted, for example for a phone that was lost before it enrolled.
+
+41
+00:03:56,714 --> 00:04:03,240
+For a phone that has already enrolled, the phone stays enrolled; only the pre-approval record is removed.
+
+42
+00:04:03,940 --> 00:04:09,756
+Now Ayesha opens the Field Operations card. Above the device cards is the enrollment panel.
+
+43
+00:04:09,756 --> 00:04:15,886
+Its first row generates QR codes, and below it are the organization's enrollment profiles.
+
+44
+00:04:15,886 --> 00:04:19,643
+Nexora already has two: Warehouse Scanners and Field Phones.
+
+45
+00:04:19,643 --> 00:04:28,852
+Below the panel, the search box finds this department's devices by name, IMEI or user, and the device cards follow; the next chapter covers them.
+
+46
+00:04:29,552 --> 00:04:34,060
+An enrollment profile is a set of enrollment settings that can be reused.
+
+47
+00:04:34,060 --> 00:04:43,581
+Each one has a name, an optional default policy, the number of hours its QR codes stay valid, and whether the employee must sign in on the phone.
+
+48
+00:04:43,581 --> 00:04:52,340
+The list shows all of this: Field Phones, for example, uses Field Staff Standard, expires after forty-eight hours, and requires login.
+
+49
+00:04:53,040 --> 00:05:00,856
+New Profile opens the profile form. Ayesha names it Courier Phones, and picks Field Staff Standard as the default policy.
+
+50
+00:05:00,856 --> 00:05:05,252
+The default policy is applied to the phone as soon as it finishes enrolling.
+
+51
+00:05:05,252 --> 00:05:11,957
+The token expiry is a whole number of hours, one or more; empty means twenty-four. She enters seventy-two.
+
+52
+00:05:12,657 --> 00:05:18,859
+Require Employee Login means that, after enrollment, the phone shows the Employee Login screen,
+
+53
+00:05:18,859 --> 00:05:25,862
+and the employee must sign in with their Employee ID or email and the password set on the Employees page.
+
+54
+00:05:25,862 --> 00:05:32,490
+There is no way to skip it. Without this setting, the phone goes straight to the CyberNest home screen after enrollment.
+
+55
+00:05:32,490 --> 00:05:38,447
+Ayesha ticks it and clicks Save Profile. Courier Phones now appears in the list, with Login required.
+
+56
+00:05:39,147 --> 00:05:45,234
+Delete next to a profile removes it, after the browser asks: Delete profile Courier Phones?
+
+57
+00:05:45,234 --> 00:05:50,802
+The profiles belong to the whole organization, so the same list appears in every department.
+
+58
+00:05:51,502 --> 00:05:58,919
+Now the QR code. The button is called Bulk Enroll, and it stays disabled until a pre-assigned device is chosen.
+
+59
+00:05:58,919 --> 00:06:05,545
+Every QR code must be bound to one pre-approved phone; each click generates one code for one phone.
+
+60
+00:06:06,245 --> 00:06:08,276
+The first field is the employee name.
+
+61
+00:06:08,276 --> 00:06:13,946
+It is optional, and it is shown on the device card until the phone is assigned to an employee.
+
+62
+00:06:13,946 --> 00:06:18,788
+Ayesha types Hamza Qureshi, the new delivery officer from the previous chapter.
+
+63
+00:06:19,488 --> 00:06:22,000
+The first list picks the enrollment profile.
+
+64
+00:06:22,000 --> 00:06:30,205
+Ayesha picks Field Phones, so the code is valid for forty-eight hours, and the phone gets Field Staff Standard and the login screen.
+
+65
+00:06:30,205 --> 00:06:38,090
+Without a profile, the code expires after the Default QR expiry set in System Settings, twenty-four hours by default.
+
+66
+00:06:38,790 --> 00:06:44,835
+The second list shows only pre-approved phones that are still available, including the ones just added.
+
+67
+00:06:44,835 --> 00:06:48,570
+Ayesha picks NX FLD fifteen, and clicks Bulk Enroll.
+
+68
+00:06:49,270 --> 00:06:56,536
+The panel now shows the result. The enrollment code is a sixteen-character code, and the QR image below contains it.
+
+69
+00:06:56,536 --> 00:07:01,516
+In the CyberNest app, the employee scans the QR, or types the code by hand.
+
+70
+00:07:01,516 --> 00:07:10,929
+The line in bold says that the code is bound to NX FLD fifteen: only that phone, with a matching serial number or IMEI, can enroll with it.
+
+71
+00:07:11,629 --> 00:07:16,756
+A new card for NX FLD fifteen appears among the department's devices.
+
+72
+00:07:16,756 --> 00:07:24,698
+It is waiting for enrollment, so it has no IMEI, Android version or battery yet, and the user is the name Ayesha typed.
+
+73
+00:07:24,698 --> 00:07:29,254
+Because the phone has not connected yet, the card has a Show QR button.
+
+74
+00:07:29,254 --> 00:07:37,368
+It stays there until the phone enrolls, so the code can be opened again at any time, for example if the first QR was closed too early.
+
+75
+00:07:38,068 --> 00:07:43,493
+Show QR opens the code again, with a countdown: expires in forty-eight hours.
+
+76
+00:07:43,493 --> 00:07:48,211
+When the time is up, the QR is greyed out and the window says Token expired.
+
+77
+00:07:48,211 --> 00:07:52,698
+An expired code cannot be used; Ayesha would simply generate a new one.
+
+78
+00:07:53,398 --> 00:07:59,651
+On the phone, the CyberNest app must first be set up as Device Owner; chapter twenty-two shows this.
+
+79
+00:07:59,651 --> 00:08:04,206
+It then reads the phone's serial number and IMEI and sends them with the code.
+
+80
+00:08:04,206 --> 00:08:11,251
+If they do not match the pre-approved device, enrollment is refused: Device hardware verification failed.
+
+81
+00:08:11,251 --> 00:08:14,950
+A code that was already used, or has expired, is refused too.
+
+82
+00:08:15,650 --> 00:08:22,720
+If everything matches, the phone is enrolled and comes online. The pre-approved device changes from Available to Enrolled.
+
+83
+00:08:22,720 --> 00:08:28,862
+First, the apps of the organization's Policy Template, from chapter four, are installed on the phone.
+
+84
+00:08:28,862 --> 00:08:36,843
+Then the profile's default policy is applied, and the organization admins get a notification: New device enrolled.
+
+85
+00:08:36,843 --> 00:08:44,966
+On the device card, the Enrollment row shows Profile Enrollment for a phone enrolled with a profile, and Normal Enrollment otherwise.
+
+86
+00:08:45,666 --> 00:08:53,063
+Phones enrolled with a QR code generated from the Unassigned Devices card land there, without a department.
+
+87
+00:08:53,063 --> 00:08:58,294
+NX NEW forty-seven is such a phone; it is still waiting to enroll.
+
+88
+00:08:58,294 --> 00:09:07,382
+Once a phone is enrolled, Ayesha gives it to an employee on the Employees page, as chapter eight showed, and it moves into that employee's department.
+
+89
+00:09:08,082 --> 00:09:13,934
+To sum up: register company phones as pre-approved devices, one by one or from a file.
+
+90
+00:09:13,934 --> 00:09:20,544
+Optionally create enrollment profiles with a default policy, a QR expiry and employee login.
+
+91
+00:09:20,544 --> 00:09:27,607
+Then, in a department, choose a pre-assigned device and click Bulk Enroll to get a QR code bound to that phone.
+
+92
+00:09:27,607 --> 00:09:32,941
+In the next chapter we look at the enrolled devices and every tab of the device details.

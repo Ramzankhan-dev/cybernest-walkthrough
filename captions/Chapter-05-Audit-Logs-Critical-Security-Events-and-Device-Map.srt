@@ -1,0 +1,363 @@
+1
+00:00:04,800 --> 00:00:10,069
+This chapter covers three pages that help the Super Admin keep watch over the platform.
+
+2
+00:00:10,069 --> 00:00:13,717
+Audit Logs records what happens inside each organization.
+
+3
+00:00:13,717 --> 00:00:20,358
+Critical Security Events gathers the most serious of those events from every organization into one list.
+
+4
+00:00:20,358 --> 00:00:24,101
+And the Device Map shows where the phones are and whether they are online.
+
+5
+00:00:24,801 --> 00:00:32,605
+Open Audit Logs. As on the other Super Admin pages, you first choose an organization. Each card shows its name and code.
+
+6
+00:00:32,605 --> 00:00:34,067
+Click Nexora Logistics.
+
+7
+00:00:34,767 --> 00:00:40,432
+Six cards at the top summarize the organization's log. Total Events counts every entry.
+
+8
+00:00:40,432 --> 00:00:44,399
+Login Events counts sign-ins to the dashboard, successful or not.
+
+9
+00:00:44,399 --> 00:00:50,380
+Policy Changes counts actions on policies, such as creating, updating or assigning one.
+
+10
+00:00:50,380 --> 00:00:57,369
+Commands Executed counts remote commands sent to phones. Failed Operations counts anything that ended in failure.
+
+11
+00:00:57,369 --> 00:01:03,381
+And Critical Security Events counts the serious actions that also appear on the page of the same name.
+
+12
+00:01:04,081 --> 00:01:08,114
+Below is the log itself, newest first, fifty entries per page.
+
+13
+00:01:08,114 --> 00:01:17,343
+Each row has the time, the user who acted, a module and role label, the action, whether it succeeded or failed, and the IP address it came from.
+
+14
+00:01:18,043 --> 00:01:27,125
+The label in square brackets shows who acted: Super Admin, Organization Admin, a Department Manager with the department's name, or System.
+
+15
+00:01:27,125 --> 00:01:34,044
+The module after it groups the action: Authentication, Policy, Command, Device, Employee and so on.
+
+16
+00:01:34,044 --> 00:01:42,210
+System entries are things nobody clicked, such as a phone completing its enrollment, or the template apps being queued for that new phone.
+
+17
+00:01:42,910 --> 00:01:45,029
+There is one rule about who appears here.
+
+18
+00:01:45,029 --> 00:01:55,531
+When the Super Admin reads an organization's log, Department Manager activity is left out: only the Super Admin's and the Organization Admin's actions are shown.
+
+19
+00:01:55,531 --> 00:02:01,276
+In the same way, an Organization Admin's own log never shows the Super Admin's actions.
+
+20
+00:02:01,276 --> 00:02:07,697
+Organization Admins have this same page for their own organization, without the organization cards.
+
+21
+00:02:08,397 --> 00:02:16,802
+Click View on a row to open its details: the event ID, the details text, and the browser or device the request came from.
+
+22
+00:02:16,802 --> 00:02:24,904
+Here, a sync command was sent to the phone NX-FLD-03 from a Chrome browser on Windows. Click Hide to close it again.
+
+23
+00:02:25,604 --> 00:02:29,814
+The filters sit above the table. The module menu lists every module.
+
+24
+00:02:29,814 --> 00:02:36,669
+Choose Command, and only remote commands remain: sync, locate, ring, refresh policy, lock and wipe.
+
+25
+00:02:36,669 --> 00:02:39,371
+One of them failed, because the phone could not be reached.
+
+26
+00:02:40,071 --> 00:02:44,216
+The status menu shows only successful or only failed entries.
+
+27
+00:02:44,216 --> 00:02:53,002
+Failed here are a wrong password, a phone that could not receive a command, and an employee who typed the wrong password in the CyberNest Agent app.
+
+28
+00:02:53,702 --> 00:02:58,441
+The third menu switches between all events and critical security events only.
+
+29
+00:02:58,441 --> 00:03:07,072
+Critical events are a fixed list: failed sign-ins, remote wipe, factory reset and lock commands, suspending or deleting an organization,
+
+30
+00:03:07,072 --> 00:03:14,569
+removing a device, a phone asking to be unenrolled, a phone leaving its geofence, and deleting a policy or an employee.
+
+31
+00:03:15,269 --> 00:03:22,204
+The search box matches the action, the details, the user's name, and the name of a device the entry refers to.
+
+32
+00:03:22,204 --> 00:03:28,354
+Type NX-FLD and click Filter to see everything that happened to the Field Operations phones.
+
+33
+00:03:28,354 --> 00:03:31,082
+Two date boxes limit the log to a date range.
+
+34
+00:03:31,782 --> 00:03:42,880
+Finally, Export CSV and Export PDF save the entries currently shown in the table as a file, with the time, user, module and role, action and status.
+
+35
+00:03:42,880 --> 00:03:48,681
+The CSV also includes the IP address. The Refresh button reloads both the log and the cards.
+
+36
+00:03:49,381 --> 00:03:52,395
+Audit Logs looks at one organization at a time.
+
+37
+00:03:52,395 --> 00:03:57,862
+Critical Security Events, the last page of the Security group, looks at all of them at once.
+
+38
+00:03:57,862 --> 00:04:04,277
+The Critical Events card on the Super Admin dashboard counts the same kind of events for the last seven days.
+
+39
+00:04:04,977 --> 00:04:08,610
+It loads up to a thousand of the most recent critical events.
+
+40
+00:04:08,610 --> 00:04:14,615
+The first card shows how many there are, and the next cards count up to three of the categories found in them.
+
+41
+00:04:14,615 --> 00:04:21,596
+There are five categories: Failed Login, Remote Wipe or Lock, Organization, Device, and Policy or Employee.
+
+42
+00:04:22,296 --> 00:04:29,812
+The table adds two columns that the audit log does not need: the organization, and the category, shown as a red badge.
+
+43
+00:04:29,812 --> 00:04:33,083
+An event with no organization is shown as Platform.
+
+44
+00:04:33,083 --> 00:04:42,168
+Here these are sign-in attempts on email addresses that have no account at all, such as this one for an address at karakoramtextile dot p k.
+
+45
+00:04:42,868 --> 00:04:49,659
+The next row is the suspension of Karakoram Textiles by Muhammad Ramzan, which we saw in chapter two.
+
+46
+00:04:49,659 --> 00:04:53,859
+Long details are shortened in the table, with a More link to read the rest.
+
+47
+00:04:54,559 --> 00:04:57,313
+The category menu narrows the list straight away.
+
+48
+00:04:57,313 --> 00:05:05,562
+Choose Remote Wipe or Lock to see every lock and wipe command, in every organization, with the admin who sent it and the phone it went to.
+
+49
+00:05:06,262 --> 00:05:11,547
+The organization menu reloads the list for one organization, and the cards follow.
+
+50
+00:05:11,547 --> 00:05:22,511
+For Nexora Logistics there are nine critical events, including a geofence exit, a removed device and its earlier unenroll request, and a deleted employee and policy.
+
+51
+00:05:23,211 --> 00:05:29,605
+The search box filters as you type, matching the organization, the user, the action and the details.
+
+52
+00:05:29,605 --> 00:05:37,292
+Type karakoram, and you see every event of Karakoram Textiles, plus the failed sign-in on the karakoramtextile address.
+
+53
+00:05:37,292 --> 00:05:40,412
+The date boxes and the Filter button limit the period.
+
+54
+00:05:40,412 --> 00:05:46,148
+Export CSV and Export PDF save the filtered list, with the details included.
+
+55
+00:05:46,848 --> 00:05:54,669
+Now the Device Map, under Management. It shows every enrolled phone the signed-in admin may see on one OpenStreetMap map.
+
+56
+00:05:54,669 --> 00:05:57,919
+For the Super Admin, that is every phone on the platform.
+
+57
+00:05:57,919 --> 00:06:05,223
+Organization Admins and Department Managers use the same page, limited to their own organization or department.
+
+58
+00:06:05,923 --> 00:06:14,541
+Four cards sit at the top. Total Devices counts enrolled phones; enrollment slots that no phone has used yet are not included.
+
+59
+00:06:14,541 --> 00:06:20,095
+Online means a heartbeat within the last ninety seconds, and Offline means none for longer.
+
+60
+00:06:20,095 --> 00:06:25,576
+Devices Without Location counts phones that have never reported a GPS position.
+
+61
+00:06:25,576 --> 00:06:29,043
+Clicking Total, Online or Offline sets the status filter.
+
+62
+00:06:29,743 --> 00:06:38,853
+Below the cards are the filters: organization, which only the Super Admin has; department, including Unassigned; a search box; and status.
+
+63
+00:06:38,853 --> 00:06:46,112
+The search matches the device name, model, manufacturer, device ID or UID, and the employee's name.
+
+64
+00:06:46,112 --> 00:06:52,637
+The page refreshes itself every thirty seconds while the box is ticked, and shows when it was last updated.
+
+65
+00:06:52,637 --> 00:06:58,398
+Auto-refresh pauses while the browser tab is hidden, or while a device's details are open.
+
+66
+00:06:59,098 --> 00:07:03,098
+On the map, phones close together are grouped into a circle with a number.
+
+67
+00:07:03,098 --> 00:07:08,544
+The ring around it is green for the share of those phones that are online and red for the rest.
+
+68
+00:07:08,544 --> 00:07:11,537
+Zoom with the plus and minus buttons or the mouse wheel.
+
+69
+00:07:11,537 --> 00:07:16,892
+Fit all devices brings every marker back into view, and a legend explains the colours.
+
+70
+00:07:17,592 --> 00:07:21,021
+Choose Nexora Logistics in the organization menu.
+
+71
+00:07:21,021 --> 00:07:27,363
+The cards now count only its forty-seven phones, and the map zooms to fit them around Islamabad.
+
+72
+00:07:27,363 --> 00:07:33,314
+Choose the Field Operations department to narrow it further. A Clear button appears whenever a filter is set.
+
+73
+00:07:34,014 --> 00:07:38,431
+Single phones appear as pins, green for online and red for offline.
+
+74
+00:07:38,431 --> 00:07:44,428
+Click a pin to open its card: the device name and status, the device ID and UID, the employee,
+
+75
+00:07:44,428 --> 00:07:52,255
+department and organization, the battery level, the coordinates, when the location was last updated, and the last heartbeat.
+
+76
+00:07:52,955 --> 00:07:59,929
+Set the status to Offline, and only the red pins remain; the cards still count all phones, so you can compare.
+
+77
+00:07:59,929 --> 00:08:06,031
+An offline phone's card adds a note that it is offline and the map shows its last known location.
+
+78
+00:08:06,031 --> 00:08:11,194
+If that position is more than a day old, the note warns that the phone may have moved since.
+
+79
+00:08:11,894 --> 00:08:19,275
+View Device Details opens the same details page we saw in chapter three, read-only for the Super Admin.
+
+80
+00:08:19,275 --> 00:08:22,496
+Closing it brings you back to the map exactly as you left it.
+
+81
+00:08:23,196 --> 00:08:31,416
+The search box works on the map too. Type Galaxy A54, and only phones of that model remain, across all organizations.
+
+82
+00:08:32,116 --> 00:08:37,669
+An important point about positions: a marker shows the last position the phone reported.
+
+83
+00:08:37,669 --> 00:08:44,183
+Phones report a position when an admin sends a Locate command, or when a geofence event happens.
+
+84
+00:08:44,183 --> 00:08:50,620
+The thirty-second heartbeat keeps the online and offline colour current, but carries no GPS position.
+
+85
+00:08:51,320 --> 00:08:56,567
+Phones that have never reported a position are not placed on the map at some made-up point.
+
+86
+00:08:56,567 --> 00:09:06,806
+They are listed below it under Unknown location, with the employee, department, organization, status, battery and last heartbeat, and a button to open their details.
+
+87
+00:09:07,506 --> 00:09:13,059
+Finally, Full screen fills the window with the map. Press Escape or click Exit full screen to return.
+
+88
+00:09:13,759 --> 00:09:25,200
+To sum up: Audit Logs is the detailed record of one organization, with filters for module, status, critical events, text and dates, and export to CSV or PDF.
+
+89
+00:09:25,200 --> 00:09:32,406
+Critical Security Events brings the serious events of all organizations into one list, grouped by category.
+
+90
+00:09:32,406 --> 00:09:41,636
+And the Device Map shows every phone's last known position and live online status, with filters, clusters and a list of phones without a location.
+
+91
+00:09:41,636 --> 00:09:47,481
+In the next chapter we look at live chat with Organization Admins, reports and the profile page.

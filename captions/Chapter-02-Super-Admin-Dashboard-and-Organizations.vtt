@@ -1,0 +1,421 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.569
+In this chapter we work as the Super Admin, Muhammad Ramzan.
+
+2
+00:00:08.569 --> 00:00:18.548
+We start on the Dashboard, the first page after sign-in, and then move to the Organizations page, where organizations are created, edited, suspended and deleted.
+
+3
+00:00:19.248 --> 00:00:23.219
+Under the greeting, a line shows when the figures were last updated.
+
+4
+00:00:23.219 --> 00:00:29.092
+The dashboard refreshes itself every minute, and the Refresh button on the right reloads it straight away.
+
+5
+00:00:29.792 --> 00:00:35.061
+Below are eight summary cards, and they count across every organization on the platform.
+
+6
+00:00:35.061 --> 00:00:42.890
+The first row shows the total number of devices, how many are online, how many are offline, and how many organizations exist.
+
+7
+00:00:43.590 --> 00:00:49.037
+A device counts as online when it has checked in with the backend within the last ninety seconds.
+
+8
+00:00:49.037 --> 00:00:53.975
+The second row shows how many organizations are active and how many are suspended,
+
+9
+00:00:53.975 --> 00:00:59.746
+the total number of employees, and the number of critical security events in the last seven days.
+
+10
+00:01:00.446 --> 00:01:01.967
+Every card can be clicked.
+
+11
+00:01:01.967 --> 00:01:11.994
+The organization cards open the Organizations page, Total Employees opens Employees, and Critical Events opens the Critical Security Events page.
+
+12
+00:01:11.994 --> 00:01:17.745
+The Online and Offline cards open a filtered list of devices, which we look at in a moment.
+
+13
+00:01:18.445 --> 00:01:25.015
+Further down, the Fleet overview panel repeats the most important figures: devices online out of the total,
+
+14
+00:01:25.015 --> 00:01:30.467
+devices still waiting to finish enrollment, and active organizations out of the total.
+
+15
+00:01:30.467 --> 00:01:33.769
+Its buttons open the Devices page and the Reports page.
+
+16
+00:01:34.469 --> 00:01:37.164
+Quick Actions are shortcuts to common tasks.
+
+17
+00:01:37.164 --> 00:01:45.633
+For the Super Admin they are Create Organization, View Departments, View Devices, Audit Logs, Refresh Dashboard and Generate Report.
+
+18
+00:01:46.333 --> 00:01:52.162
+On the right, the Critical Security Events card lists the latest events from all organizations.
+
+19
+00:01:52.162 --> 00:02:02.216
+Each entry shows the organization, or the word Platform for events that do not belong to one organization, such as a failed sign-in on an unknown account.
+
+20
+00:02:02.216 --> 00:02:05.608
+View all opens the full Critical Security Events page.
+
+21
+00:02:06.308 --> 00:02:11.127
+Next come four charts. Device Status compares online and offline devices.
+
+22
+00:02:11.127 --> 00:02:16.399
+Policy Compliance shows how many assigned devices are compliant with their policy.
+
+23
+00:02:16.399 --> 00:02:24.757
+Android Versions counts devices per Android version, and Devices per Organization compares the size of each organization's fleet.
+
+24
+00:02:25.457 --> 00:02:34.713
+At the bottom, Recent Activities lists the latest activity across the platform, with the time, the type of activity, and the organization and user who caused it.
+
+25
+00:02:35.413 --> 00:02:42.625
+Let's click the Online Devices card. This page lists every online device across all organizations, as cards.
+
+26
+00:02:42.625 --> 00:02:47.211
+The note above the cards confirms the filter and the number of devices found.
+
+27
+00:02:47.911 --> 00:02:56.974
+The filter bar has two status buttons, Online and Offline, a list of organizations, and a search box for the device name, IMEI or user.
+
+28
+00:02:57.674 --> 00:03:01.171
+We choose Nexora Logistics from the organization list.
+
+29
+00:03:01.171 --> 00:03:06.986
+A second list appears, so we can narrow the results to one department or to unassigned devices.
+
+30
+00:03:07.686 --> 00:03:16.489
+Each card shows the device name and status, its unique ID, IMEI, Android version, battery level, enrollment type and assigned user.
+
+31
+00:03:16.489 --> 00:03:24.448
+For the Super Admin these cards are read-only: the View button opens the device's details, but there are no command buttons here.
+
+32
+00:03:24.448 --> 00:03:29.811
+Click Offline to switch to the devices that are not online. Clear status filter leaves this view.
+
+33
+00:03:30.511 --> 00:03:36.519
+Now open Organizations from the sidebar. Every organization on the platform appears as a card.
+
+34
+00:03:36.519 --> 00:03:38.524
+The newest organizations come first.
+
+35
+00:03:39.224 --> 00:03:44.008
+Let's read the Nexora Logistics card. At the top are the name and the status badge.
+
+36
+00:03:44.008 --> 00:03:47.762
+Below them are the organization code, the industry and the country.
+
+37
+00:03:48.462 --> 00:03:56.853
+The table counts the organization's departments, employees and devices, and names its Organization Admin and its policy template.
+
+38
+00:03:56.853 --> 00:03:59.797
+At the bottom are the Edit, Suspend and Delete buttons.
+
+39
+00:04:00.497 --> 00:04:06.334
+Karakoram Textiles has a red Suspended badge. Its button reads Activate instead of Suspend.
+
+40
+00:04:06.334 --> 00:04:08.909
+We come back to suspension later in this chapter.
+
+41
+00:04:09.609 --> 00:04:17.355
+Above the cards is the filter bar. Type part of a name, code, email address or industry in the search box and click Search.
+
+42
+00:04:17.355 --> 00:04:20.378
+Here, typing n e x finds Nexora Logistics.
+
+43
+00:04:21.078 --> 00:04:25.735
+The status list shows only active, suspended or inactive organizations.
+
+44
+00:04:25.735 --> 00:04:29.490
+With Suspended selected, only Karakoram Textiles remains.
+
+45
+00:04:30.190 --> 00:04:34.909
+The sort list orders the cards by newest, name, device count or status.
+
+46
+00:04:34.909 --> 00:04:39.731
+Sorted by device count, Nexora Logistics, with the largest fleet, comes first.
+
+47
+00:04:40.431 --> 00:04:48.392
+Now let's create a new organization: Ravi Agro Foods, a food processing company in Lahore. Click Create Organization.
+
+48
+00:04:48.392 --> 00:04:49.853
+The form opens in a window.
+
+49
+00:04:50.553 --> 00:04:55.209
+Type the organization name. Then the organization code, a short unique code.
+
+50
+00:04:55.209 --> 00:05:00.036
+Whatever you type here is turned into capital letters automatically. Then the industry.
+
+51
+00:05:00.736 --> 00:05:08.134
+Next is the organization's email address. This one matters: it also becomes the Organization Admin's sign-in email.
+
+52
+00:05:08.134 --> 00:05:11.398
+Before the form can be saved, the address has to be verified.
+
+53
+00:05:12.098 --> 00:05:13.326
+Click Send Code.
+
+54
+00:05:13.326 --> 00:05:22.351
+CyberNest emails a six-digit code to that address, and the button changes to a sixty-second countdown before a new code can be requested.
+
+55
+00:05:22.351 --> 00:05:25.459
+The message under it says the code expires in ten minutes.
+
+56
+00:05:26.159 --> 00:05:32.363
+Type the code from the email and click Verify. The row is replaced by a green line: Email verified.
+
+57
+00:05:32.363 --> 00:05:36.769
+If the email address is changed afterwards, it has to be verified again.
+
+58
+00:05:37.469 --> 00:05:41.563
+The contact number, city and address are optional. The country is required.
+
+59
+00:05:42.263 --> 00:05:47.429
+Then pick a policy template. The list shows each template's name, code and number of apps.
+
+60
+00:05:47.429 --> 00:05:54.172
+A template's apps are added to the organization as Locked applications and installed on all of its devices.
+
+61
+00:05:54.172 --> 00:05:59.905
+We choose Corporate Baseline, which has two apps. Policy templates have their own chapter later in the series.
+
+62
+00:06:00.605 --> 00:06:05.646
+The last part of the form creates the organization's first Organization Admin.
+
+63
+00:06:05.646 --> 00:06:13.038
+There is no separate Assign Admin button in CyberNest. This is where the admin account is made, and these fields are optional.
+
+64
+00:06:13.038 --> 00:06:17.140
+If you leave them empty, the organization is created without an admin.
+
+65
+00:06:17.840 --> 00:06:21.111
+Type the admin's name, Saima Rashid, and a password.
+
+66
+00:06:21.111 --> 00:06:29.196
+The hint under the password field gives the rule: at least eight characters, with an uppercase letter, a lowercase letter, a number and a symbol.
+
+67
+00:06:29.896 --> 00:06:35.563
+If the password breaks the rule, Save shows the reason under the field. Here the password is too short.
+
+68
+00:06:36.263 --> 00:06:43.699
+So we type a stronger password, and the same password again in Confirm Admin Password. The eye button shows what was typed.
+
+69
+00:06:43.699 --> 00:06:44.735
+Now click Save.
+
+70
+00:06:45.435 --> 00:06:51.882
+A message in the corner confirms that the organization was created and that the template's two apps were synced.
+
+71
+00:06:51.882 --> 00:06:56.497
+No install was sent yet, because the organization has no devices.
+
+72
+00:06:56.497 --> 00:07:02.872
+The new card appears first in the list, with Saima Rashid as its admin and Corporate Baseline as its template.
+
+73
+00:07:03.572 --> 00:07:05.077
+Saima can now sign in.
+
+74
+00:07:05.077 --> 00:07:11.904
+She chooses Organization Admin, and uses the organization's email address and the password set in the form.
+
+75
+00:07:12.604 --> 00:07:17.047
+Her dashboard opens for Ravi Agro Foods. All the counts are zero for now.
+
+76
+00:07:17.047 --> 00:07:25.351
+From here she builds the organization: departments, employees, devices and policies, as the Organization Admin chapters show.
+
+77
+00:07:26.051 --> 00:07:33.025
+Back as the Super Admin, click Edit on the Ravi Agro Foods card. The same form opens with the current values.
+
+78
+00:07:33.025 --> 00:07:40.334
+The organization code is not shown, and the email address is locked: the form notes that the email cannot be changed.
+
+79
+00:07:41.034 --> 00:07:46.145
+We update the contact number, and change the policy template to Logistics Field Kit.
+
+80
+00:07:46.845 --> 00:07:50.507
+When the template changes, Save first asks for confirmation.
+
+81
+00:07:50.507 --> 00:07:57.632
+The message explains that the new template's four apps will be installed as Locked on all of this organization's devices,
+
+82
+00:07:57.632 --> 00:08:02.537
+and that apps from the old template that are not in the new one will be uninstalled.
+
+83
+00:08:03.237 --> 00:08:11.517
+We click OK. The confirmation message reports both parts: four template apps synced, and two apps from the old template removed.
+
+84
+00:08:11.517 --> 00:08:13.602
+The card now shows Logistics Field Kit.
+
+85
+00:08:14.302 --> 00:08:21.323
+Suspending an organization blocks it from CyberNest without deleting anything. Let's suspend Margalla Telecom.
+
+86
+00:08:21.323 --> 00:08:22.944
+Click Suspend on its card.
+
+87
+00:08:22.944 --> 00:08:29.255
+There is no confirmation step: the badge changes to Suspended at once, and the button changes to Activate.
+
+88
+00:08:29.955 --> 00:08:36.370
+While an organization is suspended, its Organization Admin and Department Managers cannot sign in.
+
+89
+00:08:36.370 --> 00:08:41.650
+They see the message: Your organization has been suspended. Contact CyberNest support.
+
+90
+00:08:41.650 --> 00:08:47.941
+Anyone already signed in is refused on their next request, so the block takes effect immediately.
+
+91
+00:08:47.941 --> 00:08:51.346
+Employees cannot sign in to the CyberNest Agent app either.
+
+92
+00:08:52.046 --> 00:08:58.771
+To lift the suspension, click Activate. The badge returns to Active, and the organization's users can sign in again.
+
+93
+00:08:59.471 --> 00:09:04.041
+Delete removes an organization permanently, so CyberNest protects it.
+
+94
+00:09:04.041 --> 00:09:10.405
+An organization can only be deleted when it has no devices, no employees and no managers.
+
+95
+00:09:10.405 --> 00:09:16.503
+If we click Delete on Nexora Logistics, a message lists what is still there, and nothing is deleted.
+
+96
+00:09:17.203 --> 00:09:22.256
+Ravi Agro Foods is still empty, so it can be deleted. Click Delete, and confirm.
+
+97
+00:09:22.256 --> 00:09:30.451
+The warning explains that the organization and its dashboard users are removed from the database, and that this cannot be undone.
+
+98
+00:09:30.451 --> 00:09:32.791
+That includes the admin account we created.
+
+99
+00:09:33.491 --> 00:09:38.300
+After we click OK, the card is gone. The status filter also offers Inactive.
+
+100
+00:09:38.300 --> 00:09:45.490
+The backend treats an inactive organization like a deleted one: its dashboard users can no longer sign in.
+
+101
+00:09:45.490 --> 00:09:49.032
+The cards themselves only switch between Active and Suspended.
+
+102
+00:09:49.732 --> 00:09:57.967
+To sum up: the Super Admin dashboard counts devices, organizations, employees and critical events across the whole platform.
+
+103
+00:09:57.967 --> 00:10:04.455
+On the Organizations page you search, filter and sort organizations; create them with a verified email,
+
+104
+00:10:04.455 --> 00:10:11.850
+a policy template and their first admin; edit them; suspend and activate them; and delete them once they are empty.
+
+105
+00:10:11.850 --> 00:10:17.205
+In the next chapter we look at departments, employees and devices across organizations.

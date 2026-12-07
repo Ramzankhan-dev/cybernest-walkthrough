@@ -1,0 +1,375 @@
+1
+00:00:04,800 --> 00:00:12,136
+In this chapter we look at the first two pages of the Super Admin's Security group: Policies and Policy Templates.
+
+2
+00:00:12,136 --> 00:00:14,672
+They sound alike, but they do different jobs.
+
+3
+00:00:14,672 --> 00:00:20,542
+A policy is a set of rules for a phone, such as blocking the camera or USB transfer.
+
+4
+00:00:20,542 --> 00:00:27,006
+A policy template is a bundle of apps that the Super Admin prepares once and then gives to organizations.
+
+5
+00:00:27,706 --> 00:00:35,276
+Policies are written by each organization's own admins, so for the Super Admin the Policies page is read-only.
+
+6
+00:00:35,276 --> 00:00:43,162
+Policy Templates is the opposite: only the Super Admin can see it, and everything on it can be created, changed and deleted.
+
+7
+00:00:43,862 --> 00:00:50,814
+Open Policies. As on the Departments and Employees pages, the Super Admin first picks an organization.
+
+8
+00:00:50,814 --> 00:00:57,796
+Each card shows the organization's name, its code, and how many policies it has. Nexora Logistics has four.
+
+9
+00:00:58,496 --> 00:01:02,490
+Click the Nexora Logistics card to see its policies in a table.
+
+10
+00:01:02,490 --> 00:01:08,558
+There is no Create Policy button and no Actions column here: editing, assigning, duplicating,
+
+11
+00:01:08,558 --> 00:01:14,653
+disabling and deleting policies are Organization Admin tasks, and later chapters show them.
+
+12
+00:01:14,653 --> 00:01:17,076
+Back to Organizations returns to the cards.
+
+13
+00:01:17,776 --> 00:01:23,904
+The columns are the policy name, its code, and a short description written by the admin who made it.
+
+14
+00:01:23,904 --> 00:01:34,108
+Next come two counts: Devices is the number of phones the policy is assigned to, and Departments is the number of departments that use it as their default policy.
+
+15
+00:01:34,108 --> 00:01:38,930
+Then the status, active or disabled, and the date the policy was last updated.
+
+16
+00:01:39,630 --> 00:01:44,902
+For example, Field Staff Standard covers the phones of drivers and field executives.
+
+17
+00:01:44,902 --> 00:01:50,050
+It is assigned to twenty-two devices and is the default policy of two departments.
+
+18
+00:01:50,050 --> 00:01:53,833
+Warehouse Scanner Kiosk locks shared scanners to the warehouse apps.
+
+19
+00:01:53,833 --> 00:01:59,585
+Reading this table, the Super Admin can see at a glance how an organization protects its phones.
+
+20
+00:02:00,285 --> 00:02:06,076
+Above the table are the search and filter controls. The search box matches a policy's name or code.
+
+21
+00:02:06,076 --> 00:02:09,467
+Type fin and click Search, and only Finance Secure is left.
+
+22
+00:02:10,167 --> 00:02:15,571
+The status filter shows all policies, only active ones, or only disabled ones.
+
+23
+00:02:15,571 --> 00:02:23,321
+A disabled policy stays assigned to its devices, but its restrictions are lifted from them until it is enabled again.
+
+24
+00:02:23,321 --> 00:02:28,882
+The sort menu orders the list by the most recently updated policy first, or by name.
+
+25
+00:02:29,582 --> 00:02:35,647
+Go back and choose another organization, and the same table shows that organization's policies.
+
+26
+00:02:35,647 --> 00:02:40,960
+Indus Health Network has two: Standard Device Policy and Restricted Devices.
+
+27
+00:02:40,960 --> 00:02:48,892
+How policies are built, with every restriction, password rule, kiosk and working-hours option, is the subject of chapter eleven.
+
+28
+00:02:49,592 --> 00:02:53,968
+Now open Policy Templates. The note under the title explains the idea.
+
+29
+00:02:53,968 --> 00:02:58,945
+A template is a bundle of APKs, the install files of Android apps.
+
+30
+00:02:58,945 --> 00:03:07,155
+The Super Admin assigns a template to an organization when creating or editing that organization, as we saw in chapter two.
+
+31
+00:03:07,855 --> 00:03:13,718
+Once assigned, three things happen. The template's apps become that organization's Locked applications.
+
+32
+00:03:13,718 --> 00:03:17,671
+They are installed on every phone the organization already has.
+
+33
+00:03:17,671 --> 00:03:21,859
+And every phone enrolled later gets them as soon as its setup finishes.
+
+34
+00:03:21,859 --> 00:03:26,179
+Locked means the employee cannot uninstall the app from the phone,
+
+35
+00:03:26,179 --> 00:03:33,400
+and the Organization Admin cannot change or remove it either: only the Super Admin can, by editing the template.
+
+36
+00:03:34,100 --> 00:03:35,643
+Each template is a card.
+
+37
+00:03:35,643 --> 00:03:42,903
+At the top are its name and a badge: In use when at least one organization has it, Unassigned when none does.
+
+38
+00:03:42,903 --> 00:03:46,334
+Below are the template code, the industry, and a short description.
+
+39
+00:03:47,034 --> 00:03:56,333
+The small table shows how many APKs the template holds and their total size, how many organizations use it, and when it was last updated.
+
+40
+00:03:56,333 --> 00:04:02,390
+Logistics Field Kit has four apps and is used by one organization, Nexora Logistics.
+
+41
+00:04:02,390 --> 00:04:08,063
+When a template is used by several organizations, hovering over the count shows their names.
+
+42
+00:04:08,063 --> 00:04:13,800
+Cards are listed in alphabetical order, and at the bottom of each are the Edit and Delete buttons.
+
+43
+00:04:14,500 --> 00:04:20,155
+The search box filters the cards as you type, matching the name, the code or the industry.
+
+44
+00:04:20,155 --> 00:04:22,814
+Type health, and only Healthcare Essentials remains.
+
+45
+00:04:23,514 --> 00:04:25,931
+To make a new template, click Create Template.
+
+46
+00:04:25,931 --> 00:04:31,222
+The dialog has two parts: general information at the top, and the applications below.
+
+47
+00:04:31,922 --> 00:04:38,318
+Enter the template name; it needs at least three characters. Here we make a kit for shops, called Retail Store Kit.
+
+48
+00:04:38,318 --> 00:04:39,683
+Then the template code.
+
+49
+00:04:39,683 --> 00:04:47,579
+It is typed in capital letters automatically and may use letters, numbers, hyphens and underscores, two to forty characters long.
+
+50
+00:04:47,579 --> 00:04:52,015
+Codes must be unique: a second template with the same code is refused.
+
+51
+00:04:52,715 --> 00:05:00,460
+The industry field offers suggestions such as Education, Logistics, Healthcare and Retail, but any text is allowed.
+
+52
+00:05:00,460 --> 00:05:03,585
+The description is a free note about what the template is for.
+
+53
+00:05:04,285 --> 00:05:06,294
+Below is the Applications section.
+
+54
+00:05:06,294 --> 00:05:13,234
+Its heading is a reminder that these apps are installed as Locked on every device of the assigned organizations.
+
+55
+00:05:13,234 --> 00:05:19,593
+Drag APK files onto the dashed area, or click it to choose files. Several files can be added at once.
+
+56
+00:05:20,293 --> 00:05:28,722
+We choose two APKs and, by mistake, a text file. Only APK files are accepted. The text file is skipped, and a red line names it.
+
+57
+00:05:28,722 --> 00:05:31,831
+The two apps are listed as new, with their file sizes.
+
+58
+00:05:31,831 --> 00:05:37,975
+Their package name and version are not known yet: the server reads them from each APK when you save.
+
+59
+00:05:38,675 --> 00:05:46,421
+Click Create Template. The template is saved first, then the APKs are uploaded one at a time, each with a progress figure.
+
+60
+00:05:46,421 --> 00:05:55,697
+An APK can be up to one hundred and fifty megabytes, and a file the server cannot read as an Android app is rejected with an error on its row.
+
+61
+00:05:55,697 --> 00:06:00,848
+If an upload fails, the template is kept, so you can fix that file and click Save again.
+
+62
+00:06:01,548 --> 00:06:07,293
+When everything is saved, a message confirms each app that was added, and the new card appears.
+
+63
+00:06:07,293 --> 00:06:13,817
+Retail Store Kit holds two APKs and shows Unassigned, because no organization uses it yet.
+
+64
+00:06:14,517 --> 00:06:18,644
+Editing works on the same dialog. Click Edit on Logistics Field Kit.
+
+65
+00:06:18,644 --> 00:06:24,064
+The general information is filled in, and the table lists the apps already in the template:
+
+66
+00:06:24,064 --> 00:06:30,014
+the app name, its package name, its version and its size, all read from the APK when it was uploaded.
+
+67
+00:06:30,714 --> 00:06:37,057
+Because this template is in use, a note under the table names the organization, Nexora Logistics.
+
+68
+00:06:37,057 --> 00:06:47,701
+It warns that added APKs are installed, and removed APKs are uninstalled, on all of that organization's enrolled devices as soon as you save.
+
+69
+00:06:48,401 --> 00:06:51,521
+We add one more app, SafeRoute Tracker, and click Save.
+
+70
+00:06:51,521 --> 00:06:56,453
+The message reports the result: the app was added, synced to one organization,
+
+71
+00:06:56,453 --> 00:07:02,792
+and an install was sent to forty-seven devices, which are the enrolled phones of Nexora Logistics.
+
+72
+00:07:02,792 --> 00:07:09,858
+The card now counts five APKs. One rule applies to every upload: a template can hold each app only once.
+
+73
+00:07:09,858 --> 00:07:17,267
+If the package is already in the template, the upload is refused, and you must remove the old copy before adding a new version.
+
+74
+00:07:17,967 --> 00:07:23,279
+Removing an app works the other way. Open the template again and click Remove on an app's row.
+
+75
+00:07:23,279 --> 00:07:28,240
+Nothing changes yet: the row is only crossed out, and its button turns into Undo.
+
+76
+00:07:28,940 --> 00:07:33,576
+When you click Save, and the template is in use, a confirmation appears first.
+
+77
+00:07:33,576 --> 00:07:42,116
+It names the app and explains that it will be removed from the organizations using this template and uninstalled from all of their devices.
+
+78
+00:07:42,116 --> 00:07:47,020
+If you confirm, the app is removed and uninstall commands go to those phones.
+
+79
+00:07:47,020 --> 00:07:51,531
+Here we cancel, click Undo, and close the dialog, so the template keeps the app.
+
+80
+00:07:52,231 --> 00:07:56,495
+A template can only be deleted when no organization uses it.
+
+81
+00:07:56,495 --> 00:08:05,519
+Click Delete on Healthcare Essentials, which is in use, and a dialog explains that the template cannot be deleted and lists the organization that has it.
+
+82
+00:08:06,219 --> 00:08:15,292
+It also tells you what to do: go to Organizations, click Edit, set Policy Template to No Policy Template, or to another template, and save.
+
+83
+00:08:15,292 --> 00:08:23,256
+As chapter two showed, changing the template sends uninstall commands for the old template's apps to that organization's phones.
+
+84
+00:08:23,256 --> 00:08:25,451
+After that, the template can be deleted.
+
+85
+00:08:25,451 --> 00:08:33,714
+Organizations that were themselves deleted do not count as using a template; they are simply unlinked from it when the template is removed.
+
+86
+00:08:34,414 --> 00:08:39,852
+An unassigned template is deleted after a confirmation. Click Delete on Retail Store Kit.
+
+87
+00:08:39,852 --> 00:08:47,195
+The dialog warns that the template and its two APKs will be permanently deleted, and that this cannot be undone.
+
+88
+00:08:47,195 --> 00:08:50,838
+Click Yes, Delete, and a message confirms it. The card is gone.
+
+89
+00:08:51,538 --> 00:09:00,201
+To sum up: the Policies page lets the Super Admin read every organization's policies, with their assignments and status, but not change them.
+
+90
+00:09:00,201 --> 00:09:03,132
+Policy Templates is the Super Admin's own tool.
+
+91
+00:09:03,132 --> 00:09:08,311
+A template bundles apps, an organization receives it from the Organizations page,
+
+92
+00:09:08,311 --> 00:09:16,110
+and from then on its apps are installed and locked on every phone of that organization, including phones enrolled later.
+
+93
+00:09:16,110 --> 00:09:21,327
+Adding or removing an app in a template reaches all those phones as soon as you save.
+
+94
+00:09:21,327 --> 00:09:26,397
+In the next chapter we look at audit logs, critical security events and the device map.

@@ -1,0 +1,367 @@
+1
+00:00:04,800 --> 00:00:11,621
+From this chapter on, we work as an Organization Admin. This is the person who runs CyberNest for one company.
+
+2
+00:00:11,621 --> 00:00:16,765
+In our demo that is Ayesha Siddiqui, the administrator of Nexora Logistics.
+
+3
+00:00:16,765 --> 00:00:23,396
+She signs in on the same sign-in page as everyone else, with the role set to Organization Admin.
+
+4
+00:00:23,396 --> 00:00:27,915
+Everything she sees and changes belongs to Nexora Logistics only.
+
+5
+00:00:27,915 --> 00:00:32,864
+In this chapter we look at her Dashboard, the Organization page and the System Settings.
+
+6
+00:00:33,564 --> 00:00:40,626
+First, the sidebar. It is longer than the Super Admin's, because the Organization Admin manages the daily work.
+
+7
+00:00:40,626 --> 00:00:46,121
+Under Management are Organization, Departments, Employees, Devices and Device Map.
+
+8
+00:00:46,121 --> 00:00:54,390
+Under Security are Policies, Compliance, Alerts and Audit Logs. Under Operations are Commands, Applications and Notifications.
+
+9
+00:00:54,390 --> 00:01:00,739
+Then come Live Chat, Reports, Profile and Settings. Each of these pages has its own chapter in this series.
+
+10
+00:01:00,739 --> 00:01:07,090
+As for the Super Admin, the arrow at the top collapses the sidebar to icons, and each group can be folded.
+
+11
+00:01:07,790 --> 00:01:10,045
+The header is the same as for every role.
+
+12
+00:01:10,045 --> 00:01:18,500
+The bell shows her unread notifications, the sun and moon switch the light or dark theme, and her name and role open her profile.
+
+13
+00:01:18,500 --> 00:01:19,985
+Sign out ends the session.
+
+14
+00:01:19,985 --> 00:01:29,550
+The round button in the bottom-right corner opens the CyberNest AI Assistant, which chapter seventeen covers together with notifications and Live Chat.
+
+15
+00:01:30,250 --> 00:01:38,129
+The Dashboard opens after sign-in. At the top is the greeting, the role badge, Organization Admin, and the organization's name.
+
+16
+00:01:38,129 --> 00:01:41,385
+The line underneath shows when the numbers were last loaded.
+
+17
+00:01:41,385 --> 00:01:46,975
+The dashboard refreshes itself every minute, and the Refresh button on the right reloads it at once.
+
+18
+00:01:47,675 --> 00:01:55,641
+Below are ten summary cards. They count Nexora's own phones and people only; nothing from other organizations appears here.
+
+19
+00:01:55,641 --> 00:02:00,148
+Every card is also a shortcut: click it and the matching page opens.
+
+20
+00:02:00,148 --> 00:02:08,495
+Total Devices counts every phone of the organization, forty-eight for Nexora, including one that is still waiting to be enrolled.
+
+21
+00:02:08,495 --> 00:02:13,877
+Online Devices and Offline Devices split the enrolled phones by their heartbeat.
+
+22
+00:02:13,877 --> 00:02:18,368
+A phone that has not checked in for more than ninety seconds counts as offline.
+
+23
+00:02:18,368 --> 00:02:26,244
+Both cards also show their share of the fleet: thirty-six phones, or seventy-five percent, are online, and eleven are offline.
+
+24
+00:02:26,944 --> 00:02:34,295
+Employees and Departments count the people and departments of the organization. Active Policies counts its active policies.
+
+25
+00:02:34,295 --> 00:02:40,764
+Policy Violations counts the phones that report root access, which is a serious security problem.
+
+26
+00:02:40,764 --> 00:02:42,754
+Two Nexora phones do right now.
+
+27
+00:02:42,754 --> 00:02:48,429
+Pending Commands counts remote commands that were sent but have not been confirmed by the phone yet.
+
+28
+00:02:49,129 --> 00:02:57,242
+Today's Alerts counts one alert for every problem on every phone: offline, battery under fifteen percent, or root access.
+
+29
+00:02:57,242 --> 00:02:59,522
+A phone with two problems counts twice.
+
+30
+00:02:59,522 --> 00:03:06,754
+Device Requests counts the unenroll and support requests that employees sent from their phones in the last seven days.
+
+31
+00:03:07,454 --> 00:03:09,315
+Let's click Offline Devices.
+
+32
+00:03:09,315 --> 00:03:16,242
+The device list opens, already filtered to the offline phones, so Ayesha can see at once which ones they are.
+
+33
+00:03:16,242 --> 00:03:24,198
+The note above the cards confirms the filter and how many phones were found, and Clear status filter shows all devices again.
+
+34
+00:03:24,198 --> 00:03:27,313
+We look at this list in detail in the Devices chapter.
+
+35
+00:03:28,013 --> 00:03:31,998
+Back on the Dashboard, the green Fleet Overview card sums up the fleet.
+
+36
+00:03:31,998 --> 00:03:39,599
+It shows how many phones are online out of the total, the share of phones that have a policy, and the number of pending commands.
+
+37
+00:03:39,599 --> 00:03:46,667
+The ring on the right is the average battery level across the fleet. The two buttons open the device list and the Reports page.
+
+38
+00:03:47,367 --> 00:03:55,602
+On the right, Security Alerts lists those alerts by device, for example a phone that is offline or a phone with root access.
+
+39
+00:03:55,602 --> 00:03:57,614
+View all opens the Alerts page.
+
+40
+00:03:57,614 --> 00:04:06,460
+Below it, Recent Device Requests lists the latest requests from employees' phones, each with its type, its details and the time it arrived.
+
+41
+00:04:06,460 --> 00:04:17,632
+New requests are counted on the Device Requests card until Ayesha opens them; View all, or a click on the card, opens the Notifications page, where requests are handled.
+
+42
+00:04:17,632 --> 00:04:19,243
+Nexora has none at the moment.
+
+43
+00:04:19,943 --> 00:04:31,444
+Quick Actions are shortcuts to the most common tasks: Enroll Device, Add Employee, Create Policy, Add Application, Send Notification, Audit Logs and Generate Report.
+
+44
+00:04:31,444 --> 00:04:34,714
+Each one simply opens the page where that task is done.
+
+45
+00:04:34,714 --> 00:04:39,834
+For example, Generate Report opens the Reports page, which chapter eighteen covers.
+
+46
+00:04:40,534 --> 00:04:46,063
+Further down are four charts. Device Status compares online and offline phones right now.
+
+47
+00:04:46,063 --> 00:04:54,488
+It counts every phone that is not online as offline, including the one still waiting for enrollment, so it shows twelve instead of eleven.
+
+48
+00:04:54,488 --> 00:05:01,556
+Policy Compliance counts the phones that have a policy assigned as compliant, and the rest as non-compliant.
+
+49
+00:05:01,556 --> 00:05:07,686
+At Nexora, forty-three of the forty-five phones checked have a policy, or ninety-six percent.
+
+50
+00:05:07,686 --> 00:05:14,342
+Android Versions shows how many phones run each Android version, which helps when an app needs a newer version.
+
+51
+00:05:14,342 --> 00:05:21,048
+Most Nexora phones run Android thirteen. Device Distribution shows how many phones each department has.
+
+52
+00:05:21,048 --> 00:05:27,386
+Field Operations has the most, with fourteen phones. Hovering over a bar or a slice shows its exact number.
+
+53
+00:05:28,086 --> 00:05:31,015
+At the bottom, Recent Activities has two tabs.
+
+54
+00:05:31,015 --> 00:05:37,486
+Commands lists the latest remote commands sent to the phones, with the time, the command and the device.
+
+55
+00:05:37,486 --> 00:05:44,610
+Audit Logs lists the latest entries of the audit log instead, with the time, the action and the user who did it.
+
+56
+00:05:44,610 --> 00:05:51,181
+These tables show only the latest entries; the complete history is on the Commands and Audit Logs pages.
+
+57
+00:05:51,881 --> 00:05:59,233
+Next, the Organization page, the first item under Management. For the Super Admin this item lists every organization.
+
+58
+00:05:59,233 --> 00:06:06,931
+For the Organization Admin it shows only her own organization. The title is the organization's name, Nexora Logistics.
+
+59
+00:06:07,631 --> 00:06:18,655
+Four cards count what the organization has, the same totals the Dashboard uses: forty-eight devices, six departments, six Department Managers and fifty-two employees.
+
+60
+00:06:18,655 --> 00:06:24,023
+The Refresh button reloads the numbers. The page is read-only: there is nothing to edit here.
+
+61
+00:06:24,023 --> 00:06:31,097
+The organization's name, code and contact details are managed by the Super Admin, as chapter two showed.
+
+62
+00:06:31,097 --> 00:06:39,108
+The Super Admin can also suspend the organization; as long as it is suspended, Ayesha and her colleagues cannot sign in.
+
+63
+00:06:39,808 --> 00:06:42,508
+Finally, Settings, at the bottom of the sidebar.
+
+64
+00:06:42,508 --> 00:06:49,977
+The System Settings page holds the organization's own settings, in three groups: General, Security and Enrollment.
+
+65
+00:06:49,977 --> 00:06:55,391
+Only the Organization Admin can save them, and they apply to her organization only.
+
+66
+00:06:56,091 --> 00:06:57,506
+General has two lists.
+
+67
+00:06:57,506 --> 00:07:07,855
+The time zone decides in which local time dates and times are shown in the dashboard: Asia Karachi, UTC, Asia Dubai or America New York.
+
+68
+00:07:07,855 --> 00:07:13,002
+The date format decides how dates are written: day first, month first, or year first.
+
+69
+00:07:13,002 --> 00:07:21,853
+For example, if Ayesha chose UTC, a time shown as nine forty in Karachi would be shown as four forty, five hours earlier.
+
+70
+00:07:22,553 --> 00:07:30,074
+Security has three values. Max failed login attempts is how many wrong passwords in a row lock a dashboard account.
+
+71
+00:07:30,074 --> 00:07:36,123
+The field accepts three to ten. Lockout duration is how many minutes that account then stays locked.
+
+72
+00:07:36,123 --> 00:07:42,102
+Together they are the sign-in rule from chapter one: by default five attempts and fifteen minutes.
+
+73
+00:07:42,102 --> 00:07:49,429
+They apply to the dashboard accounts of this organization, so another organization can choose stricter or milder values.
+
+74
+00:07:50,129 --> 00:07:57,122
+Session timeout is how long a sign-in stays valid before the user must sign in again, in minutes or hours.
+
+75
+00:07:57,122 --> 00:08:03,927
+As the note explains, a new value applies to new sign-ins only; existing sessions keep their expiry.
+
+76
+00:08:03,927 --> 00:08:08,962
+The default is twenty-four hours, and the allowed range is five minutes to thirty days.
+
+77
+00:08:09,662 --> 00:08:13,679
+Enrollment has one value: Default QR expiry, in hours.
+
+78
+00:08:13,679 --> 00:08:20,288
+It is used when a QR code for enrolling a phone is generated without choosing an Enrollment Profile.
+
+79
+00:08:20,288 --> 00:08:23,321
+QR codes and profiles are covered in chapter nine.
+
+80
+00:08:24,021 --> 00:08:26,322
+Below the form is About System, Health.
+
+81
+00:08:26,322 --> 00:08:30,977
+It shows whether the database is healthy, whether the API server is running,
+
+82
+00:08:30,977 --> 00:08:37,485
+whether the notification service, Firebase Cloud Messaging, is connected, and the server's current time.
+
+83
+00:08:37,485 --> 00:08:47,262
+If a service has a problem, its badge changes, for example to Unhealthy or Not configured, so this table is a quick first check when something does not work.
+
+84
+00:08:47,262 --> 00:08:51,312
+The Refresh button at the top reloads both the settings and this health check.
+
+85
+00:08:52,012 --> 00:08:58,163
+Let's change the date format to year first and click Save Settings. A message confirms: Settings saved.
+
+86
+00:08:58,163 --> 00:09:03,558
+The new format is used straight away, on this page and in every other page of the dashboard.
+
+87
+00:09:03,558 --> 00:09:06,407
+The server time below is now written year, month, day.
+
+88
+00:09:07,107 --> 00:09:13,337
+To undo every change, click Restore Defaults. The browser asks: Restore all settings to their defaults?
+
+89
+00:09:13,337 --> 00:09:22,071
+After OK, a message confirms that the settings were restored, and the form shows the default values again, including the date format, day first.
+
+90
+00:09:22,771 --> 00:09:31,268
+To sum up: the Dashboard gives the Organization Admin the state of her whole fleet at a glance, and every card leads to the page behind it.
+
+91
+00:09:31,268 --> 00:09:41,902
+The Organization page counts what the organization has, and System Settings controls the time zone, date format, sign-in security and the default QR expiry.
+
+92
+00:09:41,902 --> 00:09:46,269
+In the next chapter we set up the organization's departments and employees.

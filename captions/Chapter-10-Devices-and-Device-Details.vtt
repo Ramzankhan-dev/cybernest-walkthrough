@@ -1,0 +1,353 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:10.545
+Once phones are enrolled, the Organization Admin manages them on the Devices page.
+
+2
+00:00:10.545 --> 00:00:17.123
+In this chapter, Ayesha Siddiqui opens the Field Operations department, looks at the device cards,
+
+3
+00:00:17.123 --> 00:00:23.834
+and then goes through every tab of one phone's details: General, Location, Apps, Policy and Commands.
+
+4
+00:00:24.534 --> 00:00:34.280
+As we saw in the previous chapter, the Devices page starts with one card per department, plus the Unassigned Devices card for phones without a department.
+
+5
+00:00:34.280 --> 00:00:37.906
+Field Operations has fourteen phones. Ayesha clicks its card.
+
+6
+00:00:38.606 --> 00:00:43.797
+Each phone has a card. At the top are the device name and a badge, online or offline.
+
+7
+00:00:43.797 --> 00:00:48.366
+A phone counts as online when it has checked in within the last ninety seconds.
+
+8
+00:00:48.366 --> 00:00:56.760
+Below are the device UID, the IMEI, the Android version, the battery level, the type of enrollment, and the user the phone belongs to.
+
+9
+00:00:56.760 --> 00:01:05.853
+The Enrollment row says Profile Enrollment or Normal Enrollment, depending on whether an enrollment profile was used, as chapter nine explained.
+
+10
+00:01:06.553 --> 00:01:12.033
+The card for NX FLD eleven shows offline: it has not checked in for a while.
+
+11
+00:01:12.033 --> 00:01:16.684
+Its data stays visible, so Ayesha can still see what the phone last reported.
+
+12
+00:01:17.384 --> 00:01:21.621
+The buttons at the bottom of a card are shortcuts. View opens the details.
+
+13
+00:01:21.621 --> 00:01:27.907
+Lock locks the phone, and on a locked phone the same button says Unlock. Sync asks the phone to check in at once.
+
+14
+00:01:27.907 --> 00:01:33.817
+A phone that is still waiting for enrollment also has a Show QR button, as chapter nine showed,
+
+15
+00:01:33.817 --> 00:01:40.008
+and the Super Admin sees no command buttons at all, because the Super Admin cannot send commands.
+
+16
+00:01:40.008 --> 00:01:47.863
+Ayesha clicks Sync on NX FLD zero two, and a message confirms: sync sent to NX FLD zero two.
+
+17
+00:01:48.563 --> 00:01:56.544
+Remove takes the phone out of CyberNest. The browser first asks: Remove NX FLD zero two? This unenrolls it permanently.
+
+18
+00:01:56.544 --> 00:02:05.865
+If Ayesha confirms, the device record is deleted with its policies, app list and command history, and the phone is no longer linked to its employee.
+
+19
+00:02:05.865 --> 00:02:13.630
+If it was a pre-approved company phone, its pre-approval becomes Available again, so it can be enrolled with a new QR code.
+
+20
+00:02:14.330 --> 00:02:20.750
+Above the cards, the search box finds phones in this department by device name, IMEI or user.
+
+21
+00:02:20.750 --> 00:02:25.336
+Ayesha types Saad and clicks Filter, and only Saad Rauf's phone is left.
+
+22
+00:02:25.336 --> 00:02:29.219
+Clearing the box and clicking Filter again shows all fourteen phones.
+
+23
+00:02:29.919 --> 00:02:38.138
+View opens the device details. The title shows the device name and the user, here NX FLD zero two and Saad Rauf.
+
+24
+00:02:38.138 --> 00:02:43.709
+Close, on the right, goes back to the cards. Below the title are the five tabs. General opens first.
+
+25
+00:02:44.409 --> 00:02:47.783
+The General tab is a table about the phone and its user.
+
+26
+00:02:47.783 --> 00:02:56.643
+First the device name, the device UID, and the assigned user, with the user's email, phone number and designation from the Employees page.
+
+27
+00:02:56.643 --> 00:03:01.642
+Then the department, and the type of enrollment, with the profile's name if one was used.
+
+28
+00:03:01.642 --> 00:03:06.194
+Then the hardware: manufacturer, model, the Android device ID and the IMEI.
+
+29
+00:03:06.894 --> 00:03:11.815
+Further down: the Android version, the memory, and the storage used out of the total.
+
+30
+00:03:11.815 --> 00:03:15.344
+Network shows the current connection, here the office Wi-Fi.
+
+31
+00:03:15.344 --> 00:03:22.341
+Then the battery level, the status, online or offline, the time the phone was last seen, and the date it was enrolled.
+
+32
+00:03:23.041 --> 00:03:27.086
+For comparison, here is NX FLD eleven, which is offline.
+
+33
+00:03:27.086 --> 00:03:32.291
+Its status says offline, and Last seen shows when it last checked in, three days ago.
+
+34
+00:03:32.291 --> 00:03:36.686
+It last reported a mobile network connection and seventy percent battery.
+
+35
+00:03:37.386 --> 00:03:43.621
+Back on NX FLD zero two, the buttons below the table send the most common commands.
+
+36
+00:03:43.621 --> 00:03:51.367
+Lock shows a full-screen lock on the phone that the user cannot close, even by restarting the phone, until Unlock is sent.
+
+37
+00:03:51.367 --> 00:03:58.698
+Ring makes the phone ring at full alarm volume, with a notification, so it can be found. Sync asks for a fresh check-in.
+
+38
+00:03:58.698 --> 00:04:04.159
+Ayesha clicks Ring, and the message confirms: ring sent to NX FLD zero two.
+
+39
+00:04:04.859 --> 00:04:06.728
+Wipe is the most serious command.
+
+40
+00:04:06.728 --> 00:04:15.588
+It erases all data on the phone with a full factory reset, so the phone starts again as if it were new, and CyberNest no longer manages it.
+
+41
+00:04:15.588 --> 00:04:24.842
+The browser warns: This will permanently erase all data on NX FLD zero two. This cannot be undone. Continue? Ayesha cancels.
+
+42
+00:04:25.542 --> 00:04:31.948
+The Location tab shows the phone's last reported position, with the time and the coordinates, on a map.
+
+43
+00:04:31.948 --> 00:04:35.728
+Open in Google Maps opens the same point in Google Maps.
+
+44
+00:04:35.728 --> 00:04:42.922
+Locate Device asks the phone to report its position again now; the new position appears here within a few seconds.
+
+45
+00:04:42.922 --> 00:04:48.780
+If a phone has never reported a position, the tab says so and suggests clicking Locate Device.
+
+46
+00:04:49.480 --> 00:04:55.545
+Below the map is the geofence: a circle, given by a centre point and a radius in metres.
+
+47
+00:04:55.545 --> 00:05:02.110
+If the phone leaves this area, an alert is logged, and the exits are listed under Geofence Exit History.
+
+48
+00:05:02.110 --> 00:05:05.821
+Chapter fifteen covers location and geofencing in detail.
+
+49
+00:05:06.521 --> 00:05:11.675
+The Apps tab lists the apps installed on the phone, as the phone last reported them.
+
+50
+00:05:11.675 --> 00:05:18.267
+Request update from device asks the phone for a fresh list; after a few seconds, Refresh list shows it.
+
+51
+00:05:18.267 --> 00:05:24.662
+The tabs above the table filter the list: all apps, unblocked apps, or blocked apps, each with its count.
+
+52
+00:05:25.362 --> 00:05:26.990
+Some apps cannot be touched.
+
+53
+00:05:26.990 --> 00:05:34.584
+The CyberNest app itself is marked System Protected: it manages the phone, so it can never be blocked or uninstalled.
+
+54
+00:05:34.584 --> 00:05:41.759
+The apps of the organization's Policy Template are marked Policy Template; only the Super Admin can remove them.
+
+55
+00:05:41.759 --> 00:05:48.948
+These rows have no Block or Uninstall buttons, and even a command sent another way would be refused by the server.
+
+56
+00:05:49.648 --> 00:05:56.396
+Every other app has two buttons. Block hides the app on the phone, so it cannot be opened, and Unblock brings it back.
+
+57
+00:05:56.396 --> 00:05:58.468
+Uninstall removes it from the phone.
+
+58
+00:05:58.468 --> 00:06:04.832
+The table is updated at once, and a few seconds later it is reloaded with what the phone actually reports.
+
+59
+00:06:04.832 --> 00:06:09.901
+TikTok and Ludo King are already blocked on this phone. Ayesha blocks YouTube as well.
+
+60
+00:06:09.901 --> 00:06:13.937
+The status changes to blocked, and the Blocked apps tab now counts three.
+
+61
+00:06:14.637 --> 00:06:21.571
+The Policy tab shows the policies on this phone. Currently assigned policy lists each active one with what it enforces.
+
+62
+00:06:21.571 --> 00:06:27.786
+NX FLD zero two has Field Staff Standard, the default policy of its department.
+
+63
+00:06:27.786 --> 00:06:35.579
+Below is the assignment history: every policy that was assigned to, or removed from, this phone, with the time and who did it.
+
+64
+00:06:35.579 --> 00:06:43.185
+A badge shows the state of each entry: Active, Unassigned, Re-applied later when the same policy was assigned again,
+
+65
+00:06:43.185 --> 00:06:48.215
+or Assigned, policy disabled when the policy itself has been switched off.
+
+66
+00:06:48.215 --> 00:06:49.730
+Refresh reloads both lists.
+
+67
+00:06:50.430 --> 00:06:58.876
+Under Apply a saved policy, Ayesha can pick one of the organization's policies and apply it to this phone, or unassign policies.
+
+68
+00:06:58.876 --> 00:07:07.736
+With no policy selected, the button says Unassign all policies: it removes every policy from the phone and reverses their restrictions.
+
+69
+00:07:07.736 --> 00:07:12.080
+With one policy selected, only that one is removed, and the others stay.
+
+70
+00:07:12.080 --> 00:07:16.652
+At the bottom is a list of all the organization's policies, for reference.
+
+71
+00:07:16.652 --> 00:07:20.023
+Assigning policies is covered in detail in chapter twelve.
+
+72
+00:07:20.723 --> 00:07:24.129
+The Commands tab has all the remote commands for one phone.
+
+73
+00:07:24.129 --> 00:07:31.358
+As the note says, the CyberNest app on the phone carries them out, so the phone must be online, and the app must be Device Owner.
+
+74
+00:07:32.058 --> 00:07:41.449
+The first four buttons switch something on or off, and each shows the action for the current state: Block camera, Block Bluetooth, Lock, and Enable Kiosk.
+
+75
+00:07:41.449 --> 00:07:49.156
+Block camera turns the camera off for every app, and Block Bluetooth turns Bluetooth off and stops the user from turning it back on.
+
+76
+00:07:49.156 --> 00:07:55.502
+Enable Kiosk pins the phone to a single kiosk screen; chapter twenty-three shows it on the phone.
+
+77
+00:07:55.502 --> 00:08:03.713
+Then come Ring, Sync, Refresh Policy, which makes the phone fetch and apply its policies again, Restart, which reboots the phone, and Wipe.
+
+78
+00:08:04.413 --> 00:08:11.325
+Ayesha clicks Block camera. The message confirms that the command was sent, and the button now says Unblock camera.
+
+79
+00:08:11.325 --> 00:08:19.284
+When the tab opens, the state of these four buttons is loaded from the server, so they always show what the phone should be doing right now.
+
+80
+00:08:19.284 --> 00:08:25.638
+For kiosk mode, the state is checked again a few seconds after the command, in case the phone could not switch.
+
+81
+00:08:26.338 --> 00:08:33.160
+Below is the command history of this phone: every command, its status, when it was issued and when it was carried out.
+
+82
+00:08:33.160 --> 00:08:37.489
+The commands Ayesha sent in this chapter are at the top with the status sent.
+
+83
+00:08:37.489 --> 00:08:42.143
+When the phone confirms a command, its status becomes executed, with the time.
+
+84
+00:08:42.143 --> 00:08:46.665
+Chapter thirteen covers commands and the Command Center for many phones at once.
+
+85
+00:08:47.365 --> 00:08:53.552
+To sum up: the Devices page shows each department's phones as cards, with quick buttons and a search.
+
+86
+00:08:53.552 --> 00:09:00.266
+The device details have five tabs: General for the phone and its user, Location for the map and geofence,
+
+87
+00:09:00.266 --> 00:09:08.150
+Apps to block or uninstall apps, Policy for the assigned policies, and Commands for every remote command and its history.
+
+88
+00:09:08.150 --> 00:09:10.219
+In the next chapter, we create policies.

@@ -1,0 +1,297 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:08.540
+The Applications page is the organization's app catalogue.
+
+2
+00:00:08.540 --> 00:00:12.691
+Here the Organization Admin uploads company apps as APK files,
+
+3
+00:00:12.691 --> 00:00:20.159
+installs them on phones without the user having to do anything, and blocks apps across the whole organization.
+
+4
+00:00:20.159 --> 00:00:29.524
+In this chapter, Ayesha Siddiqui adds a new app, assigns it to a department, installs it on one more phone, and looks at every other action on the page.
+
+5
+00:00:30.224 --> 00:00:35.499
+Applications is in the Operations group of the menu. The cards at the top count the apps.
+
+6
+00:00:35.499 --> 00:00:44.253
+Nexora Logistics has nine applications: six Enterprise apps, four from the Policy Template and two of its own, and three Public apps.
+
+7
+00:00:44.253 --> 00:00:50.935
+Two apps are blocked. Installed Applications counts the catalogue apps that are installed on at least one phone.
+
+8
+00:00:50.935 --> 00:00:57.705
+Pending Installations counts app commands, install, block or unblock, that the phones have not confirmed yet.
+
+9
+00:00:58.405 --> 00:01:07.301
+Below the cards, the search box matches an app's name or package, and the two lists show only one category, or only allowed or blocked apps.
+
+10
+00:01:08.001 --> 00:01:13.966
+The table shows each app's name, package name and version, its category, and its install type.
+
+11
+00:01:13.966 --> 00:01:19.237
+Size and Uploaded show the size of the stored APK file and its upload date.
+
+12
+00:01:19.237 --> 00:01:24.955
+Assigned counts the phones the app is assigned to, and Installed the phones that actually have it.
+
+13
+00:01:24.955 --> 00:01:27.558
+Then the status, Allowed or Blocked, and the actions.
+
+14
+00:01:28.258 --> 00:01:35.270
+The four apps of the Logistics Field Kit come from the Super Admin's Policy Template, as chapter four showed.
+
+15
+00:01:35.270 --> 00:01:38.287
+They are Locked, with a small lock and the template's name.
+
+16
+00:01:38.287 --> 00:01:46.411
+Ayesha can assign and install them, but Edit, Block and Delete are greyed out: only the Super Admin can change or remove them.
+
+17
+00:01:47.111 --> 00:01:50.417
+ClipStream Video is a Public app with no APK.
+
+18
+00:01:50.417 --> 00:01:56.135
+It is in the catalogue only so that it can be blocked, so Install to Device is greyed out.
+
+19
+00:01:56.135 --> 00:02:02.983
+If the CyberNest app itself is listed here, it is marked System Protected, and it can never be blocked or deleted.
+
+20
+00:02:03.683 --> 00:02:07.801
+The finance team has a new expense app. Ayesha clicks Add Application.
+
+21
+00:02:07.801 --> 00:02:14.807
+The form opens with a drop zone at the top: an APK file can be dragged onto it, or chosen by clicking.
+
+22
+00:02:14.807 --> 00:02:20.495
+Only files ending in dot A P K are accepted, up to a hundred and fifty megabytes.
+
+23
+00:02:21.195 --> 00:02:26.620
+She chooses the file nexora expense claims, version one point zero point three.
+
+24
+00:02:26.620 --> 00:02:34.286
+The drop zone shows the file name and its size, twelve point four megabytes, and the name box is filled in from the file name.
+
+25
+00:02:34.286 --> 00:02:38.055
+She replaces it with a cleaner name: Nexora Expense Claims.
+
+26
+00:02:38.755 --> 00:02:44.947
+The package name and the version are optional, because the server reads both from the APK itself.
+
+27
+00:02:44.947 --> 00:02:48.808
+If a package name is typed, it must match the one inside the file.
+
+28
+00:02:49.508 --> 00:02:56.859
+Install Type decides what happens on the phone. Required: if the user removes the app, it is installed again automatically.
+
+29
+00:02:56.859 --> 00:03:02.362
+Optional: a normal app, which the user may remove. Locked: the user cannot uninstall it at all.
+
+30
+00:03:02.362 --> 00:03:07.746
+Category is Enterprise, for company apps, or Public. Ayesha chooses Optional and Enterprise.
+
+31
+00:03:08.446 --> 00:03:12.555
+She had typed com dot nexora dot expense as the package name.
+
+32
+00:03:12.555 --> 00:03:18.407
+When she clicks Add Application, the server checks the file and refuses: Package name mismatch.
+
+33
+00:03:18.407 --> 00:03:25.768
+The uploaded APK belongs to com dot nexora dot expenses, not com dot nexora dot expense.
+
+34
+00:03:25.768 --> 00:03:29.179
+She clears the box, so the name is simply taken from the file.
+
+35
+00:03:29.879 --> 00:03:35.979
+This time the upload works. A progress bar shows the upload, and then the server checks the APK.
+
+36
+00:03:35.979 --> 00:03:38.297
+The message says: Application added.
+
+37
+00:03:38.297 --> 00:03:48.069
+The new row is at the top, with the package name and the version, one point zero point three, both read from the file, and the size of the stored APK.
+
+38
+00:03:48.069 --> 00:03:49.680
+It is assigned to no phones yet.
+
+39
+00:03:50.380 --> 00:03:52.605
+Assign puts the app on a group of phones.
+
+40
+00:03:52.605 --> 00:03:57.935
+The window has two tabs: Assign, and Assigned, which lists the phones that already have it.
+
+41
+00:03:57.935 --> 00:04:04.875
+On the Assign tab, Ayesha can pick one or more departments, or individual devices from the full list below.
+
+42
+00:04:05.575 --> 00:04:06.881
+She ticks Finance.
+
+43
+00:04:06.881 --> 00:04:11.955
+All three Finance phones are ticked at once, each with an online or offline badge;
+
+44
+00:04:11.955 --> 00:04:18.349
+she could untick some to narrow the choice, and the links all and none tick or clear the whole group.
+
+45
+00:04:18.349 --> 00:04:23.975
+The note says: the app is installed on every selected device. She clicks Assign to three devices.
+
+46
+00:04:24.675 --> 00:04:28.669
+The result says: Assigned to three devices, install sent to three.
+
+47
+00:04:28.669 --> 00:04:38.865
+A progress bar follows the installs: a command is sent to each phone, the CyberNest app downloads the APK and installs it silently, and reports back.
+
+48
+00:04:38.865 --> 00:04:44.434
+Phones that already have the app are skipped. A few seconds later the bar is full: Finished, three installed.
+
+49
+00:04:45.134 --> 00:04:50.955
+The Assigned tab lists the phones by department, each marked Installed or Not installed.
+
+50
+00:04:50.955 --> 00:04:55.284
+Phones can be unassigned one by one, or a whole department at once.
+
+51
+00:04:55.284 --> 00:05:03.184
+As the note explains, unassigning only removes the assignment: the app stays on the phone, unless the application is deleted.
+
+52
+00:05:03.884 --> 00:05:06.813
+Install to Device puts an app on a single phone.
+
+53
+00:05:06.813 --> 00:05:16.057
+As the window explains, it pushes a silent install command: no confirmation is needed on the phone, because CyberNest is its Device Owner.
+
+54
+00:05:16.057 --> 00:05:20.462
+The search box finds a phone by device name, employee or model.
+
+55
+00:05:20.462 --> 00:05:24.135
+Ayesha searches for Saad, picks his phone, and clicks Push Install.
+
+56
+00:05:24.835 --> 00:05:28.915
+The window shows: Sent to device, waiting for download and install.
+
+57
+00:05:28.915 --> 00:05:32.985
+When the phone reports back, it changes to: Installed successfully.
+
+58
+00:05:32.985 --> 00:05:37.389
+If the app were already on that phone, the server would refuse a second install.
+
+59
+00:05:38.089 --> 00:05:43.175
+Block works across the whole organization. Ayesha clicks Block on Nexora Fuel Log.
+
+60
+00:05:43.175 --> 00:05:46.441
+The message says: Blocked, nineteen devices notified.
+
+61
+00:05:46.441 --> 00:05:53.637
+Every phone that has the app installed receives a block command, and the app is hidden there. The status changes to Blocked.
+
+62
+00:05:53.637 --> 00:05:57.618
+A blocked app cannot be assigned or installed until it is allowed again.
+
+63
+00:05:58.318 --> 00:06:05.594
+Ayesha clicks Unblock. The message says: Allowed, nineteen devices notified, and the app comes back on those phones.
+
+64
+00:06:05.594 --> 00:06:10.991
+To block an app on only one phone, use the Apps tab of that device, as chapter ten showed.
+
+65
+00:06:11.691 --> 00:06:15.771
+Edit changes an app's name, version, install type or category.
+
+66
+00:06:15.771 --> 00:06:24.795
+A new APK can be dropped in to replace the stored one, for example for an update; if its package name differs, the server corrects it from the file.
+
+67
+00:06:25.495 --> 00:06:32.731
+Delete asks first: if you delete this application, it will also be removed and uninstalled from all devices.
+
+68
+00:06:32.731 --> 00:06:39.987
+Are you sure you want to continue? Yes, Delete sends an uninstall command to every phone that has the app. Ayesha cancels.
+
+69
+00:06:40.687 --> 00:06:48.936
+At the bottom of the page, Install History lists every completed install: the app and its version, the phone, who installed it, and when.
+
+70
+00:06:48.936 --> 00:06:55.581
+Ayesha's four new installs are at the top: three Finance phones and Saad's phone. Refresh reloads the list.
+
+71
+00:06:56.281 --> 00:07:05.305
+To sum up: the Applications page holds the organization's apps, with an install type that decides how firmly each app stays on the phone.
+
+72
+00:07:05.305 --> 00:07:13.269
+Apps are uploaded as APK files, assigned to departments or phones, and installed silently, with progress shown live.
+
+73
+00:07:13.269 --> 00:07:18.414
+Block and Unblock work on every phone at once, and Delete uninstalls everywhere.
+
+74
+00:07:18.414 --> 00:07:22.720
+In the next chapter, we look at the Device Map, location and geofencing.

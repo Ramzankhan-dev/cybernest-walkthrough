@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberNest | Complete Software Walkthrough</title>
+  <meta name="description" content="A narrated, chapter-by-chapter video walkthrough of CyberNest, an Android Mobile Device Management system.">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand">CyberNest</p>
+      <h1>CyberNest <span class="bar">|</span> Complete Software Walkthrough</h1>
+      <p class="intro">A narrated tour of every screen of the CyberNest dashboard and the employee phone app, role by role.</p>
+      <p class="meta" id="meta">English narration · English captions · 23 chapters · 1080p</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <section class="player-col" aria-label="Video player">
+      <div class="player-card">
+        <video id="player" controls preload="metadata" playsinline>
+          <p>Your browser does not support this video. <a id="fallback-link" href="#">Download the MP4</a>.</p>
+        </video>
+        <div class="now">
+          <p class="now-num" id="now-num">Chapter 01</p>
+          <h2 id="now-title">Introduction</h2>
+          <p class="now-meta"><span id="now-group">Introduction</span> · <span id="now-dur">0:00</span></p>
+          <div class="actions">
+            <button type="button" class="btn ghost" id="prev">← Previous</button>
+            <button type="button" class="btn" id="next">Next →</button>
+            <a class="link" id="script-link" href="#" download>Download script</a>
+            <a class="link" id="video-link" href="#" download>Download video</a>
+            <a class="link" id="captions-link" href="#" download>Captions (.srt)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="list-col" aria-label="Chapters">
+      <div class="list-card">
+        <h2 class="list-head">Chapters</h2>
+        <div id="chapter-list"></div>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>All data shown in the videos is demo data for the fictional company Nexora Logistics.</p>
+  </footer>
+
+  <script src="assets/chapters.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

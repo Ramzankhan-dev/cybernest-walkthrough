@@ -1,0 +1,399 @@
+1
+00:00:04,800 --> 00:00:09,295
+A policy is a set of rules for company phones: which features are blocked,
+
+2
+00:00:09,295 --> 00:00:15,928
+what kind of screen lock is required, which apps are not allowed, and whether the phone runs in kiosk mode.
+
+3
+00:00:15,928 --> 00:00:21,910
+In this chapter, Ayesha Siddiqui creates a new policy and goes through every setting on the form.
+
+4
+00:00:21,910 --> 00:00:25,345
+Then she edits, duplicates, disables and deletes policies.
+
+5
+00:00:26,045 --> 00:00:28,868
+Policies is in the Security group of the menu.
+
+6
+00:00:28,868 --> 00:00:34,214
+The table lists the organization's policies, with each one's name, code and description.
+
+7
+00:00:34,214 --> 00:00:41,779
+Devices counts the phones that have the policy, and Departments counts the departments that use it as their default policy.
+
+8
+00:00:41,779 --> 00:00:46,607
+Field Staff Standard, for example, is on twenty-two phones in two departments.
+
+9
+00:00:46,607 --> 00:00:50,825
+Then come the status, active or disabled, and the date of the last change.
+
+10
+00:00:51,525 --> 00:00:57,453
+Each row has six buttons: Edit, Assign, Unassign All, Duplicate, Disable and Delete.
+
+11
+00:00:57,453 --> 00:01:03,623
+Assign and Unassign All decide which phones get the policy; they are covered in the next chapter.
+
+12
+00:01:03,623 --> 00:01:06,169
+This chapter is about the policies themselves.
+
+13
+00:01:06,169 --> 00:01:13,792
+Only the Organization Admin creates and changes policies; the Super Admin can open this list, but sees no buttons.
+
+14
+00:01:13,792 --> 00:01:15,440
+Ayesha clicks Create Policy.
+
+15
+00:01:16,140 --> 00:01:20,051
+The form opens. Policy Name and Policy Code are required.
+
+16
+00:01:20,051 --> 00:01:28,008
+The code is a short ID of two to twenty capital letters or numbers; lowercase letters are changed to capitals as you type.
+
+17
+00:01:28,008 --> 00:01:29,574
+Description is optional.
+
+18
+00:01:29,574 --> 00:01:39,644
+Ayesha creates a policy for the motorbike riders who deliver parcels: she names it Delivery Riders, and types the code D R V dash zero one.
+
+19
+00:01:39,644 --> 00:01:41,054
+She adds a short description.
+
+20
+00:01:41,754 --> 00:01:48,760
+Next come the device restrictions: eleven tick boxes. A ticked box means that feature is controlled on the phone.
+
+21
+00:01:48,760 --> 00:01:53,901
+The CyberNest app on the phone applies each rule, because it is the phone's Device Owner.
+
+22
+00:01:54,601 --> 00:02:00,851
+Camera turns off the camera for every app. Bluetooth turns Bluetooth off, and the user cannot turn it back on.
+
+23
+00:02:00,851 --> 00:02:09,672
+Wi-Fi config stops the user from changing the Wi-Fi settings; on Android thirteen and later, Wi-Fi cannot be switched on or off either.
+
+24
+00:02:10,372 --> 00:02:16,984
+Mobile data, always on, works the other way round: it keeps the phone connected, so it can always be reached.
+
+25
+00:02:16,984 --> 00:02:20,276
+The mobile network settings and airplane mode are locked.
+
+26
+00:02:20,276 --> 00:02:28,091
+When the phone has no Wi-Fi connection and mobile data is off, the CyberNest app first tries to switch data on by itself.
+
+27
+00:02:28,091 --> 00:02:35,671
+If it cannot, a full-screen Mobile Data Required page stays on the phone until data is on or Wi-Fi is back.
+
+28
+00:02:35,671 --> 00:02:38,082
+Chapter twenty-three shows this screen on the phone.
+
+29
+00:02:38,782 --> 00:02:44,387
+USB file transfer stops files being copied to or from a computer over the cable.
+
+30
+00:02:44,387 --> 00:02:51,038
+Screenshot blocks screenshots and screen recording. USB debugging turns off the developer debugging features.
+
+31
+00:02:51,038 --> 00:02:54,585
+Mobile hotspot stops the user from sharing the phone's connection.
+
+32
+00:02:55,285 --> 00:03:02,777
+Airplane mode stops the user from turning airplane mode on. Location services stops the user from turning location on.
+
+33
+00:03:02,777 --> 00:03:10,528
+Factory reset removes the option to reset the phone from its settings, so the user cannot erase it and remove CyberNest.
+
+34
+00:03:10,528 --> 00:03:18,250
+For the riders, Ayesha ticks Mobile data, USB file transfer, USB debugging, Mobile hotspot and Factory reset.
+
+35
+00:03:18,950 --> 00:03:22,093
+The Password Policy has a tick box and three numbers.
+
+36
+00:03:22,093 --> 00:03:30,732
+With Password required ticked and a minimum length set, the phone must have a numeric PIN of at least that many digits, from four to sixteen.
+
+37
+00:03:31,432 --> 00:03:35,044
+Max failed attempts is a safety limit, from one to twenty.
+
+38
+00:03:35,044 --> 00:03:40,820
+Be careful with it: when someone enters a wrong PIN that many times, the phone is erased.
+
+39
+00:03:40,820 --> 00:03:43,476
+If the box is left empty, the limit is five.
+
+40
+00:03:43,476 --> 00:03:50,141
+Auto-lock, in minutes, is the longest time the screen can stay on without being used before the phone locks itself.
+
+41
+00:03:50,841 --> 00:03:58,237
+Ayesha ticks Password required, sets a minimum of six digits, ten failed attempts, and auto-lock after five minutes.
+
+42
+00:03:58,937 --> 00:04:05,168
+Under Application Policy, the box takes the package names of apps to block, separated by commas.
+
+43
+00:04:05,168 --> 00:04:10,124
+A package name is an app's unique ID, as shown on the Apps tab of a device.
+
+44
+00:04:10,124 --> 00:04:13,217
+Blocked apps are hidden on the phone, so they cannot be opened.
+
+45
+00:04:13,917 --> 00:04:21,860
+Prevent unknown sources stops the user from installing apps from outside the Play Store, for example from a browser download.
+
+46
+00:04:21,860 --> 00:04:25,194
+Prevent Play Store access hides the Play Store itself.
+
+47
+00:04:25,194 --> 00:04:31,629
+Ayesha types the packages of TikTok and Ludo King, and, to show what happens, the CyberNest app too.
+
+48
+00:04:31,629 --> 00:04:33,542
+She ticks Prevent unknown sources.
+
+49
+00:04:34,242 --> 00:04:38,102
+Kiosk Policy turns the phone into a single-purpose device.
+
+50
+00:04:38,102 --> 00:04:43,520
+With Enable kiosk mode ticked, the phone is pinned to one app, and the user cannot leave it.
+
+51
+00:04:43,520 --> 00:04:49,798
+The box below takes that app's package name. Left blank, the phone shows the CyberNest kiosk screen instead.
+
+52
+00:04:50,498 --> 00:04:54,302
+Working hours set a daily time window, with a start and an end.
+
+53
+00:04:54,302 --> 00:05:01,293
+As the label says, the schedule switches three rules on and off automatically: kiosk, camera and Bluetooth.
+
+54
+00:05:01,293 --> 00:05:08,558
+With both times set, these three rules apply only inside the window. The phone checks its own clock every thirty seconds.
+
+55
+00:05:08,558 --> 00:05:11,330
+Every other rule in the policy applies all the time.
+
+56
+00:05:12,030 --> 00:05:18,450
+On a new policy, the start time is filled in with the current time, here nine forty, and the end is empty.
+
+57
+00:05:18,450 --> 00:05:24,430
+A start without an end means no schedule, so the start is simply ignored when the policy is saved.
+
+58
+00:05:24,430 --> 00:05:30,406
+If an end time is set without a start time, the form asks for a start time before it saves.
+
+59
+00:05:30,406 --> 00:05:35,629
+Ayesha leaves the end empty: the riders have no kiosk, camera or Bluetooth rule.
+
+60
+00:05:36,329 --> 00:05:38,117
+Ayesha clicks Save Policy.
+
+61
+00:05:38,117 --> 00:05:46,508
+The server checks the form, and a red message appears above the buttons: Policy code must be two to twenty uppercase letters or numbers.
+
+62
+00:05:46,508 --> 00:05:50,642
+The dash is not allowed. She changes the code to D R V zero one.
+
+63
+00:05:51,342 --> 00:05:58,023
+She saves again, and gets a second message: CyberNest Agent is system protected and cannot be blocked.
+
+64
+00:05:58,023 --> 00:06:02,495
+The CyberNest app manages the phone, so no policy can ever block it.
+
+65
+00:06:02,495 --> 00:06:07,189
+The apps of the organization's Policy Template are protected in the same way.
+
+66
+00:06:07,189 --> 00:06:10,069
+Ayesha removes the CyberNest package from the list.
+
+67
+00:06:10,769 --> 00:06:12,173
+The third save works.
+
+68
+00:06:12,173 --> 00:06:19,239
+The form closes, and Delivery Riders is at the top of the table, because the list is sorted by the most recent change.
+
+69
+00:06:19,239 --> 00:06:22,941
+It is active, but it is on no phones and no departments yet.
+
+70
+00:06:22,941 --> 00:06:28,764
+A new policy changes nothing on any phone until it is assigned, as the next chapter shows.
+
+71
+00:06:29,464 --> 00:06:34,743
+Edit opens the same form with the saved values. Here Ayesha edits Office Working Hours.
+
+72
+00:06:34,743 --> 00:06:42,071
+The title says Edit Policy, and the code is not shown: a policy's code cannot be changed after it is created.
+
+73
+00:06:42,071 --> 00:06:43,245
+Everything else can be.
+
+74
+00:06:43,945 --> 00:06:48,240
+This policy has working hours from nine in the morning to six in the evening.
+
+75
+00:06:48,240 --> 00:06:54,306
+But none of the three scheduled rules is ticked, so the window has no effect yet. Ayesha ticks Camera.
+
+76
+00:06:54,306 --> 00:07:00,453
+Now, on phones with this policy, the camera is blocked during office hours and allowed outside them.
+
+77
+00:07:00,453 --> 00:07:04,451
+She saves, and Office Working Hours moves to the top with today's date.
+
+78
+00:07:05,151 --> 00:07:09,168
+Above the table, the search box matches the policy name or code.
+
+79
+00:07:09,168 --> 00:07:13,954
+Ayesha types ware and clicks Search, and only Warehouse Scanner Kiosk is left.
+
+80
+00:07:13,954 --> 00:07:21,840
+The first list shows only active or only disabled policies. The second sorts the table by the most recent change or by name.
+
+81
+00:07:22,540 --> 00:07:29,070
+Duplicate makes a copy of a policy with all its settings, to use as a starting point for a similar one.
+
+82
+00:07:29,070 --> 00:07:31,274
+Ayesha duplicates Delivery Riders.
+
+83
+00:07:31,274 --> 00:07:38,291
+The copy is named Delivery Riders, Copy, and gets the same code with a few extra characters, so that it is unique.
+
+84
+00:07:38,991 --> 00:07:42,573
+Disable switches a policy off for a while without losing it.
+
+85
+00:07:42,573 --> 00:07:46,763
+Ayesha clicks Disable on Finance Secure, and the browser explains:
+
+86
+00:07:46,763 --> 00:07:54,676
+its restrictions will be removed from every device it is assigned to, but rules still needed by another active policy stay.
+
+87
+00:07:54,676 --> 00:07:57,462
+The assignment is kept, so Enable applies it again.
+
+88
+00:07:58,162 --> 00:08:05,407
+She confirms. The message says: Policy disabled, three devices updated, and the status changes to disabled.
+
+89
+00:08:05,407 --> 00:08:08,721
+A disabled policy cannot be assigned to more phones.
+
+90
+00:08:08,721 --> 00:08:13,369
+Ayesha clicks Enable, and the policy is applied to the same three phones again.
+
+91
+00:08:14,069 --> 00:08:17,644
+Delete removes a policy for good. Ayesha deletes the copy.
+
+92
+00:08:17,644 --> 00:08:22,825
+The browser asks first, and warns that deleting is blocked while the policy is assigned.
+
+93
+00:08:22,825 --> 00:08:25,918
+The copy was never assigned, so it is deleted at once.
+
+94
+00:08:26,618 --> 00:08:35,499
+If she tries to delete Field Staff Standard, which is on twenty-two phones, the server refuses: This policy is currently assigned to devices.
+
+95
+00:08:35,499 --> 00:08:42,347
+Unassign it first. The page then offers to unassign it from all devices and try again. Ayesha cancels.
+
+96
+00:08:42,347 --> 00:08:49,875
+A policy that is still the default of a department cannot be deleted either, until the department gets another default policy.
+
+97
+00:08:50,575 --> 00:08:56,808
+To sum up: a policy has a name and a fixed code, eleven device restrictions, a password policy,
+
+98
+00:08:56,808 --> 00:09:02,547
+blocked apps, kiosk mode, and optional working hours for kiosk, camera and Bluetooth.
+
+99
+00:09:02,547 --> 00:09:09,964
+The CyberNest app and the template apps can never be blocked. Policies can be edited, duplicated, disabled and deleted.
+
+100
+00:09:09,964 --> 00:09:15,681
+In the next chapter, Ayesha assigns policies to phones and departments, and checks compliance.

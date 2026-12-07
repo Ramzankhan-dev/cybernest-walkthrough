@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:14.277
+In this chapter, Sana Malik works with the phones of Field Operations: the Devices page, a device's details, the Device Map, and the Command Center.
+
+2
+00:00:14.277 --> 00:00:22.392
+The pages are the ones the Organization Admin uses, shown in chapters ten, thirteen and fifteen, but limited to her department.
+
+3
+00:00:23.092 --> 00:00:25.040
+Devices starts with two cards.
+
+4
+00:00:25.040 --> 00:00:33.636
+Field Operations holds her department's thirteen phones; her own phone is not counted, because the Organization Admin manages it.
+
+5
+00:00:33.636 --> 00:00:39.804
+Unassigned Devices holds the organization's spare phones, which are not in any department yet.
+
+6
+00:00:39.804 --> 00:00:46.140
+There is no Pre-Approved Devices button: registering company phones is for the Organization Admin.
+
+7
+00:00:46.840 --> 00:00:53.481
+She opens Field Operations. The phones appear as cards with their status, battery, enrollment type and user.
+
+8
+00:00:53.481 --> 00:01:01.741
+There is no enrollment panel at the top: generating QR codes and enrollment profiles is also for the Organization Admin.
+
+9
+00:01:01.741 --> 00:01:04.744
+The filter bar searches by device, IMEI or user.
+
+10
+00:01:05.444 --> 00:01:10.229
+Each card has View, Lock and Sync, and Remove. These work exactly as in chapter ten.
+
+11
+00:01:10.929 --> 00:01:15.330
+Back on the first page, Unassigned Devices shows the three spare phones.
+
+12
+00:01:15.330 --> 00:01:21.476
+She can see them, so she can give one to an employee on the Employees page, as chapter nineteen showed.
+
+13
+00:01:21.476 --> 00:01:25.049
+Once a spare phone belongs to her department, she can manage it.
+
+14
+00:01:25.749 --> 00:01:32.179
+View opens a phone's details. Sana opens NX FLD zero four, the phone of Haris Mughal.
+
+15
+00:01:32.179 --> 00:01:41.182
+The General tab shows the phone and its user: the employee's email and phone, the department, the enrollment, the hardware, storage, network and battery.
+
+16
+00:01:41.882 --> 00:01:51.074
+The Location tab shows the last reported position on a map, with Locate Device to ask the phone for a fresh position, and the Geofence form.
+
+17
+00:01:51.074 --> 00:02:01.307
+A Department Manager can set and remove geofences for her own phones; when a phone leaves its area, the Organization Admin is alerted, as chapter fifteen showed.
+
+18
+00:02:02.007 --> 00:02:07.337
+The Apps tab lists the apps on the phone, with All apps, Unblocked apps and Blocked apps.
+
+19
+00:02:07.337 --> 00:02:11.384
+Sana can block, allow or uninstall an app, as in chapter ten.
+
+20
+00:02:11.384 --> 00:02:21.641
+The CyberNest Agent is System Protected, and the apps of the organization's policy template are marked Policy Template; neither can be blocked or uninstalled.
+
+21
+00:02:21.641 --> 00:02:27.721
+Installing new apps is done on the Applications page, which only the Organization Admin has.
+
+22
+00:02:28.421 --> 00:02:32.961
+The Policy tab shows the policies on this phone, with the assignment history.
+
+23
+00:02:32.961 --> 00:02:41.522
+A manager can apply one of the organization's saved policies to her phone, or remove it, but she cannot create or edit policies.
+
+24
+00:02:41.522 --> 00:02:43.433
+Chapter twelve explains this tab.
+
+25
+00:02:44.133 --> 00:02:55.340
+The Commands tab has the same buttons as for the Organization Admin: block camera, block Bluetooth, lock, enable kiosk, ring, sync, refresh policy, restart and wipe.
+
+26
+00:02:55.340 --> 00:02:57.370
+Below is the command history of this phone.
+
+27
+00:02:58.070 --> 00:03:04.629
+Haris can't find his phone, so Sana clicks Ring. The message says: ring sent to NX FLD zero four.
+
+28
+00:03:04.629 --> 00:03:12.778
+The phone plays its ringtone at full alarm volume and vibrates, and shows a notification: Ring from CyberNest Manager.
+
+29
+00:03:12.778 --> 00:03:16.810
+Tapping it stops the ring; otherwise it stops after fifteen seconds.
+
+30
+00:03:17.510 --> 00:03:23.206
+The Device Map works as in chapter fifteen. The subtitle starts with Your department's devices.
+
+31
+00:03:23.206 --> 00:03:30.228
+The cards count her thirteen phones: six online, seven offline, and one that has never reported a location.
+
+32
+00:03:30.228 --> 00:03:35.071
+There is no Department filter, because the server always uses her own department.
+
+33
+00:03:35.771 --> 00:03:42.490
+Green pins are online and red pins are offline. Nearby pins are grouped in a numbered circle until she zooms in.
+
+34
+00:03:43.190 --> 00:03:47.079
+The Status filter narrows the map to online or offline phones.
+
+35
+00:03:47.079 --> 00:03:53.657
+Sana picks Offline: only the red pins remain, the phones without a heartbeat in the last ninety seconds.
+
+36
+00:03:53.657 --> 00:03:57.686
+The map refreshes every thirty seconds while Auto-refresh is ticked.
+
+37
+00:03:57.686 --> 00:04:04.833
+NX FLD zero six has never reported a position, so it is listed under Unknown location instead.
+
+38
+00:04:05.533 --> 00:04:09.550
+She searches for NX FLD zero two and clicks its pin.
+
+39
+00:04:09.550 --> 00:04:17.487
+The popup shows the employee, department, battery, the last known location with the time it was reported, and the last heartbeat.
+
+40
+00:04:17.487 --> 00:04:21.945
+View Device Details opens the same details as on the Devices page.
+
+41
+00:04:22.645 --> 00:04:28.354
+Commands opens the Command Center from chapter thirteen. At the top, she picks the phones and the command.
+
+42
+00:04:28.354 --> 00:04:31.219
+Below are the tabs Pending, Completed and Failed.
+
+43
+00:04:31.219 --> 00:04:37.929
+The list contains only commands for her department's phones, including those sent by the Organization Admin.
+
+44
+00:04:37.929 --> 00:04:39.678
+The ring she just sent is at the top.
+
+45
+00:04:40.378 --> 00:04:45.441
+The first list offers All Devices or her own department, Field Operations.
+
+46
+00:04:45.441 --> 00:04:49.784
+She chooses Field Operations, ticks four phones, and chooses Sync Device.
+
+47
+00:04:50.484 --> 00:04:52.446
+She clicks Send to four devices.
+
+48
+00:04:52.446 --> 00:04:59.663
+The message says Command dispatched to four devices, and four Sync commands appear under Pending, marked Delivered.
+
+49
+00:04:59.663 --> 00:05:02.089
+Each phone carries it out when it is next online.
+
+50
+00:05:02.789 --> 00:05:09.850
+With All Devices, the list also shows the three spare phones, because she may assign them. But she cannot send them commands.
+
+51
+00:05:09.850 --> 00:05:17.713
+She ticks NX NEW forty-six and sends Ring. The server refuses: You can only manage devices in your own department.
+
+52
+00:05:18.413 --> 00:05:22.302
+Completed lists the commands her phones have carried out, with Resend.
+
+53
+00:05:22.302 --> 00:05:28.713
+Failed lists the ones a phone reported as failed, with Retry; for Field Operations it is empty today.
+
+54
+00:05:29.413 --> 00:05:37.824
+To sum up: a Department Manager sees and manages only her own department's phones, never her own phone, and never another department's.
+
+55
+00:05:37.824 --> 00:05:46.781
+She can view details, locate phones, set geofences, apply saved policies, and send any command, alone or to many phones at once.
+
+56
+00:05:46.781 --> 00:05:49.596
+Spare phones are visible, but only for assigning.
+
+57
+00:05:49.596 --> 00:05:56.012
+In the next chapter, Sana checks compliance and alerts, sends notifications, chats, and runs reports.

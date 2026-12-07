@@ -1,0 +1,351 @@
+1
+00:00:04,800 --> 00:00:08,021
+A policy does nothing until it is assigned to phones.
+
+2
+00:00:08,021 --> 00:00:17,450
+In this chapter, Ayesha Siddiqui assigns the Delivery Riders policy from the previous chapter: first to one phone, then to a whole department.
+
+3
+00:00:17,450 --> 00:00:21,337
+She looks at a phone's assignment history, removes a policy again,
+
+4
+00:00:21,337 --> 00:00:27,370
+and then checks the Compliance page, which shows whether every phone is actually following its policies.
+
+5
+00:00:28,070 --> 00:00:34,967
+On the Policies page, Delivery Riders is on no phones and no departments yet. Ayesha clicks Assign in its row.
+
+6
+00:00:34,967 --> 00:00:38,515
+A small window opens, titled Assign Delivery Riders.
+
+7
+00:00:38,515 --> 00:00:46,906
+The two buttons at the top choose where the policy goes: To Device, for a single phone, or To Department, for every phone in a department.
+
+8
+00:00:46,906 --> 00:00:51,130
+Cancel, or the cross in the corner, closes the window without changes.
+
+9
+00:00:51,830 --> 00:00:59,015
+To Device is selected. The list shows every phone of the organization, with the name of the employee it belongs to.
+
+10
+00:00:59,015 --> 00:01:07,765
+A phone that has not finished enrolling, like NX NEW forty-seven, cannot receive a policy yet; the server would refuse it.
+
+11
+00:01:07,765 --> 00:01:12,663
+Ayesha picks NX FLD zero two, Saad Rauf's phone, and clicks Apply.
+
+12
+00:01:13,363 --> 00:01:16,344
+The message says: Policy applied, ten rules sent.
+
+13
+00:01:16,344 --> 00:01:21,465
+Each rule is a command that goes straight to the phone, where the CyberNest app applies it.
+
+14
+00:01:21,465 --> 00:01:27,886
+Here they are: mobile data always on, USB file transfer, USB debugging, hotspot, factory reset,
+
+15
+00:01:27,886 --> 00:01:34,527
+unknown sources, auto-lock, the password rule, and one command for each of the two blocked apps.
+
+16
+00:01:34,527 --> 00:01:36,919
+The phone already had Field Staff Standard.
+
+17
+00:01:36,919 --> 00:01:46,020
+A phone can carry several policies at once, so the commands are built from all of its policies together, and a new policy never cancels an earlier one.
+
+18
+00:01:46,020 --> 00:01:48,792
+The Devices count of Delivery Riders is now one.
+
+19
+00:01:49,492 --> 00:01:55,912
+When policies are combined, the strictest setting wins. A feature is blocked if any of the phone's policies blocks it.
+
+20
+00:01:55,912 --> 00:02:03,037
+The longest minimum PIN length applies, and the lowest number of failed attempts and the shortest auto-lock time.
+
+21
+00:02:03,037 --> 00:02:06,003
+The blocked apps of all the policies are added together.
+
+22
+00:02:06,003 --> 00:02:13,050
+Besides these commands, the CyberNest app reads the phone's combined policy from the server every thirty seconds.
+
+23
+00:02:13,050 --> 00:02:20,324
+It re-applies the scheduled rules and keeps the blocked apps hidden, so the phone stays in line even if a command was missed.
+
+24
+00:02:21,024 --> 00:02:27,175
+All the riders work in Field Operations, so Ayesha assigns the policy to the whole department.
+
+25
+00:02:27,175 --> 00:02:32,167
+She clicks Assign again, chooses To Department, and picks Field Operations from the list.
+
+26
+00:02:32,867 --> 00:02:38,404
+She clicks Apply. The message says: Policy applied to fourteen devices in department.
+
+27
+00:02:38,404 --> 00:02:42,208
+Every phone of the department's employees receives the policy.
+
+28
+00:02:42,208 --> 00:02:51,083
+Delivery Riders also becomes the department's default policy, so a phone given later to an employee of this department receives it too.
+
+29
+00:02:51,083 --> 00:03:01,733
+In the table, Delivery Riders now shows fourteen devices and one department, and on the Departments page, Field Operations lists Delivery Riders as its default policy.
+
+30
+00:03:02,433 --> 00:03:08,776
+Field Staff Standard was the old default of Field Operations, so its department count drops to one.
+
+31
+00:03:08,776 --> 00:03:15,835
+Its assignments stay, though: the Field Operations phones keep Field Staff Standard as well, until Ayesha removes it.
+
+32
+00:03:16,535 --> 00:03:24,870
+To see the policies of one phone, Ayesha opens Devices, then Field Operations, and views NX FLD zero two.
+
+33
+00:03:24,870 --> 00:03:31,916
+On the Policy tab, Currently assigned policy lists each active policy, with a short summary of what it enforces.
+
+34
+00:03:31,916 --> 00:03:37,266
+Saad's phone has two: Delivery Riders and Field Staff Standard. Refresh reloads this tab.
+
+35
+00:03:37,966 --> 00:03:47,538
+Below is the assignment history: every time a policy was assigned to this phone or removed from it, newest first, with the date, the time, and who did it.
+
+36
+00:03:47,538 --> 00:03:52,836
+The badge shows each entry's state. The department assignment of Delivery Riders is Active.
+
+37
+00:03:52,836 --> 00:03:59,696
+The earlier assignment to this one phone shows Re-applied later, because the same policy was assigned again.
+
+38
+00:03:59,696 --> 00:04:01,857
+Field Staff Standard is still Active.
+
+39
+00:04:01,857 --> 00:04:11,905
+If a policy is disabled on the Policies page, its entry here says Assigned, policy disabled, and it comes back into force when the policy is enabled again.
+
+40
+00:04:12,605 --> 00:04:20,965
+Under Apply a saved policy, the list and the Apply policy button assign a policy to this phone only, just like the Assign window.
+
+41
+00:04:20,965 --> 00:04:26,866
+The third button removes policies. With no policy selected, it says Unassign all policies.
+
+42
+00:04:26,866 --> 00:04:32,286
+When Ayesha selects Delivery Riders, it changes to Unassign selected policy.
+
+43
+00:04:32,286 --> 00:04:41,824
+Apply policy is only active once a policy is selected; after applying, a message shows how many rules were sent, and the lists on this tab reload.
+
+44
+00:04:42,524 --> 00:04:49,496
+She clicks it, and the browser asks: Remove only Delivery Riders from this device and reverse what it enforces?
+
+45
+00:04:49,496 --> 00:04:57,083
+Other assigned policies stay. Reversing is careful: a rule is lifted only if no other policy on the phone still needs it.
+
+46
+00:04:57,083 --> 00:05:02,779
+Mobile data always on, for example, stays, because Field Staff Standard requires it too.
+
+47
+00:05:03,479 --> 00:05:11,016
+Ayesha confirms. The message says: Policy Delivery Riders reversed and unassigned. Only Field Staff Standard is left.
+
+48
+00:05:11,016 --> 00:05:18,164
+The history now starts with an Unassigned entry, and the earlier Delivery Riders entries are marked Unassigned too.
+
+49
+00:05:18,864 --> 00:05:23,019
+With nothing selected, the button removes every policy from the phone.
+
+50
+00:05:23,019 --> 00:05:30,999
+The browser asks: Remove all policies from this device and reverse their restrictions, such as camera, Wi-Fi and kiosk?
+
+51
+00:05:30,999 --> 00:05:32,075
+Ayesha cancels.
+
+52
+00:05:32,775 --> 00:05:38,821
+Next, the Compliance page, under Security in the menu. Its title is Policy Assignment and Compliance.
+
+53
+00:05:38,821 --> 00:05:45,725
+The cards at the top count the phones. Devices with Policy: forty-five phones have at least one active policy.
+
+54
+00:05:45,725 --> 00:05:50,284
+Compliance percent is the share of those that are compliant, here sixty percent.
+
+55
+00:05:50,984 --> 00:05:53,764
+Each phone with a policy has one of four states.
+
+56
+00:05:53,764 --> 00:06:00,158
+Compliant means the phone has checked in since its latest policy was assigned, and it is online now.
+
+57
+00:06:00,158 --> 00:06:07,326
+Non-Compliant means it has a policy but is offline, so CyberNest cannot confirm that the rules are in force.
+
+58
+00:06:08,026 --> 00:06:13,126
+Pending Sync means the phone has not checked in since its latest policy was assigned.
+
+59
+00:06:13,126 --> 00:06:17,522
+Policy Failed means a command for this phone has failed since the assignment.
+
+60
+00:06:17,522 --> 00:06:23,609
+And No Policy counts the phones without any active policy; they are not part of the percentage.
+
+61
+00:06:23,609 --> 00:06:30,136
+Disabled policies are ignored on this page, and phones that are still waiting for enrollment are left out.
+
+62
+00:06:30,136 --> 00:06:39,750
+The server uses exactly the same rules when the CyberNest app on a phone asks for its own compliance status, so the dashboard and the phone always agree.
+
+63
+00:06:40,450 --> 00:06:47,679
+The table has a row for every enrolled phone: the device, the employee, the department, and the active policies.
+
+64
+00:06:47,679 --> 00:06:53,325
+Version shows each policy's version number, which goes up every time the policy is edited.
+
+65
+00:06:53,325 --> 00:06:56,785
+Then the status, and Last Sync, the last time the phone checked in.
+
+66
+00:06:57,485 --> 00:07:05,617
+Right now, most of the Field Operations phones show Pending Sync: they have just received Delivery Riders and have not checked in since.
+
+67
+00:07:05,617 --> 00:07:10,537
+As soon as each online phone sends its next check-in, it becomes Compliant.
+
+68
+00:07:10,537 --> 00:07:15,636
+Saad's phone is Compliant again, because its newest policy is the one it already had.
+
+69
+00:07:16,336 --> 00:07:19,905
+The list above the table shows phones with one status only.
+
+70
+00:07:19,905 --> 00:07:27,786
+Non-Compliant shows four offline phones; the first, NX WHS twenty-two, last checked in eight hours ago.
+
+71
+00:07:27,786 --> 00:07:32,837
+When it comes back online and checks in, it becomes Compliant again without any action.
+
+72
+00:07:32,837 --> 00:07:41,035
+Pending Sync shows the Field Operations phones. Policy Failed shows NX WHS nineteen, where a kiosk command failed.
+
+73
+00:07:41,035 --> 00:07:45,467
+No Policy shows the two new phones that do not belong to a department yet.
+
+74
+00:07:46,167 --> 00:07:53,148
+The search box finds a phone by device name, model, UID or employee. Ayesha searches for Saad.
+
+75
+00:07:53,148 --> 00:08:01,155
+Force Sync, in the last column, tells the phone to fetch all its policies again and apply them, as the Refresh Policy command does.
+
+76
+00:08:01,155 --> 00:08:07,710
+She clicks it, and the message says: Sync requested. The Refresh button next to Search reloads the cards and the table.
+
+77
+00:08:08,410 --> 00:08:13,467
+Back on the Policies page, Unassign All takes a policy off every phone at once.
+
+78
+00:08:13,467 --> 00:08:17,506
+The browser asks: Unassign Delivery Riders from all devices?
+
+79
+00:08:17,506 --> 00:08:22,662
+This will send unblock and reverse commands to each device, and clear the assignment.
+
+80
+00:08:22,662 --> 00:08:29,155
+It also stops the policy being any department's default. Ayesha cancels: the riders keep their policy.
+
+81
+00:08:29,155 --> 00:08:36,853
+Every assignment, removal and force sync in this chapter is also recorded in the Audit Logs, which chapter sixteen covers.
+
+82
+00:08:37,553 --> 00:08:45,380
+Finally, a disabled policy cannot be assigned. Ayesha disables Finance Secure and tries to assign it to a Finance phone.
+
+83
+00:08:45,380 --> 00:08:52,680
+The window shows: This policy is disabled. Enable it before assigning. Once she enables it again, it can be assigned as usual.
+
+84
+00:08:53,380 --> 00:09:00,140
+To sum up: Assign gives a policy to one phone, or to a whole department, where it also becomes the default.
+
+85
+00:09:00,140 --> 00:09:04,584
+A phone can have several policies, combined so that the strictest setting wins.
+
+86
+00:09:04,584 --> 00:09:09,877
+The Policy tab shows a phone's policies and their full history, and removes them again.
+
+87
+00:09:09,877 --> 00:09:13,447
+The Compliance page shows which phones follow their policies.
+
+88
+00:09:13,447 --> 00:09:17,116
+In the next chapter, we look at remote commands and the Command Center.

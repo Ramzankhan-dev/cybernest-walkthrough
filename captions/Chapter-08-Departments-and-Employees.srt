@@ -1,0 +1,371 @@
+1
+00:00:04,800 --> 00:00:12,316
+In CyberNest, an organization is divided into departments, and every employee belongs to exactly one department.
+
+2
+00:00:12,316 --> 00:00:18,162
+Each department can have one Department Manager, who sees only that department in the dashboard.
+
+3
+00:00:18,162 --> 00:00:25,305
+In this chapter, Ayesha Siddiqui, the Organization Admin of Nexora Logistics, sets up a department, adds an employee,
+
+4
+00:00:25,305 --> 00:00:31,479
+gives that employee a phone, and looks at everything else she can do with a department or an employee.
+
+5
+00:00:32,179 --> 00:00:38,222
+Departments is the second item under Management. Nexora has six departments, listed in a table.
+
+6
+00:00:38,222 --> 00:00:44,348
+For each one, the table shows the name, the short code, the Department Manager, the default policy,
+
+7
+00:00:44,348 --> 00:00:50,082
+how many employees and devices it has, and how many of those devices are online right now.
+
+8
+00:00:50,082 --> 00:00:56,537
+Field Operations, for example, has fifteen employees and fourteen devices, and seven of them are online.
+
+9
+00:00:57,237 --> 00:00:59,924
+The Manager column is not set on this page.
+
+10
+00:00:59,924 --> 00:01:07,966
+A department gets its manager when one of its employees is given the role Department Manager, as we will see on the Employees page.
+
+11
+00:01:07,966 --> 00:01:14,386
+The default policy is set here, and it matters when people move: when an employee moves into this department,
+
+12
+00:01:14,386 --> 00:01:21,273
+their phone receives the department's default policy, and the default policy of the old department is removed from it.
+
+13
+00:01:21,973 --> 00:01:27,876
+Let's create a new department. The form at the top has four fields. First the name: Returns and Claims.
+
+14
+00:01:27,876 --> 00:01:34,478
+The name must be three to one hundred characters long, and it must be unique in the organization. Then the code.
+
+15
+00:01:34,478 --> 00:01:41,648
+The code is two to twenty capital letters or numbers; whatever Ayesha types is turned into capitals automatically.
+
+16
+00:01:41,648 --> 00:01:45,374
+The code must also be unique, and it cannot be changed later.
+
+17
+00:01:46,074 --> 00:01:49,940
+The description is optional. The last list picks the default policy.
+
+18
+00:01:49,940 --> 00:01:58,092
+It offers No default policy, or any policy of the organization. Ayesha picks Field Staff Standard, and clicks Create department.
+
+19
+00:01:58,792 --> 00:02:04,017
+The new department appears at the top of the table, because the list is sorted newest first.
+
+20
+00:02:04,017 --> 00:02:08,625
+It is active, it has no manager yet, and it has no employees or devices.
+
+21
+00:02:09,325 --> 00:02:14,096
+Each row has three actions. Edit loads the department into the form at the top.
+
+22
+00:02:14,096 --> 00:02:20,012
+The button now says Update department, and the code field is hidden, because the code cannot change.
+
+23
+00:02:20,012 --> 00:02:28,395
+Ayesha can change the name, the description and the default policy, then click Update department, or click Cancel edit to leave it unchanged.
+
+24
+00:02:29,095 --> 00:02:35,223
+Disable switches the department off. Its status changes to disabled, and the button changes to Enable.
+
+25
+00:02:35,223 --> 00:02:41,373
+While a department is disabled, no new employee can be added to it and no employee can be moved into it.
+
+26
+00:02:41,373 --> 00:02:45,877
+The people and phones already in it stay where they are. Enable switches it back on.
+
+27
+00:02:46,577 --> 00:02:50,498
+Delete removes a department for good, so the browser asks first.
+
+28
+00:02:50,498 --> 00:02:57,518
+The question explains the rule: deleting is blocked if any employee or device is still linked to the department.
+
+29
+00:02:57,518 --> 00:03:05,288
+Let's try it with Field Operations. After OK, the server refuses: Cannot delete a department with employees assigned.
+
+30
+00:03:05,288 --> 00:03:08,783
+Reassign or remove them first. The same applies to devices.
+
+31
+00:03:09,483 --> 00:03:14,493
+The new department is still empty, so deleting it works, and it disappears from the table.
+
+32
+00:03:15,193 --> 00:03:21,508
+Above the table is a search bar. The search box finds departments by name, code, or manager name.
+
+33
+00:03:21,508 --> 00:03:25,162
+The first list shows all, active or disabled departments.
+
+34
+00:03:25,162 --> 00:03:31,846
+The second list sorts the table: newest first, by name, by number of employees, or by number of devices.
+
+35
+00:03:31,846 --> 00:03:35,095
+Sorted by devices, Field Operations comes first.
+
+36
+00:03:35,095 --> 00:03:41,342
+The Refresh button at the top right reloads the table, for example after a colleague has made changes.
+
+37
+00:03:42,042 --> 00:03:45,473
+Now the Employees page, the next item under Management.
+
+38
+00:03:45,473 --> 00:03:54,544
+The form at the top adds an employee, the bar below it searches and filters, and the table lists the employees, twenty per page, newest first.
+
+39
+00:03:54,544 --> 00:04:01,204
+Department Managers are listed here too, because they are employees of their department as well, with Dept.
+
+40
+00:04:01,204 --> 00:04:02,663
+Manager in the Role column.
+
+41
+00:04:03,363 --> 00:04:08,365
+If Ayesha clicks Add employee with an empty form, the form does not send anything.
+
+42
+00:04:08,365 --> 00:04:16,237
+Instead, each required field shows a red message, Please fill this field, and the department list asks her to select a department.
+
+43
+00:04:16,237 --> 00:04:21,997
+The required fields are the first and last name, the Employee ID, the email and the department.
+
+44
+00:04:22,697 --> 00:04:28,444
+Let's add a new delivery officer for Field Operations. First name Hamza, last name Qureshi.
+
+45
+00:04:28,444 --> 00:04:34,217
+The Employee ID is the company's own staff number, here NX one zero five three.
+
+46
+00:04:34,217 --> 00:04:40,097
+It must be unique in the organization, and the employee will use it later to sign in on the phone.
+
+47
+00:04:40,797 --> 00:04:48,426
+Then the email address. Like every email in CyberNest, it must be verified before it is saved. Ayesha clicks Send Code.
+
+48
+00:04:48,426 --> 00:04:52,785
+A six-digit code is sent to that address, and a box for the code appears.
+
+49
+00:04:52,785 --> 00:05:00,277
+Hamza reads the code from his inbox, Ayesha types it in and clicks Verify, and the form shows: Email verified.
+
+50
+00:05:00,277 --> 00:05:05,269
+Without this step, Add employee shows a message asking to verify the email first.
+
+51
+00:05:05,969 --> 00:05:12,653
+The phone number and the designation are optional. The next list is the role: Employee or Department Manager.
+
+52
+00:05:12,653 --> 00:05:20,282
+If Ayesha picks Department Manager, a password field appears, because a Department Manager also gets a dashboard login.
+
+53
+00:05:20,282 --> 00:05:26,207
+The password needs at least eight characters, with uppercase and lowercase letters, a number and a symbol.
+
+54
+00:05:26,207 --> 00:05:32,467
+Each department can have only one Department Manager, so this fails for a department that already has one.
+
+55
+00:05:33,167 --> 00:05:40,214
+Hamza is a regular employee, so the role stays Employee. The last list picks the department: Field Operations.
+
+56
+00:05:40,214 --> 00:05:44,895
+Then Add employee. The form is cleared, and Hamza appears at the top of the table.
+
+57
+00:05:45,595 --> 00:05:51,682
+Each row shows the Employee ID, the name with the designation below it, the email and the phone.
+
+58
+00:05:51,682 --> 00:05:57,388
+The Department and Role columns are lists, so Ayesha can change them directly in the row.
+
+59
+00:05:57,388 --> 00:05:59,987
+Then come the device, the status, and the actions.
+
+60
+00:06:00,687 --> 00:06:07,307
+Hamza has no phone yet, so his device column says Unassigned, and the actions start with a device list.
+
+61
+00:06:07,307 --> 00:06:10,919
+It shows only phones that no employee has, in two groups.
+
+62
+00:06:10,919 --> 00:06:15,391
+Unassigned Devices are phones that do not belong to any department yet.
+
+63
+00:06:15,391 --> 00:06:22,756
+Department Unassigned Devices are free phones already in Hamza's department. Field Operations has none right now.
+
+64
+00:06:23,456 --> 00:06:27,435
+Ayesha picks NX NEW forty-six and clicks Assign.
+
+65
+00:06:27,435 --> 00:06:33,520
+The phone now appears in Hamza's row, and it is moved into his department, Field Operations.
+
+66
+00:06:33,520 --> 00:06:40,048
+One phone can belong to only one employee at a time, and a suspended employee cannot receive a phone.
+
+67
+00:06:40,748 --> 00:06:47,372
+Where the device list was, there is now an Unassign Device button. It frees the phone again, after a confirmation.
+
+68
+00:06:47,372 --> 00:06:54,475
+The phone keeps its department, so afterwards it is offered to other employees as a Department Unassigned Device.
+
+69
+00:06:55,175 --> 00:07:00,906
+The Department list in the row moves the employee to another department. The phone moves with them.
+
+70
+00:07:00,906 --> 00:07:08,712
+As we saw, the old department's default policy is removed from the phone, and the new department's default policy is applied.
+
+71
+00:07:08,712 --> 00:07:15,802
+A Department Manager can only be moved to a department that has no manager yet, and the manager role moves with them.
+
+72
+00:07:16,502 --> 00:07:22,723
+The Role list in the row turns an employee into a Department Manager, or back. Choosing Dept.
+
+73
+00:07:22,723 --> 00:07:28,136
+Manager asks for a dashboard password for that person, with the same rules as before.
+
+74
+00:07:28,136 --> 00:07:34,412
+Choosing Employee for a manager makes the department manager-less again and suspends their dashboard login.
+
+75
+00:07:35,112 --> 00:07:42,884
+Suspend marks the employee as suspended, and the button changes to Reinstate. A suspended employee cannot receive a new phone.
+
+76
+00:07:42,884 --> 00:07:44,708
+Reinstate makes them active again.
+
+77
+00:07:45,408 --> 00:07:50,811
+Set Password sets the password for the Employee Login in the CyberNest app on the phone.
+
+78
+00:07:50,811 --> 00:07:55,715
+As the note says, the employee signs in there with their Employee ID or email.
+
+79
+00:07:55,715 --> 00:08:01,162
+Ayesha types the new password twice and clicks Set Password. The same password rules apply.
+
+80
+00:08:01,162 --> 00:08:05,449
+For a Department Manager, this password is also their dashboard password.
+
+81
+00:08:06,149 --> 00:08:13,516
+Edit opens the employee's details: name, email, phone number and designation, and optionally a new password.
+
+82
+00:08:13,516 --> 00:08:15,805
+The Employee ID cannot be changed.
+
+83
+00:08:15,805 --> 00:08:21,864
+If Ayesha changes the email, the new address must be verified with a code again before it is saved.
+
+84
+00:08:22,564 --> 00:08:24,307
+Delete removes the employee.
+
+85
+00:08:24,307 --> 00:08:32,531
+While the employee still has a phone, CyberNest refuses: Please unassign the employee's device before deleting this employee.
+
+86
+00:08:32,531 --> 00:08:38,052
+Once the phone is unassigned, Delete asks for confirmation and then removes the employee.
+
+87
+00:08:38,752 --> 00:08:45,805
+The bar above the table finds employees. The search box matches the name, Employee ID, email or phone number.
+
+88
+00:08:45,805 --> 00:08:54,537
+The lists filter by department, by status, active or suspended, and by role, and the last one sorts by newest, name or department.
+
+89
+00:08:54,537 --> 00:09:02,011
+Refresh reloads the table. For example, Warehouse together with Department Manager shows exactly one person, Ahmed Aslam.
+
+90
+00:09:02,711 --> 00:09:11,005
+To sum up: departments group the organization's people and phones, each with an optional default policy and one Department Manager.
+
+91
+00:09:11,005 --> 00:09:18,414
+Employees are added with a verified email and an Employee ID, and get a phone from the list of free devices.
+
+92
+00:09:18,414 --> 00:09:25,932
+In the row, Ayesha can move them, change their role, suspend them, set their phone login password, edit or delete them.
+
+93
+00:09:25,932 --> 00:09:29,334
+In the next chapter, we enroll new phones into CyberNest.

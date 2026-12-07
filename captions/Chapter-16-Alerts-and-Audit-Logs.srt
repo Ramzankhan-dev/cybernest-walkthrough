@@ -1,0 +1,267 @@
+1
+00:00:04,800 --> 00:00:11,390
+Two pages in the Security group of the menu help Ayesha Siddiqui keep watch over Nexora Logistics.
+
+2
+00:00:11,390 --> 00:00:18,970
+Alerts lists the problems that need attention right now: phones that are offline, rooted, or not following their policy.
+
+3
+00:00:18,970 --> 00:00:24,545
+Audit Logs is the full record of what happened in the organization: who did what, and when.
+
+4
+00:00:25,245 --> 00:00:35,296
+Alerts is in the Security group of the menu, and the Dashboard leads there too: its Security Alerts card lists device alerts, and View all opens the full page.
+
+5
+00:00:35,296 --> 00:00:39,979
+That is how Ayesha opens it. The title counts the active alerts: twenty-seven.
+
+6
+00:00:39,979 --> 00:00:49,089
+Each alert is a card, with a title, a short description, a time, and a badge on the right that shows where it comes from: Device, Compliance, or Audit.
+
+7
+00:00:49,789 --> 00:00:52,010
+Alerts are not stored or sent anywhere.
+
+8
+00:00:52,010 --> 00:00:59,180
+The page works them out each time it loads, from the current state of the phones, the compliance data and the audit log.
+
+9
+00:00:59,180 --> 00:01:08,700
+So there is nothing to close or acknowledge: an alert disappears by itself once the problem is gone, for example when an offline phone checks in again.
+
+10
+00:01:08,700 --> 00:01:10,901
+Refresh, at the top, loads everything again.
+
+11
+00:01:11,601 --> 00:01:14,125
+Device alerts come from the phones themselves.
+
+12
+00:01:14,125 --> 00:01:20,430
+Device offline means the phone has not checked in for more than ninety seconds; the card says since when.
+
+13
+00:01:20,430 --> 00:01:27,324
+Root access detected means the phone reports that it is rooted, which may let the user get around the policies.
+
+14
+00:01:27,324 --> 00:01:35,304
+A third kind, battery low, appears when a phone's battery is under fifteen percent; no Nexora phone is that low at the moment.
+
+15
+00:01:35,304 --> 00:01:40,715
+These are the same problems that the Dashboard's Today's Alerts card counted in chapter seven.
+
+16
+00:01:41,415 --> 00:01:48,610
+The list on the right filters the alerts by source: All sources, Device, Compliance, or Audit and Security.
+
+17
+00:01:48,610 --> 00:01:50,094
+Ayesha chooses Compliance.
+
+18
+00:01:50,794 --> 00:01:55,423
+Compliance alerts come from the Compliance page, which chapter twelve explained.
+
+19
+00:01:55,423 --> 00:02:02,129
+A phone that is Non-Compliant gets an alert naming its policy, saying the device hasn't synced recently.
+
+20
+00:02:02,129 --> 00:02:12,211
+A phone with Policy Failed gets an alert saying that one or more commands failed to apply: here NX WHS nineteen, whose kiosk command failed.
+
+21
+00:02:12,911 --> 00:02:23,758
+Audit alerts pick out four serious actions from the audit log: a failed sign-in to the dashboard, a removed device, a deleted policy, and a suspended organization.
+
+22
+00:02:23,758 --> 00:02:31,517
+Nexora has three: a sign-in with a wrong password, the removal of NX WHS fifty, and a deleted policy.
+
+23
+00:02:31,517 --> 00:02:34,416
+Each card names the action and the person who did it.
+
+24
+00:02:35,116 --> 00:02:41,935
+The alert cards are not links. To act on an alert, Ayesha opens the phone from Devices or the Device Map.
+
+25
+00:02:41,935 --> 00:02:49,203
+For an offline phone, the Device Map shows where it was last seen, and commands sent to it wait until it is back online.
+
+26
+00:02:49,203 --> 00:02:57,328
+For Policy Failed, the Failed tab of the Command Center shows the reason, and Retry sends the command again, as chapter thirteen showed.
+
+27
+00:02:58,028 --> 00:03:04,819
+Department Managers have an Alerts page too, for the phones of their own department, as chapter twenty-one shows.
+
+28
+00:03:04,819 --> 00:03:10,239
+Audit Logs, on the other hand, is only for the Super Admin and the Organization Admin.
+
+29
+00:03:10,939 --> 00:03:14,070
+Audit Logs is the last page of the Security group.
+
+30
+00:03:14,070 --> 00:03:24,585
+The Super Admin's version was covered in chapter five; the Organization Admin gets the same page, but goes straight to her own organization, without choosing one first.
+
+31
+00:03:25,285 --> 00:03:26,956
+Six cards sum up the log.
+
+32
+00:03:26,956 --> 00:03:36,812
+Nexora has thirty-one events in all: four sign-ins, four policy changes, eight commands, three failed operations, and nine critical security events.
+
+33
+00:03:37,512 --> 00:03:40,857
+Almost everything an admin does writes an entry here.
+
+34
+00:03:40,857 --> 00:03:47,030
+The actions in the previous chapters, such as adding an employee, creating or assigning a policy,
+
+35
+00:03:47,030 --> 00:03:51,722
+sending a command, or setting a geofence, each left a line in this log.
+
+36
+00:03:51,722 --> 00:03:56,498
+The phones add entries of their own, for example when one finishes enrolling,
+
+37
+00:03:56,498 --> 00:04:02,560
+when an employee enters a wrong password in the CyberNest app, or when a phone leaves its geofence.
+
+38
+00:04:03,260 --> 00:04:06,317
+The log is newest first, fifty entries per page.
+
+39
+00:04:06,317 --> 00:04:13,979
+Each row has the time, the user, a label in square brackets with the module, the action, the status, and the IP address.
+
+40
+00:04:13,979 --> 00:04:20,206
+At the top is Ayesha's own sign-in this morning, labelled Organization Admin, Authentication.
+
+41
+00:04:20,906 --> 00:04:25,158
+The next row is from Sana Malik, the manager of Field Operations.
+
+42
+00:04:25,158 --> 00:04:31,959
+Her label says Manager, Field Operations, Command: she rang the phone NX FLD zero seven.
+
+43
+00:04:31,959 --> 00:04:35,840
+An Organization Admin sees what her Department Managers do.
+
+44
+00:04:35,840 --> 00:04:41,804
+Entries labelled System are things that nobody clicked, such as a phone completing its enrollment.
+
+45
+00:04:42,504 --> 00:04:45,839
+The visibility rule from chapter five works both ways.
+
+46
+00:04:45,839 --> 00:04:54,538
+The Super Admin's view of this log leaves out the Department Managers' actions, and Ayesha's view leaves out anything the Super Admin did.
+
+47
+00:04:54,538 --> 00:04:57,814
+Each sees the actions of the people they are responsible for.
+
+48
+00:04:58,514 --> 00:05:07,971
+View opens a row's details: the event ID, the details text, and the browser or device the request came from; here, Chrome on Windows.
+
+49
+00:05:07,971 --> 00:05:09,166
+Hide closes it again.
+
+50
+00:05:09,866 --> 00:05:12,547
+The module list narrows the log to one area.
+
+51
+00:05:12,547 --> 00:05:20,909
+Ayesha chooses Command: only remote commands are left, sent by her and by Sana, such as sync, ring, locate, lock and wipe.
+
+52
+00:05:21,609 --> 00:05:25,498
+The status list shows only successful or only failed entries.
+
+53
+00:05:25,498 --> 00:05:30,949
+Nexora has three failures: a refresh policy command to a phone that could not be reached,
+
+54
+00:05:30,949 --> 00:05:36,946
+an employee who typed a wrong password in the CyberNest app, and a wrong password on the dashboard.
+
+55
+00:05:37,646 --> 00:05:45,818
+Critical security events only shows the nine serious entries: failed sign-ins, lock and wipe commands, a removed device,
+
+56
+00:05:45,818 --> 00:05:55,695
+an unenroll request from a phone, a deleted employee and a deleted policy, and the geofence exit of NX FLD zero five from the previous chapter.
+
+57
+00:05:55,695 --> 00:05:58,932
+This list is wider than the four kinds on the Alerts page.
+
+58
+00:05:59,632 --> 00:06:06,055
+The search box matches the user, the action, the details, and the name of a phone the entry refers to.
+
+59
+00:06:06,055 --> 00:06:12,528
+Ayesha types NX FLD zero seven and clicks Filter: only Sana's ring command is left.
+
+60
+00:06:13,228 --> 00:06:19,037
+The two date boxes limit the log to a date range; Filter applies the search and the dates.
+
+61
+00:06:19,037 --> 00:06:25,501
+Export CSV and Export PDF save the entries shown in the table as a file, with the time,
+
+62
+00:06:25,501 --> 00:06:32,773
+the user, the module and role label, the action and the status; the CSV also has the IP address.
+
+63
+00:06:32,773 --> 00:06:34,820
+Refresh reloads the log and the cards.
+
+64
+00:06:35,520 --> 00:06:43,737
+To sum up: the Alerts page shows what needs attention now, from the phones, the compliance data and the audit log, and filters by source.
+
+65
+00:06:43,737 --> 00:06:49,988
+Audit Logs is the permanent record, with the role of whoever acted, details for each entry,
+
+66
+00:06:49,988 --> 00:06:56,051
+filters for module, status, critical events, text and dates, and export to CSV or PDF.
+
+67
+00:06:56,051 --> 00:07:00,809
+In the next chapter, we look at notifications, live chat and the AI assistant.
